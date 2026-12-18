@@ -1,10 +1,9 @@
 # a8-ai-adoption-book
 
-The AI adoption Handbook and Concise Guide (PDF), extracted from `a8-ai-adoption-guide`.
+The AI adoption Handbook (PDF), extracted from `a8-ai-adoption-guide`.
 
     npm install
-    npm run book            # Handbook + Concise Guide, then layout checks
-    npm run book -- --quick # Handbook only
+    npm run book            # Handbook PDF, then layout checks
 
 Needs Microsoft Edge (headless) and Python with `pypdf` and `pypdfium2`. Close any open PDF first. PDFs land in `internal/marketing/`.
 

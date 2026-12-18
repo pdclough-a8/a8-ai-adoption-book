@@ -1,5 +1,5 @@
 // One command to rebuild the books and check the result.
-//   npm run book                 handbook + concise guide (author style)
+//   npm run book                 handbook (author style)
 //   npm run book -- --quick      handbook only
 // Close any PDF open in a viewer first: Windows will not let the build overwrite an open file.
 import { spawnSync } from 'node:child_process';
@@ -10,7 +10,6 @@ import { ROOT, OUT } from './lib.mjs';
 const args = process.argv.slice(2);
 const quick = args.includes('--quick');
 const jobs = [{ name: 'Handbook', env: { BOOK_STYLE: 'author' }, pdf: 'AI-Adoption-Handbook.pdf' }];
-if (!quick) jobs.push({ name: 'Concise guide', env: { BOOK_STYLE: 'author', BOOK: 'reference' }, pdf: 'AI-Adoption-Concise-Guide.pdf' });
 
 // The concise guide includes the route map pages, so redraw them first.
 spawnSync(process.execPath, [resolve(ROOT, 'scripts/book/routemap.mjs')], { stdio: 'inherit', cwd: ROOT });
