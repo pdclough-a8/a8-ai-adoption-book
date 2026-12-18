@@ -1,0 +1,112 @@
+{
+ "steps": [
+  {
+   "focus": "Prepare and baseline",
+   "question": "Where do we start from?",
+   "tasks": [
+    "Read the business strategy, current initiatives and capability view",
+    "Confirm the sponsor and accountable executive",
+    "Identify who should contribute: business, IT, data, risk, legal, HR",
+    "Start the readiness assessment and the inventory of AI in use, including AI inside supplier products"
+   ],
+   "gather": "Request documents (strategy, plans, tool and supplier lists). Short interview with the sponsor. Send the readiness assessment to a few leaders.",
+   "outcomes": [
+    "Strategy inputs pack",
+    "Named sponsor and contributors",
+    "Readiness baseline started"
+   ],
+   "guide": "AI Strategy 2 and 4; AI Readiness"
+  },
+  {
+   "focus": "Set direction and scope",
+   "question": "Why, and within what limits?",
+   "tasks": [
+    "Establish business goals and value drivers",
+    "Agree on AI definition and scope",
+    "Draft the AI vision, tied to the business strategy",
+    "Draft guiding principles, including ethical ones",
+    "Agree risk appetite and what is out of scope for now"
+   ],
+   "gather": "Interviews with 4 to 6 leaders for candid views on goals and risk. Bring a draft vision and principles for them to react to, so time goes on challenge not blank pages.",
+   "outcomes": [
+    "AI vision",
+    "Goals with measures",
+    "Guiding principles",
+    "Risk appetite statement",
+    "Scope, including what is out"
+   ],
+   "guide": "AI Strategy 3.1; Blueprint: Strategy, Ethics, Governance"
+  },
+  {
+   "focus": "Find use cases and take stock",
+   "question": "What could we do, and what exists already?",
+   "tasks": [
+    "Collect candidate use cases and tag each Adopt, Enable or Build",
+    "Review the readiness result and the inventory of current AI",
+    "Note the main risks and challenges for each use case",
+    "Compare with peers and your sector"
+   ],
+   "gather": "Short intake form for business teams. Interviews with function heads. Ask IT and procurement for contracts and renewals to find embedded AI.",
+   "outcomes": [
+    "Candidate use cases, tagged by scenario",
+    "Current-state readiness picture",
+    "Risks and challenges per use case"
+   ],
+   "guide": "AI Readiness; Deploying and using AI you did not build"
+  },
+  {
+   "focus": "Detail and prioritise",
+   "question": "What first, what later, what never?",
+   "tasks": [
+    "Profile each shortlisted use case: value, cost, dependencies, complexity, data, risk tier, owner",
+    "Score value and feasibility; place in a quadrant",
+    "Apply the build, buy or partner rule",
+    "Record what is out, and why"
+   ],
+   "gather": "Scoring session with the use-case owners: score alone first, then discuss gaps. Quick calls with data, risk and legal for the screens. Consultant drafts the one-pagers.",
+   "outcomes": [
+    "Use-case one-pagers",
+    "Tiered portfolio",
+    "Build, buy or partner decisions",
+    "A \"not now\" list"
+   ],
+   "guide": "AI Strategy 3.1a and 3.3; Templates"
+  },
+  {
+   "focus": "Build the roadmap",
+   "question": "In what order, with whom, at what cost?",
+   "tasks": [
+    "Sequence into horizons, with an owner for each phase",
+    "Plan the route from pilot to scale",
+    "Choose operating model; plan skills, training and change",
+    "Set measures with baselines, funding and review gates; link to governance"
+   ],
+   "gather": "Working session with sponsor and finance. Consultant drafts, then iterate. Review with HR, IT, legal and risk before it goes up.",
+   "outcomes": [
+    "Roadmap with horizon, owners and gates",
+    "AI strategy on a page",
+    "Measures agreed before launch"
+   ],
+   "guide": "AI Strategy 3.2; Adoption and Change Management, AI Literacy, AI Governance"
+  },
+  {
+   "focus": "Agree and hand over",
+   "question": "Is it approved, owned and under review?",
+   "tasks": [
+    "Write up and present to the executive team or board",
+    "Hand over to the AI lead and accountable executive",
+    "Make sure the steering group, policy and register are started",
+    "Start Tier 1 use cases; set gate reviews and the annual review; test with Assessing an AI strategy"
+   ],
+   "gather": "Executive presentation with a short written report. Handover session with the AI lead. Agree dates for the first gate review.",
+   "outcomes": [
+    "Approved strategy and roadmap",
+    "Governance started",
+    "First projects under way",
+    "Review calendar"
+   ],
+   "guide": "AI Project Lifecycle; Assessing an AI strategy"
+  }
+ ],
+ "note": "Runs through every step: governance (named owner, steering group, policy, register), literacy and change (training, champions, communication), and readiness. These are iterative, not strictly sequential: a readiness gap often reshapes the strategy, and a skills gap found during delivery can force a re-sequence. Each step can produce a rough first version that is refined later. How to gather is a suggestion: interviews tend to give candid views on risk and goals, and working sessions build shared ownership of priorities."
+}

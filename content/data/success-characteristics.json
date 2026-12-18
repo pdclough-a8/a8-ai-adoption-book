@@ -1,0 +1,198 @@
+{
+ "note": "Points where at least five of the ten sources read for this page make a similar statement. Thirteen documents were read. Three pairs of them count as one source each, because each pair comes from the same research programme or shares data: McKinsey's 2025 and 2026 reports, BCG's 2025 and 2026 reports, and Google's ROI survey summary and AI agent trends report. Agreement shows a statement is widely made, not that it is proven. Finding ids refer to internal/success-review/extractions/ (prefix:number for the 2026 documents).",
+ "documents_read": 13,
+ "sources": 10,
+ "points": {
+  "business-problem-and-value-first": {
+   "finding_ids": [
+    "bcg10",
+    "nao09",
+    "rom13",
+    "sol05",
+    "sol01",
+    "mic02",
+    "aws20",
+    "goo05",
+    "bcg2026:04",
+    "bcg2026full:01"
+   ],
+   "sources": [
+    "AWS",
+    "BCG",
+    "Google ROI survey and agent trends",
+    "Microsoft",
+    "NAO",
+    "Romeo and Lacko",
+    "Solaimani"
+   ],
+   "n_sources": 7
+  },
+  "senior-leadership-ownership": {
+   "finding_ids": [
+    "mck11",
+    "bcg05",
+    "nao08",
+    "rom01",
+    "sol02",
+    "dor19",
+    "goo09",
+    "gtrends:23",
+    "mck2026:03",
+    "bcg2026full:06"
+   ],
+   "sources": [
+    "BCG",
+    "Google DORA",
+    "Google ROI survey and agent trends",
+    "McKinsey",
+    "NAO",
+    "Romeo and Lacko",
+    "Solaimani"
+   ],
+   "n_sources": 7
+  },
+  "data-foundations": {
+   "finding_ids": [
+    "bcg15",
+    "nao02",
+    "rom11",
+    "sol06",
+    "mic07",
+    "mic09",
+    "aws21",
+    "dor08",
+    "dor10",
+    "goo12"
+   ],
+   "sources": [
+    "AWS",
+    "BCG",
+    "Google DORA",
+    "Google ROI survey and agent trends",
+    "Microsoft",
+    "NAO",
+    "Romeo and Lacko",
+    "Solaimani"
+   ],
+   "n_sources": 8
+  },
+  "skills-and-training": {
+   "finding_ids": [
+    "bcg12",
+    "nao01",
+    "rom03",
+    "sol16",
+    "mic10",
+    "aws16",
+    "goo07",
+    "bcg2026:06",
+    "gtrends:08"
+   ],
+   "sources": [
+    "AWS",
+    "BCG",
+    "Google ROI survey and agent trends",
+    "Microsoft",
+    "NAO",
+    "Romeo and Lacko",
+    "Solaimani"
+   ],
+   "n_sources": 7
+  },
+  "governance-and-responsible-ai-early": {
+   "finding_ids": [
+    "nao14",
+    "rom18",
+    "sol10",
+    "mic14",
+    "mic19",
+    "aws22",
+    "dor04",
+    "bcg24",
+    "mic06",
+    "bcg2026:06"
+   ],
+   "sources": [
+    "AWS",
+    "BCG",
+    "Google DORA",
+    "Microsoft",
+    "NAO",
+    "Romeo and Lacko",
+    "Solaimani"
+   ],
+   "n_sources": 7
+  },
+  "measure-value": {
+   "finding_ids": [
+    "bcg11",
+    "nao10",
+    "mck15",
+    "sol09",
+    "mic11",
+    "aws06",
+    "bcg2026:07",
+    "gtrends:22",
+    "mck2026:04",
+    "bcg2026full:07"
+   ],
+   "sources": [
+    "AWS",
+    "BCG",
+    "Google ROI survey and agent trends",
+    "McKinsey",
+    "Microsoft",
+    "NAO",
+    "Solaimani"
+   ],
+   "n_sources": 7
+  },
+  "redesign-work-not-just-add-tools": {
+   "finding_ids": [
+    "mck09",
+    "bcg09",
+    "nao11",
+    "nbe22",
+    "dor18",
+    "dor03",
+    "bcg2026:05",
+    "gtrends:06",
+    "gtrends:07",
+    "mck2026:01",
+    "bcg2026full:16"
+   ],
+   "sources": [
+    "BCG",
+    "Brynjolfsson",
+    "Google DORA",
+    "Google ROI survey and agent trends",
+    "McKinsey",
+    "NAO"
+   ],
+   "n_sources": 6
+  },
+  "start-small-learn-then-scale": {
+   "finding_ids": [
+    "nao13",
+    "rom15",
+    "sol03",
+    "mic12",
+    "aws05",
+    "goo08",
+    "bcg17",
+    "dor21"
+   ],
+   "sources": [
+    "AWS",
+    "BCG",
+    "Google DORA",
+    "Google ROI survey and agent trends",
+    "Microsoft",
+    "NAO",
+    "Romeo and Lacko",
+    "Solaimani"
+   ],
+   "n_sources": 8
+  }
+ }
+}

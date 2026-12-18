@@ -1,0 +1,880 @@
+{
+  "note": "Indicative judgement of how well the AI Adoption Guide covers what each external framework asks for, by theme. S = strong, P = partial, G = gap (the framework addresses it, the guide is thin), N = not addressed by that framework. Based on the ISO/IEC 42001 and AI Playbook crosswalks (1 October 2026); NIST is assessed at function level only and the ICO toolkit only for data protection. Edit ratings and notes here. Each cell also records the framework's own emphasis on the theme: C = core to the framework, L = light or mentioned, N = not addressed.",
+  "frameworks": [
+    {
+      "id": "iso",
+      "name": "ISO/IEC 42001",
+      "short": "ISO 42001",
+      "url": "/guides/framework-and-standards"
+    },
+    {
+      "id": "nist",
+      "name": "NIST AI RMF (function level)",
+      "short": "NIST AI RMF",
+      "url": "/guides/framework-and-standards"
+    },
+    {
+      "id": "eu",
+      "name": "EU AI Act",
+      "short": "EU AI Act",
+      "url": "/briefings/regulation"
+    },
+    {
+      "id": "hmg",
+      "name": "UK Government AI Playbook",
+      "short": "UK Gov Playbook",
+      "url": "/guides/uk-government-ai-playbook-crosswalk"
+    },
+    {
+      "id": "oecd",
+      "name": "OECD AI Principles",
+      "short": "OECD",
+      "url": "/resources/standards-and-frameworks"
+    },
+    {
+      "id": "ico",
+      "name": "ICO AI and data protection toolkit",
+      "short": "ICO toolkit",
+      "url": "/resources/ico-ai-data-protection-risk-toolkit"
+    }
+  ],
+  "themes": [
+    {
+      "group": "Governance and leadership",
+      "theme": "Leadership, strategy and objectives",
+      "cells": {
+        "iso": [
+          "S",
+          "Context, scope and objectives covered in Strategy and Governance",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Govern: leadership, strategy, culture",
+          "C"
+        ],
+        "eu": [
+          "N",
+          "",
+          "N"
+        ],
+        "hmg": [
+          "S",
+          "Strategy, adoption plan and governance board",
+          "C"
+        ],
+        "oecd": [
+          "N",
+          "",
+          "N"
+        ],
+        "ico": [
+          "N",
+          "",
+          "N"
+        ]
+      },
+      "origin": "shared",
+      "basis": "ISO/IEC 42001 clauses 4.1 to 4.3, 5.1 and 6.2; NIST Govern; Playbook support structure (strategy and adoption plan). Also a pillar of this guide (AI Strategy)."
+    },
+    {
+      "group": "Governance and leadership",
+      "theme": "Policy and principles",
+      "cells": {
+        "iso": [
+          "S",
+          "AI policy covered; draft templates provided",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Govern: policies and processes",
+          "C"
+        ],
+        "eu": [
+          "P",
+          "Provider quality management covered at summary level",
+          "L"
+        ],
+        "hmg": [
+          "S",
+          "AI principles statement",
+          "C"
+        ],
+        "oecd": [
+          "S",
+          "Values-based principles align with the guide's",
+          "C"
+        ],
+        "ico": [
+          "N",
+          "",
+          "N"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 clause 5.2 and A.2; NIST Govern; Playbook principle 10 and the AI principles statement; OECD values-based principles; EU provider quality management."
+    },
+    {
+      "group": "Governance and leadership",
+      "theme": "Roles, accountability and structures",
+      "cells": {
+        "iso": [
+          "S",
+          "Roles, committee, three lines of defence",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Govern: roles and accountability",
+          "C"
+        ],
+        "eu": [
+          "S",
+          "Provider, deployer, importer, distributor roles",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Governance board, escalation, SRO",
+          "C"
+        ],
+        "oecd": [
+          "S",
+          "Accountability principle",
+          "C"
+        ],
+        "ico": [
+          "P",
+          "Accountability referenced via the toolkit, not reproduced",
+          "C"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 clause 5.3 and A.3; NIST Govern; EU provider, deployer, importer and distributor roles; Playbook governance board; OECD accountability; UK GDPR accountability (ICO)."
+    },
+    {
+      "group": "Risk and assurance",
+      "theme": "Risk management",
+      "cells": {
+        "iso": [
+          "S",
+          "Risk assessment, treatment, appetite, register",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Map, Measure, Manage at function level",
+          "C"
+        ],
+        "eu": [
+          "P",
+          "Article 9 covered; high-risk detail summarised",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Risk understanding, monitoring, mitigation",
+          "L"
+        ],
+        "oecd": [
+          "P",
+          "Risk management recommendation",
+          "L"
+        ],
+        "ico": [
+          "P",
+          "Data protection risks referenced",
+          "C"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 clauses 6.1, 8.2 and 8.3; NIST Map, Measure and Manage; EU AI Act Article 9; Playbook governance; OECD risk management; ICO risk items."
+    },
+    {
+      "group": "Risk and assurance",
+      "theme": "Impact assessment",
+      "cells": {
+        "iso": [
+          "S",
+          "AI system impact assessment covered",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Map: context and impact",
+          "C"
+        ],
+        "eu": [
+          "P",
+          "FRIA and DPIA covered at summary level",
+          "C"
+        ],
+        "hmg": [
+          "P",
+          "Ethics themes and DPIA; no distinct impact assessment",
+          "L"
+        ],
+        "oecd": [
+          "N",
+          "",
+          "N"
+        ],
+        "ico": [
+          "P",
+          "DPIA covered; toolkit risk items referenced",
+          "C"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 clauses 6.1.4 and 8.4, A.5; NIST Map; EU AI Act fundamental rights impact assessment and conformity assessment; ICO data protection impact assessment; Playbook ethics themes."
+    },
+    {
+      "group": "Risk and assurance",
+      "theme": "Security and robustness",
+      "cells": {
+        "iso": [
+          "P",
+          "Security testing and threat modelling; no AI security section",
+          "L"
+        ],
+        "nist": [
+          "P",
+          "Secure and resilient: testing only",
+          "C"
+        ],
+        "eu": [
+          "P",
+          "Article 15 robustness and cybersecurity summarised",
+          "C"
+        ],
+        "hmg": [
+          "G",
+          "Secure by design and AI-specific threats not covered",
+          "C"
+        ],
+        "oecd": [
+          "P",
+          "Robustness, security and safety principle",
+          "C"
+        ],
+        "ico": [
+          "P",
+          "Security principle referenced",
+          "C"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 A.6.2.4 and the Annex C security objective; NIST secure and resilient; EU AI Act Article 15; Playbook principle 3 and security section; OECD robustness, security and safety; ICO security principle."
+    },
+    {
+      "group": "Risk and assurance",
+      "theme": "Assurance, audit and review",
+      "cells": {
+        "iso": [
+          "S",
+          "Internal audit and management review covered",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Measure and Manage: evaluation and review",
+          "C"
+        ],
+        "eu": [
+          "P",
+          "Conformity assessment summarised",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Assurance framework and review board",
+          "C"
+        ],
+        "oecd": [
+          "N",
+          "",
+          "N"
+        ],
+        "ico": [
+          "N",
+          "",
+          "N"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 clauses 9.2 and 9.3; NIST Measure and Manage; EU conformity assessment; Playbook assurance framework and review board."
+    },
+    {
+      "group": "Responsible AI principles",
+      "theme": "Transparency and explainability",
+      "cells": {
+        "iso": [
+          "S",
+          "Information for interested parties",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Explainable and interpretable",
+          "C"
+        ],
+        "eu": [
+          "S",
+          "Articles 13 and 50 covered",
+          "C"
+        ],
+        "hmg": [
+          "P",
+          "ATRS and chatbot labelling noted only",
+          "C"
+        ],
+        "oecd": [
+          "S",
+          "Transparency and explainability principle",
+          "C"
+        ],
+        "ico": [
+          "S",
+          "Transparency risks referenced",
+          "C"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 A.8; NIST explainable and interpretable; EU AI Act Articles 13 and 50; Playbook transparency theme and the ATRS; OECD transparency and explainability; ICO transparency."
+    },
+    {
+      "group": "Responsible AI principles",
+      "theme": "Fairness and non-discrimination",
+      "cells": {
+        "iso": [
+          "P",
+          "Fairness testing covered; objectives only",
+          "L"
+        ],
+        "nist": [
+          "S",
+          "Fair, with harmful bias managed",
+          "C"
+        ],
+        "eu": [
+          "P",
+          "Bias and the Equality Act covered",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Fairness, bias and discrimination",
+          "C"
+        ],
+        "oecd": [
+          "S",
+          "Human rights and fairness principle",
+          "C"
+        ],
+        "ico": [
+          "S",
+          "Fairness covered",
+          "C"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 Annex C fairness objective; NIST fair, with harmful bias managed; EU AI Act Article 10 (bias) and equality law; Playbook fairness, bias and discrimination; OECD fairness; ICO fairness."
+    },
+    {
+      "group": "Responsible AI principles",
+      "theme": "Privacy and data governance",
+      "cells": {
+        "iso": [
+          "S",
+          "Data controls: quality, provenance, preparation",
+          "C"
+        ],
+        "nist": [
+          "P",
+          "Privacy-enhanced: summarised",
+          "C"
+        ],
+        "eu": [
+          "P",
+          "Article 10 and UK GDPR overlap covered",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Data protection and privacy by design",
+          "C"
+        ],
+        "oecd": [
+          "P",
+          "Privacy within human rights principle",
+          "L"
+        ],
+        "ico": [
+          "S",
+          "UK GDPR covered extensively",
+          "C"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 A.7; NIST privacy-enhanced; EU AI Act Article 10 data governance; Playbook data protection and privacy; OECD privacy; ICO UK GDPR principles."
+    },
+    {
+      "group": "Responsible AI principles",
+      "theme": "Human oversight and contestability",
+      "cells": {
+        "iso": [
+          "P",
+          "Responsible use; oversight covered",
+          "L"
+        ],
+        "nist": [
+          "S",
+          "Human oversight within Govern and Manage",
+          "C"
+        ],
+        "eu": [
+          "S",
+          "Meaningful human review; Articles 14 and 26",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Meaningful human control",
+          "C"
+        ],
+        "oecd": [
+          "S",
+          "Human agency and oversight",
+          "C"
+        ],
+        "ico": [
+          "S",
+          "Three-part meaningful review test adopted",
+          "C"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 A.9; NIST human oversight in Govern and Manage; EU AI Act Articles 14 and 26; Playbook principle 4 and contestability and redress; OECD human agency and oversight; ICO meaningful human review."
+    },
+    {
+      "group": "Responsible AI principles",
+      "theme": "Societal and environmental impact",
+      "cells": {
+        "iso": [
+          "P",
+          "Climate and environmental objectives mentioned",
+          "L"
+        ],
+        "nist": [
+          "P",
+          "Societal harms in Map",
+          "L"
+        ],
+        "eu": [
+          "P",
+          "Fundamental rights and environment noted",
+          "L"
+        ],
+        "hmg": [
+          "P",
+          "Societal wellbeing covered in ethics",
+          "C"
+        ],
+        "oecd": [
+          "P",
+          "Inclusive growth and sustainability",
+          "C"
+        ],
+        "ico": [
+          "N",
+          "",
+          "N"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 A.5.5, clause 4.1 (climate) and the Annex C environmental objective; NIST societal harms in Map; Playbook societal wellbeing; OECD inclusive growth and sustainability."
+    },
+    {
+      "group": "Lifecycle and operations",
+      "theme": "Lifecycle management",
+      "cells": {
+        "iso": [
+          "S",
+          "Five-stage lifecycle and gates",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Applied across the lifecycle",
+          "C"
+        ],
+        "eu": [
+          "S",
+          "Provider lifecycle duties and post-market monitoring",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Five stages versus the Playbook's nine",
+          "C"
+        ],
+        "oecd": [
+          "N",
+          "",
+          "N"
+        ],
+        "ico": [
+          "P",
+          "Lifecycle stages referenced",
+          "L"
+        ]
+      },
+      "origin": "shared",
+      "basis": "ISO/IEC 42001 A.6 and clause 8.1; NIST applied across the lifecycle; EU provider lifecycle duties and post-market monitoring; Playbook principle 5 and its nine lifecycle stages; ICO lifecycle stages. Also a box of this guide (AI Project)."
+    },
+    {
+      "group": "Lifecycle and operations",
+      "theme": "Monitoring, incidents and improvement",
+      "cells": {
+        "iso": [
+          "S",
+          "Monitoring, incident response, corrective action",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Manage: monitoring and response",
+          "C"
+        ],
+        "eu": [
+          "S",
+          "Post-market monitoring and incident reporting",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Drift, monitoring, iteration",
+          "C"
+        ],
+        "oecd": [
+          "P",
+          "Accountability and monitoring",
+          "L"
+        ],
+        "ico": [
+          "P",
+          "Monitoring risks referenced",
+          "L"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 clauses 9.1 and 10, A.8.4; NIST Manage; EU post-market monitoring and serious incident reporting; Playbook monitoring and iteration; OECD accountability."
+    },
+    {
+      "group": "Lifecycle and operations",
+      "theme": "Documentation and records",
+      "cells": {
+        "iso": [
+          "S",
+          "Document control and templates",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Documentation across functions",
+          "C"
+        ],
+        "eu": [
+          "S",
+          "Technical documentation and logs",
+          "C"
+        ],
+        "hmg": [
+          "P",
+          "ATRS noted",
+          "L"
+        ],
+        "oecd": [
+          "N",
+          "",
+          "N"
+        ],
+        "ico": [
+          "P",
+          "Accountability records referenced",
+          "L"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 clause 7.5 and A.6.2.7; NIST documentation; EU technical documentation and logs; Playbook ATRS; ICO accountability records."
+    },
+    {
+      "group": "Lifecycle and operations",
+      "theme": "Third parties and procurement",
+      "cells": {
+        "iso": [
+          "S",
+          "Supplier check and allocating responsibilities",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Third-party risk within Govern",
+          "C"
+        ],
+        "eu": [
+          "S",
+          "Value chain roles",
+          "C"
+        ],
+        "hmg": [
+          "P",
+          "Public procurement mechanics out of scope",
+          "C"
+        ],
+        "oecd": [
+          "N",
+          "",
+          "N"
+        ],
+        "ico": [
+          "P",
+          "Processor and transfer risks via Regulation Briefing",
+          "L"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 A.10; NIST third-party risk in Govern; EU AI Act value-chain roles; Playbook Buying AI; ICO processors and transfers."
+    },
+    {
+      "group": "People and change",
+      "theme": "Skills, literacy and competence",
+      "cells": {
+        "iso": [
+          "S",
+          "Competence records and awareness",
+          "C"
+        ],
+        "nist": [
+          "S",
+          "Workforce within Govern",
+          "C"
+        ],
+        "eu": [
+          "S",
+          "Article 4 AI literacy",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Skills and learner groups",
+          "C"
+        ],
+        "oecd": [
+          "P",
+          "Skills recommendation",
+          "L"
+        ],
+        "ico": [
+          "N",
+          "",
+          "N"
+        ]
+      },
+      "origin": "shared",
+      "basis": "ISO/IEC 42001 clauses 7.2 and 7.3; NIST workforce; EU AI Act Article 4; Playbook principle 9; OECD skills. Also a pillar of this guide (AI Literacy)."
+    },
+    {
+      "group": "People and change",
+      "theme": "Stakeholder engagement and user research",
+      "cells": {
+        "iso": [
+          "P",
+          "Interested parties covered partly",
+          "L"
+        ],
+        "nist": [
+          "P",
+          "Stakeholder input in Map",
+          "L"
+        ],
+        "eu": [
+          "P",
+          "Information to affected persons",
+          "L"
+        ],
+        "hmg": [
+          "G",
+          "User research not covered; collaboration partly",
+          "C"
+        ],
+        "oecd": [
+          "P",
+          "Multi-stakeholder cooperation",
+          "L"
+        ],
+        "ico": [
+          "P",
+          "Consultation referenced",
+          "L"
+        ]
+      },
+      "origin": "frameworks",
+      "basis": "ISO/IEC 42001 clause 4.2; NIST stakeholder input in Map; EU information to affected persons; Playbook collaboration and user research; OECD multi-stakeholder cooperation."
+    },
+    {
+      "group": "People and change",
+      "theme": "Organisational readiness and capability",
+      "cells": {
+        "iso": [
+          "P",
+          "Resources covered; the guide adds a scored assessment",
+          "L"
+        ],
+        "nist": [
+          "N",
+          "",
+          "N"
+        ],
+        "eu": [
+          "N",
+          "",
+          "N"
+        ],
+        "hmg": [
+          "S",
+          "Team, skills and support structure",
+          "C"
+        ],
+        "oecd": [
+          "N",
+          "",
+          "N"
+        ],
+        "ico": [
+          "N",
+          "",
+          "N"
+        ]
+      },
+      "origin": "guide",
+      "basis": "A pillar of this guide (the AI Readiness Assessment). ISO/IEC 42001 clause 7.1 and A.4 touch resources; the Playbook covers team, skills and support structure. The other frameworks do not address it."
+    },
+    {
+      "group": "People and change",
+      "theme": "Adoption and change management",
+      "cells": {
+        "iso": [
+          "N",
+          "",
+          "N"
+        ],
+        "nist": [
+          "N",
+          "",
+          "N"
+        ],
+        "eu": [
+          "N",
+          "",
+          "N"
+        ],
+        "hmg": [
+          "P",
+          "Optional change team; the guide goes much further",
+          "L"
+        ],
+        "oecd": [
+          "N",
+          "",
+          "N"
+        ],
+        "ico": [
+          "N",
+          "",
+          "N"
+        ]
+      },
+      "origin": "guide",
+      "basis": "A pillar of this guide (AI Adoption and Change Management). The Playbook mentions an optional change team; the other frameworks do not address it."
+    },
+    {
+      "group": "People and change",
+      "theme": "Individual accountability and responsible use",
+      "cells": {
+        "iso": [
+          "S",
+          "Responsible use of AI systems covered",
+          "L"
+        ],
+        "nist": [
+          "P",
+          "Roles and responsibilities",
+          "L"
+        ],
+        "eu": [
+          "P",
+          "Deployer duties and literacy",
+          "L"
+        ],
+        "hmg": [
+          "P",
+          "Human control and skills",
+          "L"
+        ],
+        "oecd": [
+          "P",
+          "Accountability principle",
+          "L"
+        ],
+        "ico": [
+          "N",
+          "",
+          "N"
+        ]
+      },
+      "origin": "guide",
+      "basis": "A level of responsibility in this guide. ISO/IEC 42001 A.9 (responsible use) touches it; the other frameworks cover it only lightly."
+    },
+    {
+      "group": "Legal",
+      "theme": "Legal and regulatory compliance (UK and EU)",
+      "cells": {
+        "iso": [
+          "S",
+          "Legal requirements as context",
+          "L"
+        ],
+        "nist": [
+          "N",
+          "",
+          "N"
+        ],
+        "eu": [
+          "S",
+          "Regulation Briefing and UK guide",
+          "C"
+        ],
+        "hmg": [
+          "S",
+          "Legal considerations and UK applicability",
+          "C"
+        ],
+        "oecd": [
+          "N",
+          "",
+          "N"
+        ],
+        "ico": [
+          "S",
+          "UK GDPR and the DUAA covered",
+          "C"
+        ]
+      },
+      "origin": "shared",
+      "basis": "ISO/IEC 42001 clause 4.1 (legal requirements); EU AI Act; Playbook legal considerations; ICO UK GDPR. Also a pillar of this guide (AI Compliance)."
+    }
+  ],
+  "themes_note": "The 22 themes are a grouping chosen by the author, not an official taxonomy. origin: guide = a pillar of this guide that the frameworks barely address; frameworks = a theme that recurs across the external frameworks; shared = both. See internal/coverage-heatmap-method.md."
+}

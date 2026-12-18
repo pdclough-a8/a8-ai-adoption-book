@@ -1,0 +1,13 @@
+{
+  "note": "Short descriptions of each readiness pillar, shown on the Assessments page. Hand-maintained to match the AI Readiness Briefing (Section 3.1). A test fails if a pillar in readiness-framework.json has no description here.",
+  "descriptions": {
+    "D1": "A documented strategy linked to business goals, active sponsorship, defined outcomes, a build/buy/partner stance, and a funded roadmap that accounts for the cost of scaling.",
+    "D2": "Data inventory and ownership, quality, access, architecture and privacy controls. A hard prerequisite: better models, talent or governance cannot compensate for unusable data.",
+    "D3": "Compute, deployment and monitoring practice, AI embedded in real workflows, tool selection, and security and cost settings.",
+    "D4": "Access to AI expertise, leadership literacy, training and change support, trust in outputs, and openness to experimentation.",
+    "D5": "Governance structure, risk assessment, output evaluation and monitoring, vendor due diligence, and regulatory awareness.",
+    "D6": "The operating model and guidance for AI, process redesign, fallback plans, process metrics, and continuous improvement.",
+    "D7": "Use-case prioritisation, value tracking, a defined route to production before the pilot starts, review and retirement of initiatives, and sharing of lessons.",
+    "D8": "Autonomy limits, access scoping, audit trail, kill switch, and evaluation of AI agents. Optional: switched on for organisations using or planning autonomous agents."
+  }
+}

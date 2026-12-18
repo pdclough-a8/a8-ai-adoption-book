@@ -1,0 +1,183 @@
+{
+  "note": "Content for the Levels view of the framework diagram. Enterprise and project text comes from the enterprise/project matrix and lifecycle decks. Individual-level text is a DRAFT built from the AI Ethics and Responsible AI course and needs owner review.",
+  "levels": [
+    {
+      "id": "regulation",
+      "name": "Government, legal and sector",
+      "tagline": "External regulation: a boundary the organisation does not design",
+      "who": "Legislators and regulators",
+      "summary": "The EU AI Act, UK GDPR, sector regulators (FCA, MHRA, ICO and others) and international standards set the minimum. An organisation operates within this boundary and evidences that it does; it cannot negotiate it.",
+      "triad": null,
+      "links": [
+        {
+          "label": "AI Regulation Briefing",
+          "url": "/briefings/regulation"
+        },
+        {
+          "label": "AI Compliance Briefing",
+          "url": "/briefings/compliance"
+        }
+      ]
+    },
+    {
+      "id": "responsible-ai",
+      "name": "Responsible AI",
+      "tagline": "Developing and using AI responsibly",
+      "who": "Everyone, at every level",
+      "summary": "The outer layer for everything inside. Responsible AI is not a separate activity: it is what an organisation has when ethics, compliance and governance work together, from the boardroom to the individual using a tool. It applies to AI you build and AI you use.",
+      "triad": null,
+      "links": [
+        {
+          "label": "Responsible AI Briefing",
+          "url": "/briefings/responsible-ai"
+        },
+        {
+          "label": "AI Ethics Briefing",
+          "url": "/briefings/ethics"
+        }
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "tagline": "Sets the ethics, compliance and governance framework",
+      "who": "Leadership, the governance function, risk, legal and the data protection officer",
+      "summary": "Standing, set-once-and-maintained capability. Strategy, readiness, literacy and adoption shape this level; it in turn sets the policy that projects and individuals work within. Largely extends existing risk, audit and legal functions rather than creating new ones.",
+      "triad": {
+        "ethics": [
+          "AI principles (typically 5 to 7)",
+          "An ethics review process with authority to require changes",
+          "Sector-specific adaptation of the principles"
+        ],
+        "compliance": [
+          "A reference standard (ISO/IEC 42001, NIST AI RMF)",
+          "A risk-tier classification framework and AI use policy",
+          "A live AI system inventory"
+        ],
+        "governance": [
+          "A named accountable executive and a steering committee",
+          "A risk appetite statement and risk taxonomy",
+          "Three lines of defence extended to cover AI"
+        ]
+      },
+      "links": [
+        {
+          "label": "Organisation blueprint",
+          "url": "/blueprint"
+        },
+        {
+          "label": "AI Readiness Assessment",
+          "url": "/assessments"
+        },
+        {
+          "label": "AI Governance Briefing",
+          "url": "/briefings/governance"
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "name": "Project",
+      "tagline": "Operates within enterprise policy",
+      "who": "The accountable owner, delivery team, change lead, model assurance and security",
+      "summary": "The same triad applied to one specific system, repeated for every project, through the delivery lifecycle you already run. This is where enterprise capability turns into a trustworthy system, with evidence at each gate.",
+      "triad": {
+        "ethics": [
+          "Initial ethical impact assessment and stakeholder engagement",
+          "Fairness testing across sub-populations",
+          "Documented mitigations built in"
+        ],
+        "compliance": [
+          "DPIA and other impact assessments",
+          "Vendor due diligence and model documentation",
+          "Conformity or self-assessment and ongoing monitoring"
+        ],
+        "governance": [
+          "A named accountable owner and a risk log",
+          "Independent model review and sign-off gates with named evidence",
+          "A go/no-go record, a human-review log and a decommissioning plan"
+        ]
+      },
+      "links": [
+        {
+          "label": "Project blueprint",
+          "url": "/blueprint#project"
+        },
+        {
+          "label": "AI Project Lifecycle Briefing",
+          "url": "/briefings/project-lifecycle"
+        },
+        {
+          "label": "AI Project Readiness Assessment",
+          "url": "/assessments"
+        }
+      ]
+    },
+    {
+      "id": "individual",
+      "name": "Individual",
+      "tagline": "Exercises judgement within the boundary",
+      "status": "draft",
+      "who": "Anyone working on or with AI: builders, configurers, approvers and everyday users",
+      "summary": "Policy and process cannot cover every prompt, output or decision. At this level Responsible AI is personal: anyone working on or with AI is accountable for what they build, approve, send or act on, using judgement and acting as a genuine human in the loop rather than a rubber stamp. ISO/IEC 42001 touches this in A.9 (use of AI systems) but gives no model for individuals.",
+      "triad": {
+        "ethics": [
+          "Ask whether AI is the right tool, and who could be harmed if it goes wrong",
+          "Notice what the tool is not built for, and treat unfamiliar territory with more scepticism",
+          "Disclose when AI helped produce your work"
+        ],
+        "compliance": [
+          "Follow the acceptable-use policy",
+          "Decide, prompt by prompt, what you are allowed to paste in",
+          "Use approved tools, and report anything unexpected, such as access you did not expect to have"
+        ],
+        "governance": [
+          "Own the outcome: whoever sends, publishes or acts on an AI output is accountable for it, not the tool",
+          "Verify before you rely: check the citation, run the code, sanity-check the number",
+          "Be the oversight: have the authority and time to override, and know who to tell when something looks wrong"
+        ]
+      },
+      "links": [
+        {
+          "label": "AI Literacy Briefing",
+          "url": "/briefings/literacy"
+        },
+        {
+          "label": "Personal accountability",
+          "url": "/briefings/responsible-ai"
+        },
+        {
+          "label": "AI Ethics and Responsible AI course",
+          "url": "/resources/ai-ethics-course"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "strategy",
+      "name": "AI strategy",
+      "sub": "Define vision",
+      "url": "/briefings/strategy"
+    },
+    {
+      "id": "readiness",
+      "name": "AI readiness",
+      "sub": "Assess gaps",
+      "url": "/briefings/readiness"
+    },
+    {
+      "id": "literacy",
+      "name": "AI literacy",
+      "sub": "Build skills",
+      "url": "/briefings/literacy"
+    },
+    {
+      "id": "adoption",
+      "name": "AI adoption & change",
+      "sub": "Change and scale",
+      "url": "/briefings/adoption-change-management",
+      "dashed": true
+    }
+  ]
+}

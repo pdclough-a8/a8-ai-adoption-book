@@ -1,0 +1,12 @@
+{
+  "note": "Sign-off gates and typical evidence, from the AI Project Lifecycle Briefing (Section 4.1).",
+  "gates": [
+    { "gate": "Data access and use", "evidence": "DPIA (and equivalent data impact assessment)" },
+    { "gate": "Algorithmic/model assurance", "evidence": "Model validation report, independent review minutes" },
+    { "gate": "Security", "evidence": "Security impact assessment, accreditation record" },
+    { "gate": "Architecture/infrastructure", "evidence": "Design review record, architecture board minutes" },
+    { "gate": "Change management readiness", "evidence": "Readiness assessment, go/no-go report" },
+    { "gate": "Independent (2nd-line) assurance", "evidence": "Assurance sample report" },
+    { "gate": "Overall go-live", "evidence": "Consolidated evidence pack referencing all of the above" }
+  ]
+}

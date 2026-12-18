@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 1254" width="1130" height="1254" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="The assessment process from framing to repeating, with the inputs and outputs of each stage and three loops back for refinement">
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#555"/></marker></defs>
+<rect width="1130" height="1254" fill="#ffffff"/>
+<text x="20" y="30" font-size="15" font-weight="700" fill="#333">Inputs</text>
+<text x="330" y="30" font-size="15" font-weight="700" fill="#333">Stage</text>
+<text x="670" y="30" font-size="15" font-weight="700" fill="#333">Outputs</text>
+<rect x="20" y="54" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="44" y="76" font-size="12" fill="#222">Client brief and use cases</text>
+<circle cx="36" cy="72" r="2" fill="#555"/>
+<text x="44" y="94" font-size="12" fill="#222">Sponsor conversation</text>
+<circle cx="36" cy="90" r="2" fill="#555"/>
+<text x="44" y="112" font-size="12" fill="#222">The pre-read</text>
+<circle cx="36" cy="108" r="2" fill="#555"/>
+<rect x="330" y="54" width="300" height="124" rx="8" fill="#e6e6e6" stroke="#3d3d3d" stroke-width="2"/>
+<text x="342" y="74" font-size="11" font-weight="700" fill="#3d3d3d">BEFORE</text>
+<text x="342" y="96" font-size="17" font-weight="700" fill="#111">1. Frame</text>
+<text x="342" y="118" font-size="12.5" fill="#222">Agree the AI in scope, the ambition and</text>
+<text x="342" y="134" font-size="12.5" fill="#222">what matters most to the client</text>
+<rect x="670" y="54" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="694" y="76" font-size="12" fill="#222">AI in use and the ambition</text>
+<circle cx="686" cy="72" r="2" fill="#555"/>
+<text x="694" y="94" font-size="12" fill="#222">Targets and client priorities recorded</text>
+<circle cx="686" cy="90" r="2" fill="#555"/>
+<text x="694" y="109" font-size="12" fill="#222">(targets recommended, not required)</text>
+<text x="694" y="127" font-size="12" fill="#222">Notes on the Start page</text>
+<circle cx="686" cy="123" r="2" fill="#555"/>
+<line x1="290" y1="116.0" x2="328" y2="116.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="630" y1="116.0" x2="668" y2="116.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="480.0" y1="178" x2="480.0" y2="202" stroke="#555" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="20" y="204" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="44" y="226" font-size="12" fill="#222">Who answers which dimension</text>
+<circle cx="36" cy="222" r="2" fill="#555"/>
+<text x="44" y="244" font-size="12" fill="#222">The scoring form</text>
+<circle cx="36" cy="240" r="2" fill="#555"/>
+<rect x="330" y="204" width="300" height="124" rx="8" fill="#e6e6e6" stroke="#3d3d3d" stroke-width="2"/>
+<text x="342" y="224" font-size="11" font-weight="700" fill="#3d3d3d">BEFORE</text>
+<text x="342" y="246" font-size="17" font-weight="700" fill="#111">2. Collect</text>
+<text x="342" y="268" font-size="12.5" fill="#222">Each person scores their areas as things</text>
+<text x="342" y="284" font-size="12.5" fill="#222">are today</text>
+<rect x="670" y="204" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="694" y="226" font-size="12" fill="#222">One file per person: scores and notes</text>
+<circle cx="686" cy="222" r="2" fill="#555"/>
+<line x1="290" y1="266.0" x2="328" y2="266.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="630" y1="266.0" x2="668" y2="266.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="480.0" y1="328" x2="480.0" y2="352" stroke="#555" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="20" y="354" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="44" y="376" font-size="12" fill="#222">The response files</text>
+<circle cx="36" cy="372" r="2" fill="#555"/>
+<rect x="330" y="354" width="300" height="124" rx="8" fill="#f4f4f4" stroke="#3d3d3d" stroke-width="2"/>
+<text x="342" y="374" font-size="11" font-weight="700" fill="#3d3d3d">DURING</text>
+<text x="342" y="396" font-size="17" font-weight="700" fill="#111">3. Consolidate</text>
+<text x="342" y="418" font-size="12.5" fill="#222">Load the files on Compare and see where</text>
+<text x="342" y="434" font-size="12.5" fill="#222">people agree</text>
+<rect x="670" y="354" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="694" y="376" font-size="12" fill="#222">Proposed consolidated scores</text>
+<circle cx="686" cy="372" r="2" fill="#555"/>
+<text x="694" y="394" font-size="12" fill="#222">Questions that need a decision</text>
+<circle cx="686" cy="390" r="2" fill="#555"/>
+<line x1="290" y1="416.0" x2="328" y2="416.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="630" y1="416.0" x2="668" y2="416.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="480.0" y1="478" x2="480.0" y2="502" stroke="#555" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="20" y="504" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="44" y="526" font-size="12" fill="#222">Questions that need a decision</text>
+<circle cx="36" cy="522" r="2" fill="#555"/>
+<text x="44" y="544" font-size="12" fill="#222">Evidence and notes</text>
+<circle cx="36" cy="540" r="2" fill="#555"/>
+<rect x="330" y="504" width="300" height="124" rx="8" fill="#f4f4f4" stroke="#3d3d3d" stroke-width="2"/>
+<text x="342" y="524" font-size="11" font-weight="700" fill="#3d3d3d">DURING</text>
+<text x="342" y="546" font-size="17" font-weight="700" fill="#111">4. Refine</text>
+<text x="342" y="568" font-size="12.5" fill="#222">Discuss the differences, check evidence,</text>
+<text x="342" y="584" font-size="12.5" fill="#222">agree each score</text>
+<rect x="670" y="504" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="694" y="526" font-size="12" fill="#222">Agreed final scores (the assessment)</text>
+<circle cx="686" cy="522" r="2" fill="#555"/>
+<text x="694" y="544" font-size="12" fill="#222">A dated copy saved</text>
+<circle cx="686" cy="540" r="2" fill="#555"/>
+<line x1="290" y1="566.0" x2="328" y2="566.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="630" y1="566.0" x2="668" y2="566.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="480.0" y1="628" x2="480.0" y2="652" stroke="#555" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="20" y="654" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="44" y="676" font-size="12" fill="#222">Final scores</text>
+<circle cx="36" cy="672" r="2" fill="#555"/>
+<text x="44" y="694" font-size="12" fill="#222">Targets (if set), client priorities</text>
+<circle cx="36" cy="690" r="2" fill="#555"/>
+<rect x="330" y="654" width="300" height="124" rx="8" fill="#d6d6d6" stroke="#3d3d3d" stroke-width="2"/>
+<text x="342" y="674" font-size="11" font-weight="700" fill="#3d3d3d">AFTER</text>
+<text x="342" y="696" font-size="17" font-weight="700" fill="#111">5. Interpret</text>
+<text x="342" y="718" font-size="12.5" fill="#222">Read the results against any targets and</text>
+<text x="342" y="734" font-size="12.5" fill="#222">the client priorities</text>
+<rect x="670" y="654" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="694" y="676" font-size="12" fill="#222">Today, and target and gap if set</text>
+<circle cx="686" cy="672" r="2" fill="#555"/>
+<text x="694" y="694" font-size="12" fill="#222">Client priorities, and where they stand</text>
+<circle cx="686" cy="690" r="2" fill="#555"/>
+<line x1="290" y1="716.0" x2="328" y2="716.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="630" y1="716.0" x2="668" y2="716.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="480.0" y1="778" x2="480.0" y2="802" stroke="#555" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="20" y="804" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="44" y="826" font-size="12" fill="#222">Final scores and client priorities</text>
+<circle cx="36" cy="822" r="2" fill="#555"/>
+<text x="44" y="844" font-size="12" fill="#222">Each action's effort and timing</text>
+<circle cx="36" cy="840" r="2" fill="#555"/>
+<rect x="330" y="804" width="300" height="124" rx="8" fill="#d6d6d6" stroke="#3d3d3d" stroke-width="2"/>
+<text x="342" y="824" font-size="11" font-weight="700" fill="#3d3d3d">AFTER</text>
+<text x="342" y="846" font-size="17" font-weight="700" fill="#111">6. Plan</text>
+<text x="342" y="868" font-size="12.5" fill="#222">Score and order the actions, then build</text>
+<text x="342" y="884" font-size="12.5" fill="#222">the roadmap</text>
+<rect x="670" y="804" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="694" y="826" font-size="12" fill="#222">Priority actions: Impact x Effort x</text>
+<circle cx="686" cy="822" r="2" fill="#555"/>
+<text x="694" y="841" font-size="12" fill="#222">Timing, Do first pinned</text>
+<text x="694" y="859" font-size="12" fill="#222">Roadmap, report and client view</text>
+<circle cx="686" cy="855" r="2" fill="#555"/>
+<line x1="290" y1="866.0" x2="328" y2="866.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="630" y1="866.0" x2="668" y2="866.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="480.0" y1="928" x2="480.0" y2="952" stroke="#555" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="20" y="954" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="44" y="976" font-size="12" fill="#222">The client's updates</text>
+<circle cx="36" cy="972" r="2" fill="#555"/>
+<text x="44" y="994" font-size="12" fill="#222">Dated copies of each assessment</text>
+<circle cx="36" cy="990" r="2" fill="#555"/>
+<rect x="330" y="954" width="300" height="124" rx="8" fill="#d6d6d6" stroke="#3d3d3d" stroke-width="2"/>
+<text x="342" y="974" font-size="11" font-weight="700" fill="#3d3d3d">AFTER</text>
+<text x="342" y="996" font-size="17" font-weight="700" fill="#111">7. Track and repeat</text>
+<text x="342" y="1018" font-size="12.5" fill="#222">The client tracks progress, then you</text>
+<text x="342" y="1034" font-size="12.5" fill="#222">repeat and review any targets</text>
+<rect x="670" y="954" width="270" height="124" rx="8" fill="#fafafa" stroke="#bbb"/>
+<text x="694" y="976" font-size="12" fill="#222">Progress on actions</text>
+<circle cx="686" cy="972" r="2" fill="#555"/>
+<text x="694" y="994" font-size="12" fill="#222">Change in scores over time</text>
+<circle cx="686" cy="990" r="2" fill="#555"/>
+<text x="694" y="1012" font-size="12" fill="#222">Targets reviewed (if set)</text>
+<circle cx="686" cy="1008" r="2" fill="#555"/>
+<line x1="290" y1="1016.0" x2="328" y2="1016.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="630" y1="1016.0" x2="668" y2="1016.0" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M940 580.0 H960 V430.0 H941" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<circle cx="960" cy="505.0" r="11" fill="#333333"/>
+<text x="960" y="510.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<path d="M940 730.0 H1000 V130.0 H941" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<circle cx="1000" cy="430.0" r="11" fill="#333333"/>
+<text x="1000" y="435.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<path d="M940 1030.0 H1040 V580.0 H941" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<circle cx="1040" cy="805.0" r="11" fill="#333333"/>
+<text x="1040" y="810.0" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+<text x="20" y="1124" font-size="14" font-weight="700" fill="#333">The dashed loops: the process is iterative, not a single pass</text>
+<circle cx="31" cy="1144" r="10" fill="#333333"/><text x="31" y="1148" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="52" y="1148" font-size="13" fill="#222">Scores change as you discuss them: edit, save a dated copy and compare again.</text>
+<circle cx="31" cy="1174" r="10" fill="#333333"/><text x="31" y="1178" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="52" y="1178" font-size="13" fill="#222">Seeing the gaps changes a target or client priority; each change is kept as a record.</text>
+<circle cx="31" cy="1204" r="10" fill="#333333"/><text x="31" y="1208" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+<text x="52" y="1208" font-size="13" fill="#222">Repeat every 6 to 12 months and compare with the earlier dated copy.</text>
+</svg>

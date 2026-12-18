@@ -1,0 +1,193 @@
+{
+  "note": "Source: AI_Project_Lifecycle_Sequence.pptx. Pre-project is an unscored lead-in; the five scored stages match the AI Project Readiness Assessment.",
+  "stages": [
+    {
+      "key": "pre-project",
+      "name": "Pre-project",
+      "scored": false
+    },
+    {
+      "key": "initiate-plan",
+      "name": "Initiate & Plan",
+      "scored": true
+    },
+    {
+      "key": "design-develop-train",
+      "name": "Design, Develop & Train",
+      "scored": true
+    },
+    {
+      "key": "deploy",
+      "name": "Deploy",
+      "scored": true
+    },
+    {
+      "key": "operate-monitor",
+      "name": "Operate & Monitor",
+      "scored": true
+    },
+    {
+      "key": "decommission",
+      "name": "Decommission",
+      "scored": true
+    }
+  ],
+  "rows": [
+    {
+      "topic": "AI Strategy",
+      "node": "strategy",
+      "cells": {
+        "pre-project": [
+          "Define the problem and make the business case",
+          "Link the project's objectives to your AI strategy"
+        ],
+        "initiate-plan": [
+          "Write down what is in and out of scope",
+          "Plan the route from pilot to production before the pilot starts"
+        ],
+        "design-develop-train": [],
+        "deploy": [],
+        "operate-monitor": [],
+        "decommission": []
+      }
+    },
+    {
+      "topic": "AI Readiness",
+      "node": "readiness",
+      "cells": {
+        "pre-project": [],
+        "initiate-plan": [
+          "Check that the data and infrastructure that you need are available and usable",
+          "Check the team has the skills and capacity",
+          "Review the technology that this will need to fit with"
+        ],
+        "design-develop-train": [],
+        "deploy": [],
+        "operate-monitor": [],
+        "decommission": []
+      }
+    },
+    {
+      "topic": "AI Ethics",
+      "node": "ethics",
+      "cells": {
+        "pre-project": [],
+        "initiate-plan": [
+          "Assess who could be affected, and how, before you start",
+          "Start talking to the people affected",
+          "Choose and document the fairness definition that applies to this system, and gather the values of those affected"
+        ],
+        "design-develop-train": [
+          "Build in and document the mitigations for the risks that you identified",
+          "Test whether the system works fairly for different groups of people"
+        ],
+        "deploy": [
+          "Finalise the impact assessment for the live system",
+          "Keep engaging the people affected"
+        ],
+        "operate-monitor": [
+          "Re-test regularly for unfair outcomes and for drift",
+          "Give people a way to question or give feedback on the explanations that they receive"
+        ],
+        "decommission": []
+      }
+    },
+    {
+      "topic": "AI Compliance",
+      "node": "compliance",
+      "cells": {
+        "pre-project": [],
+        "initiate-plan": [
+          "Complete a data protection impact assessment (DPIA) and other impact assessments",
+          "Check suppliers before committing"
+        ],
+        "design-develop-train": [
+          "Document the model: its purpose, data, limits and test results"
+        ],
+        "deploy": [
+          "Update the DPIA to reflect the live system",
+          "Complete any conformity assessment or self-assessment that applies",
+          "Prepare instructions for users and any public disclosures"
+        ],
+        "operate-monitor": [
+          "Keep monitoring security",
+          "Monitor for drift, and delete or anonymise data that you no longer need",
+          "Re-check the system's purpose if its use or context changes",
+          "Keep your plan for telling customers, regulators and the public about AI use, changes and incidents up to date"
+        ],
+        "decommission": [
+          "Archive or delete data in line with your retention policy"
+        ]
+      }
+    },
+    {
+      "topic": "AI Literacy",
+      "node": "literacy",
+      "cells": {
+        "pre-project": [],
+        "initiate-plan": [],
+        "design-develop-train": [
+          "Train the project team for their roles, including those who will review the AI's outputs"
+        ],
+        "deploy": [
+          "Give users and affected people clear guidance",
+          "Tell people what is changing and why"
+        ],
+        "operate-monitor": [],
+        "decommission": []
+      }
+    },
+    {
+      "topic": "AI Change Management",
+      "node": "adoption",
+      "cells": {
+        "pre-project": [],
+        "initiate-plan": [
+          "Appoint a change lead, separate from the technical lead"
+        ],
+        "design-develop-train": [
+          "Diagnose where teams are stuck on the change, for example using ADKAR"
+        ],
+        "deploy": [
+          "Communicate the go-live to everyone affected"
+        ],
+        "operate-monitor": [
+          "Track whether people are still using it after 30, 60 and 90 days"
+        ],
+        "decommission": []
+      }
+    },
+    {
+      "topic": "AI Governance",
+      "node": "governance",
+      "cells": {
+        "pre-project": [
+          "Name one accountable owner for the project"
+        ],
+        "initiate-plan": [
+          "Start a risk log for the project",
+          "Think through other ways that it could be used, and who could be harmed"
+        ],
+        "design-develop-train": [
+          "Get the model reviewed by someone independent of the team",
+          "Try to break it: red teaming and threat modelling before launch, repeated after"
+        ],
+        "deploy": [
+          "Record the go or no-go decision against criteria agreed in advance",
+          "Require named evidence, not just approval, at each sign-off gate",
+          "For a high-stakes system, check it against the trustworthiness characteristics and record the trade-offs made"
+        ],
+        "operate-monitor": [
+          "Keep a log of times humans overrode the AI",
+          "Test that human review still works, for example with a deliberately poor recommendation",
+          "Test that you can switch the system off or restrict it",
+          "Log and respond to incidents and user concerns, feeding fixes back into the risk log"
+        ],
+        "decommission": [
+          "Write a plan for retiring the system",
+          "Capture lessons learned and feed them back to the organisation"
+        ]
+      }
+    }
+  ]
+}

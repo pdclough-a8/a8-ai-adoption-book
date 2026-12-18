@@ -1,0 +1,396 @@
+{
+  "note": "Typical owner and approver for each blueprint activity. A suggested starting point to adapt to your organisation. Keys match the blueprint tick keys (org:topic:index and prj:topic:stage:index). A test fails if an activity has no owner.",
+  "roles": [
+    {
+      "id": "SPONSOR",
+      "name": "Board / executive sponsor",
+      "short": "Sponsor"
+    },
+    {
+      "id": "AE",
+      "name": "Accountable executive",
+      "short": "Accountable exec"
+    },
+    {
+      "id": "GC",
+      "name": "AI governance committee",
+      "short": "Committee"
+    },
+    {
+      "id": "LEAD",
+      "name": "AI lead",
+      "short": "AI lead"
+    },
+    {
+      "id": "SO",
+      "name": "System owner",
+      "short": "System owner"
+    },
+    {
+      "id": "DL",
+      "name": "Delivery lead",
+      "short": "Delivery lead"
+    },
+    {
+      "id": "SPEC",
+      "name": "Specialist functions (legal, data protection, security, risk)",
+      "short": "Specialists"
+    },
+    {
+      "id": "ASSUR",
+      "name": "Assurance / audit",
+      "short": "Assurance"
+    },
+    {
+      "id": "USERS",
+      "name": "Users",
+      "short": "Users"
+    }
+  ],
+  "owners": {
+    "org:governance:0": {
+      "owner": "AE",
+      "approver": "SPONSOR"
+    },
+    "org:governance:1": {
+      "owner": "SPEC",
+      "approver": "SPONSOR"
+    },
+    "org:governance:2": {
+      "owner": "LEAD",
+      "approver": "GC"
+    },
+    "org:governance:3": {
+      "owner": "AE",
+      "approver": "SPONSOR"
+    },
+    "org:governance:4": {
+      "owner": "AE",
+      "approver": "SPONSOR"
+    },
+    "org:governance:5": {
+      "owner": "GC",
+      "approver": "AE"
+    },
+    "org:governance:6": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:governance:7": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:governance:8": {
+      "owner": "LEAD",
+      "approver": "GC"
+    },
+    "org:compliance:0": {
+      "owner": "LEAD",
+      "approver": "GC"
+    },
+    "org:compliance:1": {
+      "owner": "SPEC",
+      "approver": "GC"
+    },
+    "org:compliance:2": {
+      "owner": "LEAD",
+      "approver": "GC"
+    },
+    "org:compliance:3": {
+      "owner": "LEAD",
+      "approver": "GC"
+    },
+    "org:compliance:4": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:compliance:5": {
+      "owner": "SPEC",
+      "approver": "GC"
+    },
+    "org:compliance:6": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:compliance:7": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:strategy:0": {
+      "owner": "AE",
+      "approver": "SPONSOR"
+    },
+    "org:strategy:1": {
+      "owner": "LEAD",
+      "approver": "GC"
+    },
+    "org:strategy:2": {
+      "owner": "AE",
+      "approver": "GC"
+    },
+    "org:strategy:3": {
+      "owner": "AE",
+      "approver": "SPONSOR"
+    },
+    "org:ethics:0": {
+      "owner": "LEAD",
+      "approver": "GC"
+    },
+    "org:ethics:1": {
+      "owner": "GC",
+      "approver": "AE"
+    },
+    "org:ethics:2": {
+      "owner": "SPEC",
+      "approver": "GC"
+    },
+    "org:readiness:0": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:readiness:1": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:readiness:2": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:literacy:0": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:literacy:1": {
+      "owner": "LEAD",
+      "approver": "GC"
+    },
+    "org:literacy:2": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:literacy:3": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:adoption:0": {
+      "owner": "AE",
+      "approver": "SPONSOR"
+    },
+    "org:adoption:1": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:adoption:2": {
+      "owner": "AE",
+      "approver": "SPONSOR"
+    },
+    "prj:strategy:pre-project:0": {
+      "owner": "SO",
+      "approver": "AE"
+    },
+    "prj:strategy:pre-project:1": {
+      "owner": "SO",
+      "approver": "AE"
+    },
+    "prj:strategy:initiate-plan:0": {
+      "owner": "SO",
+      "approver": "AE"
+    },
+    "prj:readiness:initiate-plan:0": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:readiness:initiate-plan:1": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:readiness:initiate-plan:2": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:ethics:initiate-plan:0": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:ethics:initiate-plan:1": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:ethics:design-develop-train:0": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:ethics:design-develop-train:1": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:ethics:deploy:0": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:ethics:deploy:1": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:ethics:operate-monitor:0": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:ethics:operate-monitor:1": {
+      "owner": "SO",
+      "approver": "LEAD"
+    },
+    "prj:compliance:initiate-plan:0": {
+      "owner": "SO",
+      "approver": "SPEC"
+    },
+    "prj:compliance:initiate-plan:1": {
+      "owner": "SPEC",
+      "approver": "SO"
+    },
+    "prj:compliance:design-develop-train:0": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:compliance:deploy:0": {
+      "owner": "SO",
+      "approver": "SPEC"
+    },
+    "prj:compliance:deploy:1": {
+      "owner": "SPEC",
+      "approver": "AE"
+    },
+    "prj:compliance:deploy:2": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:compliance:operate-monitor:0": {
+      "owner": "SPEC",
+      "approver": "SO"
+    },
+    "prj:compliance:operate-monitor:1": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:compliance:operate-monitor:2": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:compliance:operate-monitor:3": {
+      "owner": "SO",
+      "approver": "AE"
+    },
+    "prj:compliance:decommission:0": {
+      "owner": "DL",
+      "approver": "SPEC"
+    },
+    "prj:literacy:design-develop-train:0": {
+      "owner": "LEAD",
+      "approver": "SO"
+    },
+    "prj:literacy:deploy:0": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:literacy:deploy:1": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:adoption:initiate-plan:0": {
+      "owner": "SO",
+      "approver": "AE"
+    },
+    "prj:adoption:design-develop-train:0": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:adoption:deploy:0": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:adoption:operate-monitor:0": {
+      "owner": "SO",
+      "approver": "LEAD"
+    },
+    "prj:governance:pre-project:0": {
+      "owner": "AE",
+      "approver": "GC"
+    },
+    "prj:governance:initiate-plan:0": {
+      "owner": "SO",
+      "approver": "LEAD"
+    },
+    "prj:governance:initiate-plan:1": {
+      "owner": "SO",
+      "approver": "LEAD"
+    },
+    "prj:governance:design-develop-train:0": {
+      "owner": "ASSUR",
+      "approver": "LEAD"
+    },
+    "prj:governance:deploy:0": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:governance:deploy:1": {
+      "owner": "DL",
+      "approver": "GC"
+    },
+    "prj:governance:operate-monitor:0": {
+      "owner": "USERS",
+      "approver": "SO"
+    },
+    "prj:governance:operate-monitor:1": {
+      "owner": "ASSUR",
+      "approver": "SO"
+    },
+    "prj:governance:operate-monitor:2": {
+      "owner": "DL",
+      "approver": "SO"
+    },
+    "prj:governance:decommission:0": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:governance:decommission:1": {
+      "owner": "SO",
+      "approver": "LEAD"
+    },
+    "org:adoption:3": {
+      "owner": "LEAD",
+      "approver": "AE"
+    },
+    "org:governance:9": {
+      "owner": "SPEC",
+      "approver": "AE"
+    },
+    "org:compliance:8": {
+      "owner": "SPEC",
+      "approver": "GC"
+    },
+    "org:compliance:9": {
+      "owner": "SPEC",
+      "approver": "GC"
+    },
+    "prj:strategy:initiate-plan:1": {
+      "owner": "SO",
+      "approver": "AE"
+    },
+    "prj:ethics:initiate-plan:2": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:governance:design-develop-train:1": {
+      "owner": "ASSUR",
+      "approver": "LEAD"
+    },
+    "prj:governance:deploy:2": {
+      "owner": "SO",
+      "approver": "GC"
+    },
+    "prj:governance:operate-monitor:3": {
+      "owner": "DL",
+      "approver": "SO"
+    }
+  }
+}

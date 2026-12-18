@@ -1,0 +1,150 @@
+{
+  "note": "Source: AI_Enterprise_Project_Matrix.pptx (readiness row aligned to the eight-pillar assessment)",
+  "topics": [
+    {
+      "topic": "AI Governance",
+      "node": "governance",
+      "standards_coverage": "full",
+      "enterprise": [
+        "Set up an AI steering committee or working group",
+        "State how much AI risk you are willing to accept",
+        "Build an AI risk register covering the main types of AI risk",
+        "Apply the three lines model to AI",
+        "Have top management approve an AI policy",
+        "Review how your AI governance is working at regular intervals, and act on what you find",
+        "Define the scope and context of your AI governance",
+        "Give anyone a way to raise a concern about an AI system",
+        "Measure how well your AI governance is working, and report it to leadership",
+        "Have a way to log, escalate and learn from AI incidents"
+      ],
+      "project": [
+        "Named accountable owner",
+        "Risk log and sign-off gates with named evidence",
+        "Independent algorithmic/model review",
+        "Go/no-go decision record",
+        "Human-review audit log maintained; decommissioning plan at end of life",
+        "Deactivation or restriction control defined, with a fallback process"
+      ],
+      "iso42001": "A.3 (internal organisation, including reporting of concerns) + clauses 5.3, 6.1 (risk and opportunity) and 9.2 (internal audit)",
+      "nist_ai_rmf": "Govern (the function itself) + Manage (risk treatment)"
+    },
+    {
+      "topic": "AI Compliance",
+      "node": "compliance",
+      "standards_coverage": "full",
+      "enterprise": [
+        "Choose which standards or frameworks to work from",
+        "Classify each AI use case by risk level",
+        "Set out the rules for using AI across the organisation",
+        "Keep a live register of every AI system in use",
+        "Prepare a Statement of Applicability, if you are pursuing ISO/IEC 42001 certification",
+        "Record your role for each AI system (provider, deployer and so on)",
+        "Keep AI records under document control",
+        "Plan what you will tell staff, customers and regulators about your use of AI, and when",
+        "Decide how you will use AI built by others",
+        "Identify the regulators and rules that apply to your sector, and their current guidance on AI"
+      ],
+      "project": [
+        "DPIA and other impact assessments",
+        "Model documentation (model card)",
+        "Conformity / self-assessment",
+        "Vendor and procurement due diligence",
+        "Ongoing security, model-drift, and purpose monitoring; data archiving at end of life",
+        "Role check repeated if the system is modified or rebranded",
+        "Vendor and open-source terms reviewed; re-evaluate when the model changes",
+        "System requirements and specification, including responsible AI requirements"
+      ],
+      "iso42001": "A.5 (impact assessment), A.6 (AI system life cycle), A.7 (data), A.8 (information for interested parties), A.10 (third parties) + clause 7.5 (documented information)",
+      "nist_ai_rmf": "Measure (testing, evaluation, verification, validation)"
+    },
+    {
+      "topic": "AI Strategy",
+      "node": "strategy",
+      "standards_coverage": "partial",
+      "enterprise": [
+        "Agree an AI vision, guiding principles and strategic goals",
+        "Build a prioritised roadmap of AI use cases, scored on value and feasibility",
+        "Set a simple rule for when to build, buy or partner for AI",
+        "Set measurable AI objectives and review them regularly"
+      ],
+      "project": [
+        "Business case and use-case definition",
+        "Objectives linked to enterprise strategy",
+        "Explicit in/out-of-scope statement"
+      ],
+      "iso42001": "Clauses 4.1 to 4.3 (context and scope), 5.1 (leadership) and 6.2 (objectives) + A.2 (AI policy)",
+      "nist_ai_rmf": "Govern 1 - light touch only; the substance of strategy work is untouched"
+    },
+    {
+      "topic": "AI Ethics",
+      "node": "ethics",
+      "standards_coverage": "partial",
+      "enterprise": [
+        "Agree a short set of AI ethical principles",
+        "Set up a way to review ethical questions, with authority to require changes",
+        "Adapt the principles to the specific risks of your sector"
+      ],
+      "project": [
+        "Ethical impact assessment (bias, fairness, transparency, oversight)",
+        "Documented mitigations",
+        "Stakeholder engagement for this system",
+        "Ongoing fairness/drift testing and feedback on explanations"
+      ],
+      "iso42001": "A.5 (impact assessment), A.2 (policy) and A.9 (objectives for responsible use); Annex C lists example objectives such as fairness and transparency",
+      "nist_ai_rmf": "Map (impact characterisation) - neither standard adjudicates “is this right”"
+    },
+    {
+      "topic": "AI Readiness",
+      "node": "readiness",
+      "standards_coverage": "outside",
+      "enterprise": [
+        "Assess how ready you are for AI, before committing to a roadmap",
+        "Review the AI tools, data and systems you already have",
+        "Compare your position with peers and your sector"
+      ],
+      "project": [
+        "Data and infrastructure readiness check for this system",
+        "Team skills/resourcing check",
+        "Technology landscape review"
+      ],
+      "iso42001": "Partial only: clause 7.1 and A.4 (resources for AI systems) require resources to be identified, but neither assesses capability; both standards assume the capability already exists",
+      "nist_ai_rmf": "No dedicated function"
+    },
+    {
+      "topic": "AI Literacy",
+      "node": "literacy",
+      "standards_coverage": "outside",
+      "enterprise": [
+        "Work out who needs what AI training",
+        "Publish a plain-language acceptable-use policy for AI tools",
+        "Run AI literacy training tailored to each role",
+        "Keep a record of who has been trained and when"
+      ],
+      "project": [
+        "Role-specific training for the project team",
+        "Guidance for users and affected persons",
+        "“What's changing” communications"
+      ],
+      "iso42001": "Clauses 7.2 and 7.3 (competence and awareness) and A.4.6 (human resources): housekeeping, not capability-building",
+      "nist_ai_rmf": "No dedicated function"
+    },
+    {
+      "topic": "AI Change Management",
+      "node": "adoption",
+      "standards_coverage": "outside",
+      "enterprise": [
+        "Decide how AI work will be organised, and who is responsible for getting a working system into daily use",
+        "Appoint AI champions who help colleagues learn from each other",
+        "Build the capability to lead the changes AI brings",
+        "Help people trust AI outputs the right amount, and protect safe-to-fail experimentation"
+      ],
+      "project": [
+        "Named change lead per project",
+        "ADKAR-based readiness diagnosis",
+        "Go-live communications and 30/60/90-day adoption tracking"
+      ],
+      "iso42001": "Only indirect: clause 6.3 (planning of changes) and 7.4 (communication); no dedicated objective",
+      "nist_ai_rmf": "No dedicated function"
+    }
+  ]
+}

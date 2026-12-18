@@ -1,0 +1,12 @@
+{
+  "name": "a8-ai-adoption-book",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "book": "node scripts/book/build-all.mjs"
+  },
+  "devDependencies": {
+    "marked": "^18.1.2"
+  }
+}
