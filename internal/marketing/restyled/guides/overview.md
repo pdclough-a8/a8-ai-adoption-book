@@ -51,6 +51,14 @@ The framework shows what connects to what, but not where responsibility lies. Re
 
 All three levels sit inside a boundary that the organisation does not design for itself: external regulation, such as the EU AI Act, UK GDPR and the rules of sector regulators. Within that boundary, policy and process can never anticipate every prompt, output or decision, which is why the individual level is where controls ultimately work or fail.
 
+## Maturity and adoption
+
+The framework is structural rather than temporal. It shows what connects to what, but not how far along each part an organisation has travelled, and it sets no required order between the four enterprise capabilities. The idea of maturity fills that gap: the framework shows the shape of a mature AI programme, and a maturity model shows how far along that shape an organisation is.
+
+Maturity is easily confused with adoption, and the two can move independently. **AI adoption** is how far AI has become part of everyday work. It is often measured through usage, but usage alone is not evidence of success. Usage, adoption and value form a hierarchy. *Usage* is whether people use AI, however well governed or effective that use is. *Adoption* is whether AI changes behaviours, processes or decisions in a sustained way. *Value* is how those changes produce results that matter to the organisation, such as lower costs, higher revenue or a better service. Progress at one level does not guarantee progress at the next, so each level needs its own evidence. **AI maturity**, by contrast, measures capability: how developed an organisation's strategy, data foundations, talent and governance are, however much AI is in use. Many people may use AI tools with no governance, no strategy and no measurable value, which is high usage and low maturity. An organisation that adopts AI slowly and selectively can be reasonably mature. The aim is to develop the two together.
+
+Two established models help put AI's progress in context, because AI is not the first technology to be adopted unevenly. Everett Rogers's **Diffusion of Innovation** (1962) describes how any new technology spreads through a population. Adopters fall into categories, from innovators and early adopters through the early and late majority to laggards, and together they trace an S-curve. **Gartner's Hype Cycle** tracks market expectations of a technology against its proven value, through five phases: the Innovation Trigger, the Peak of Inflated Expectations, the Trough of Disillusionment, the Slope of Enlightenment and the Plateau of Productivity. It is distinct from a product's actual adoption curve, although the two are often confused. Gartner's 2026 Hype Cycles place generative AI in the Trough of Disillusionment and agentic AI at the Peak of Inflated Expectations, which is a reminder that different AI technologies can sit at very different points at the same time within one organisation. *Why AI adoption succeeds and fails* sets out where organisations stand in 2026 and what the evidence says about the gap between use and value.
+
 ## Why standards only cover part of this
 
 ISO/IEC 42001 and the NIST AI Risk Management Framework (RMF) already address governance, risk, competence and organisational culture. ISO/IEC 42001 includes resources, competence, awareness and communication; NIST's GOVERN function includes training and a culture of risk management. Readiness, literacy and change are therefore not wholly outside their scope.
@@ -64,3 +72,11 @@ This book adds a practical method for connecting those concerns to strategy, use
 Each chapter stands alone, so readers can start wherever their question lies, and the "Find your route" page at the front suggests where. Readers new to AI may prefer to begin with *AI Foundations*, the next chapter, which sets out the vocabulary the rest of the guide uses. Readers who already run AI systems can go straight to the row for their situation in the table above or on the "Find your route" page, because *AI Foundations* is useful but not a prerequisite.
 
 Wherever you start, treat the checklists, blueprint and templates as prompts for judgement rather than a scorecard: working through them improves the chances of successful AI adoption but does not guarantee it. For a single list of actions, Appendix B, the *Blueprint*, sets out what to consider for the organisation and for a project. A shorter companion book, *A Practitioner's Guide to AI Adoption*, summarises the whole framework in one standalone text with its own checklist.
+
+---
+
+## References
+
+Gartner. (2026). *Hype cycle for artificial intelligence, 2026*. https://www.gartner.com/en/documents/8319853
+
+Gartner. (2026). *2026 hype cycle for agentic AI*. https://www.gartner.com/en/articles/hype-cycle-for-agentic-ai

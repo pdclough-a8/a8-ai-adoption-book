@@ -76,7 +76,7 @@ The issues below recur across these frameworks, and each works as a question to 
 
 **Sustainability and environmental impact** is material given the energy and resource intensity of large-scale AI training and inference. The Montreal Declaration was early in treating it as core rather than peripheral, and UNESCO's Recommendation elevated it to one of four core values.
 
-**Labour and economic disruption** is addressed explicitly in the WHO's health-specific guidance (Section 5) and in UNESCO's Recommendation, and it is a recurring theme in the adoption data discussed in the *AI Maturity and Adoption* chapter. *Human-centred AI adoption* sets out the evidence on how AI changes the quality of work. Finally, **dual use and misuse potential** asks whether a system built for a beneficial purpose can be readily repurposed for harm, and what obligations that creates for developers.
+**Labour and economic disruption** is addressed explicitly in the WHO's health-specific guidance (Section 5) and in UNESCO's Recommendation, and it is a recurring theme in the adoption data discussed in *Why AI adoption succeeds and fails*. *Human-centred AI adoption* sets out the evidence on how AI changes the quality of work. Finally, **dual use and misuse potential** asks whether a system built for a beneficial purpose can be readily repurposed for harm, and what obligations that creates for developers.
 
 ### 3.4 Ethical issues at three levels
 

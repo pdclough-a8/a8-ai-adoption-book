@@ -24,7 +24,7 @@ const FOOT = REF ? 'AI Adoption: a practical guide' : 'AI Adoption and Delivery:
 // ---- structure ----------------------------------------------------------------------------
 const PARTS = [
   { name: 'The big picture', blurb: 'What AI adoption involves, where your organisation stands, and what the evidence says works.',
-    items: ['guides/overview', 'guides/ai-foundations', 'briefings/maturity-and-adoption', 'guides/why-ai-adoption-succeeds-and-fails', 'guides/putting-the-framework-into-action'] },
+    items: ['guides/overview', 'guides/ai-foundations', 'guides/why-ai-adoption-succeeds-and-fails', 'guides/putting-the-framework-into-action'] },
   { name: 'Build the enterprise capability', blurb: 'The four standing activities that make an organisation ready to use AI well, and how to run an assessment.',
     items: ['briefings/strategy', 'guides/finding-and-shortlisting-ai-use-cases', 'guides/ai-by-function-and-role', 'guides/writing-an-ai-strategy-document', 'guides/assessing-an-ai-strategy', 'briefings/readiness', 'guides/using-the-readiness-assessment', 'briefings/literacy', 'briefings/adoption-change-management', 'guides/human-centred-ai-adoption', 'guides/scaling-ai-operating-model-portfolio-and-cost'] },
   { name: 'Make it responsible', blurb: 'Ethics, compliance and governance working together, and the law and standards that frame them.',
@@ -48,9 +48,8 @@ const APPENDICES = [
 
 // The thread through the book: where each chapter sits, what to use it for, and what to do next.
 const META = {
-  'guides/overview': { hl: 'all', use: 'See how the whole framework fits together and which chapter answers which question.', next: 'Pick your route (Find your route, at the front) and open the chapter it points to.', pairs: ['guides/ai-foundations', 'briefings/maturity-and-adoption'] },
+  'guides/overview': { hl: 'all', use: 'See how the whole framework fits together and which chapter answers which question.', next: 'Pick your route (Find your route, at the front) and open the chapter it points to.', pairs: ['guides/ai-foundations', 'guides/why-ai-adoption-succeeds-and-fails'] },
   'guides/ai-foundations': { hl: '', use: 'Get the vocabulary: what counts as AI, the AI stack, and why AI is hard to govern.', next: 'Apply the system test to one tool you use today and write down whether it counts as AI.', pairs: ['guides/deploying-and-using-ai', 'briefings/ethics'] },
-  'briefings/maturity-and-adoption': { hl: 'all', use: 'Read the framework box by box and see where enterprise AI adoption stands in 2026.', next: 'Mark which boxes you already have in some form, however rough.', pairs: ['guides/overview', 'briefings/readiness'] },
   'guides/why-ai-adoption-succeeds-and-fails': { hl: 'adoption', use: 'See the eight practices that credible sources link to lasting value from AI, and the twelve common patterns of failure.', next: 'Pick the two failure modes closest to your biggest worry and take the first corrective step for each.', pairs: ['briefings/adoption-change-management', 'briefings/strategy'] },
   'guides/putting-the-framework-into-action': { hl: 'all', use: 'Follow an essential route of eight steps and three decision points, from first accountability to running a portfolio.', next: 'Find your starting step, then hold the first decision point: ready to pilot?', pairs: ['guides/overview', 'briefings/project-lifecycle', 'guides/smaller-organisations'] },
   'guides/human-centred-ai-adoption': { hl: 'adoption', use: 'Start with the people who will use the system: user research, workflow fit and testing with real users.', next: 'Observe three people doing the work the AI is meant to help with, and write down what they do now.', pairs: ['briefings/adoption-change-management', 'guides/finding-and-shortlisting-ai-use-cases', 'briefings/literacy'] },

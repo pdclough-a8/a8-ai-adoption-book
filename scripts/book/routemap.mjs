@@ -150,12 +150,12 @@ const p1 = page1(), p2 = page2();
 writeFileSync(resolve(dir, 'route-map-1.svg'), p1);
 writeFileSync(resolve(dir, 'route-map-2.svg'), p2);
 // Handbook copies: the stops cite the practical guide's section numbers, so swap them for the Handbook's chapter numbers.
-const CH = { 1: '1', 5: '6', 6: '11', 7: '13', 8: '14', 9: '18', 10: '19', 11: '20', 12: '26-31', 13: '16' };
+const CH = { 1: '1', 5: '5', 6: '10', 7: '12', 8: '13', 9: '17', 10: '18', 11: '19', 12: '25-30', 13: '15' };
 // Each chapter number links to its chapter in the Handbook PDF (a range links at both ends).
 const chLink = (v) => v.split('-').map((n) => `<a href="#c${n}">${n}</a>`).join('-');
 const forHandbook = (svg) => svg
   .replace(/\((\d+(?:, \d+)*)\)/g, (_, l) => `(Ch ${l.split(', ').map((n) => CH[n]).map(chLink).join(', ')})`)
-  .replace('Section 13)', 'Chapter 16)').replace('are guide sections', 'are Handbook chapters').replace('Numbers in brackets are guide<', 'Numbers in brackets are Handbook<').replace('>sections. Not every<', '>chapters. Not every<').replace('Section 12 covers every stop', 'Chapters 25 to 30 cover every stop');
+  .replace('Section 13)', 'Chapter 15)').replace('are guide sections', 'are Handbook chapters').replace('Numbers in brackets are guide<', 'Numbers in brackets are Handbook<').replace('>sections. Not every<', '>chapters. Not every<').replace('Section 12 covers every stop', 'Chapters 25 to 30 cover every stop');
 writeFileSync(resolve(dir, 'route-map-handbook-1.svg'), forHandbook(p1));
 writeFileSync(resolve(dir, 'route-map-handbook-2.svg'), forHandbook(p2));
 const html = `<!doctype html><meta charset="utf-8"><style>@page{size:210mm 297mm;margin:0}html,body{margin:0}.pg{width:210mm;height:297mm;break-after:page;overflow:hidden}.pg svg{width:210mm;height:297mm;display:block}</style><div class="pg">${p1}</div><div class="pg">${p2}</div>`;

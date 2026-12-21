@@ -126,7 +126,7 @@ Building trustworthiness in is only half the task; the organisation also has to 
 - Human oversight arrangements, including how the organisation stops meaningful review from becoming a formality (see the *AI Governance* chapter)
 - The monitoring plan, alert thresholds and the deactivation trigger (the condition that switches the system off)
 
-The pack is what lets an organisation pass the test set in the *AI Maturity and Adoption* chapter. Asked to prove that a system is reliable, explicable and fair, could the organisation produce the evidence, or would it have to assemble it under pressure?
+The pack is what lets an organisation pass a simple test. Asked to prove that a system is reliable, explicable and fair, could the organisation produce the evidence, or would it have to assemble it under pressure?
 
 The DeLone and McLean model described in *Measuring the success of an AI system* is one way to organise the validation and monitoring evidence that goes into the pack.
 

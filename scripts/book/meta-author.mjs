@@ -3,7 +3,6 @@ export const META_AUTHOR = {
   'guides/overview': { use: 'See how the framework fits together and which chapter answers which question.', next: 'Choose a route from "Find your route" and start with the chapter it names.' },
   'guides/putting-the-framework-into-action': { use: 'Follow an essential route of eight steps, with three decision points that show when the organisation is ready to move on.', next: 'Find the step where you start, then hold the first decision point: ready to pilot?' },
   'guides/ai-foundations': { use: 'Learn the vocabulary used throughout: what counts as AI, how a model differs from a system, and why AI is hard to govern.', next: 'Apply the system test to one tool in use today and record whether it counts as AI.' },
-  'briefings/maturity-and-adoption': { use: 'Read the framework box by box and see where enterprise AI adoption stands in 2026.', next: 'Mark the boxes that already exist in some form, however rough.' },
   'guides/why-ai-adoption-succeeds-and-fails': { use: 'Learn the eight practices that credible sources link to lasting value from AI, and the twelve common patterns of failure.', next: 'Pick the two failure modes closest to your main concern and take the first corrective step for each.' },
   'briefings/strategy': { use: 'Define what AI is for, prioritise use cases and plan the route from pilot to scale.', next: 'Work through the six steps in Section 3.4 (summarised in Appendix A) and draft a one-page strategy.' },
   'guides/assessing-an-ai-strategy': { use: 'Review an existing strategy, area by area, and look for evidence of delivery.', next: 'Run the review on the current strategy and list what you could not find.' },
@@ -44,11 +43,11 @@ export const FRONT_AUTHOR = {
   guidesLede: 'You do not need to read the book in order. There are four navigation devices to help you find your way.',
   mapLede: 'Each part of the book sits in one place on the map. Use it to find the chapters for the part you need.',
   devices: [
-    ['The map and find your route.', 'The map below shows where each chapter sits. The route table then matches common situations to chapters, in reading order, and the route map that follows Chapter 5 shows how the parts tend to come together over time.'],
+    ['The map and find your route.', 'The map below shows where each chapter sits. The route table then matches common situations to chapters, in reading order, and the route map that follows Chapter 4 shows how the parts tend to come together over time.'],
     ['The locator and the chapter panel.', 'Each chapter opens with a strip showing where it sits in the framework, with the highlighted boxes it covers. Under the title, a panel gives its purpose, one action to take next and the chapters it pairs with. Longer chapters also list their sections.'],
     ['Cross-references and the index.', 'A chapter named in italics is a link to that chapter in the PDF. The index lists the main pages for each term, and the PDF bookmarks list every chapter and section.'],
     ['The toolkit and the glossary.', 'Part 5 and the appendices hold the working material, including the strategy steps, the blueprint and a toolkit of common methods, guidance on producing evidence and a guide to keeping up with AI. Appendix I explains common terms.'],
   ],
-  frameworkPara: 'Figure 1 (page {{FIGPAGE:1}}) shows the framework, and Chapter 1 explains it. The chapters that follow take it one box at a time. The map below shows how all the chapters fit together, and Chapter 5 shows how the parts tend to come together over time.',
+  frameworkPara: 'Figure 1 (page {{FIGPAGE:1}}) shows the framework, and Chapter 1 explains it. The chapters that follow take it one box at a time. The map below shows how all the chapters fit together, and Chapter 4 shows how the parts tend to come together over time.',
   routesLede: 'Find your situation, read the chapters named first, then those that follow. The rows are grouped by where an organisation is on the journey, from just starting to live and scaling.',
 };
