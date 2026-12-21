@@ -61,7 +61,7 @@ The model can then be used at two levels, and each has its own value.
 
 **Level 1: a descriptive view.** The team collects measures for each dimension and reports them together, like a balanced scorecard, for example uptime, answer accuracy and satisfaction on one page. This is useful for monitoring the health of a system and for spotting problems, such as a sudden drop in satisfaction. Its limit is that it does not explain why a measure is high or low. A fall in satisfaction might be due to a drop in accuracy, but this view cannot show that, or which factor matters most.
 
-**Level 2: a causal analysis.** Here the team treats the arrows in the model as hypotheses for its own system and tests them with statistical methods such as regression or structural equation modelling (a statistical method that tests several linked relationships at once). The aim is to learn which factors are associated with the outcomes that matter. A finding might be that a point of improvement in information quality goes with a half-point improvement in satisfaction, or that response time matters more to satisfaction than service quality does. Findings like these help a team to put effort where it will count, to build a business case from data and to estimate the effect of a change. They show association, and they do not prove cause. They also need far more responses than a typical pilot gives, so Level 2 suits systems with a large user base.
+**Level 2: analysis of relationships.** Treat the arrows as hypotheses and examine them with regression or structural equation modelling (a method for testing several linked relationships). The aim is to identify associations, such as whether answer quality is related to satisfaction after accounting for other measured factors. These findings can guide further investigation, but do not by themselves establish which change will cause an improvement. Causal claims need an appropriate design, such as a randomised comparison or a justified quasi-experiment. Statistical modelling also needs enough independent observations and suitable measures; a large user base alone is not sufficient.
 
 A worked path for a RAG chatbot shows how the two levels connect:
 
@@ -71,6 +71,8 @@ A worked path for a RAG chatbot shows how the two levels connect:
 4. **Analyse.** Start with correlations between the measures. Then use regression, for example with satisfaction as the outcome and the three kinds of quality as the predictors. Use structural equation modelling only if the number of responses allows.
 
 The most important practical step is to link the data sources. A survey answer about satisfaction should be connected to the log of the interaction that prompted it, and to the quality grade of that interaction. Without that link, the quality measures and the experience measures cannot be compared. Record the model, prompt, index and settings in use at the time with each result. Without them, a change in the scores cannot be explained.
+
+Link records only where necessary and lawful. Tell participants how evaluation data will be used, prefer pseudonymous interaction identifiers to staff identities, restrict access and set retention periods. Do not copy sensitive prompts into an analytics dataset by default. Assess whether linking logs, surveys and performance records creates risks that require a DPIA or consultation with staff representatives.
 
 ## Who provides which evidence
 
@@ -131,7 +133,7 @@ Table 5 shows how the checks change across the lifecycle.
 
 **Situation.** The organisation licenses an AI assistant from a supplier that is built into productivity tools, such as Microsoft 365 Copilot. It does not control the model, the retrieval or most of the system. It does control who gets access, the tenant configuration, the data permissions, the training and enablement, the choice of use cases and the decision to renew or expand.
 
-The main change from Example A is that system quality and information quality become things to verify and configure, not components to build and test. The effort moves to task fit, risk and data readiness, adoption and measured benefit. Table 6 gives example measures. Product names, administration tools and available reports change often, so confirm the current features in the supplier's documentation. *Microsoft Copilot: what to consider for one specific tool* covers the product in more detail, and *Evaluating AI systems: from tests to evals* describes what the published UK government trials measured.
+Unlike Example A, the organisation cannot directly inspect or change every component. It therefore combines supplier assurance and configuration checks with direct testing of outputs on its own tasks. Task fit, data readiness, adoption and measured benefit remain essential. Table 6 gives example measures; confirm available reports in the supplier's documentation. *Microsoft Copilot: what to consider for one specific tool* covers the product, and *Evaluating AI systems: from tests to evals* discusses the published UK government trials.
 
 | Dimension | Example measures | Usual sources |
 |---|---|---|
@@ -163,7 +165,7 @@ The main change from Example A is that system quality and information quality be
 | User satisfaction | Surveys and in-product feedback | Surveys by role |
 | Net benefits | Value minus build and running cost | Value minus licence, enablement and governance cost |
 | Main lever for improvement | Engineering of retrieval, prompts and content | Data tidiness, training, use case targeting and licence allocation |
-| Feasibility of causal analysis | Limited by the size of the user base | Often better, because rollouts are larger |
+| Feasibility of causal analysis | Depends on the comparison design, sample and confounding factors | A phased or randomised rollout may support a comparison if designed in advance |
 
 ## Reading the results
 
@@ -199,7 +201,7 @@ Five rules help with reading the result:
 | Do people use it and like it? | Use, satisfaction and return rates | Scale, improve adoption or reposition |
 | Does it create value after cost and harm? | Net benefits against the baseline | Invest, maintain, reduce or retire |
 | Is it staying good? | Live monitoring | Continue or put right |
-| What should be improved first? | Gaps between dimensions, or causal analysis | A ranked list of improvements |
+| What should be improved first? | Gaps between dimensions and analysis of relationships; causal evidence where available | A ranked list of improvements to test |
 
 A system is successful when it passes the risk and quality gates, is used by the intended people for the intended tasks (in breadth and depth, with return use), is rated favourably and trusted to the right degree, produces measured net benefits that exceed its full cost and harm, and keeps doing so as models, content and context change.
 

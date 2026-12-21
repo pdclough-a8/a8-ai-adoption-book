@@ -13,7 +13,7 @@ updated: 2026-11-18
 
 ---
 
-**Where to start.** If you already run something, use "A short checklist" to challenge the rung of the ladder that you are on now.
+**Where to start.** If you already run a system, use "A short checklist" to check whether its approach and complexity remain justified.
 
 Most organisations choose tools and approaches far more often than they choose raw models. They switch on an assistant, buy software with AI inside, or call a model through an API from a service that they build. Even so, the model underneath shapes quality, cost, risk and where data goes, so choosing it is an adoption and cost decision as well as a technical one. *Deploying and using AI you did not build* covers roles, vendor terms and deployer duties. This guide covers two choices, in order: the approach (which kind of solution fits the problem) and, where the approach needs one, the model.
 
@@ -21,7 +21,7 @@ A word on sources before starting. Three of the main sources used here are vendo
 
 ## Choose the approach before the model
 
-Whether AI is the right tool at all is covered in *Deploying and using AI you did not build*. If it is, the next question is how much complexity the problem really needs, because each step up in complexity brings more cost and more ways to fail. The ladder below runs from the simplest approach to the most complex. Start at the top and move down only when the rung above cannot meet the acceptance criteria.
+Whether AI is the right tool at all is covered in *Deploying and using AI you did not build*. The next question is which approach meets the acceptance criteria with the least unnecessary complexity. The table gives options, not a required progression: rules, machine learning, retrieval and fine-tuning can be alternatives or components of the same solution.
 
 | Approach | Use when | Main cost | Main risk |
 |---|---|---|---|
@@ -30,13 +30,13 @@ Whether AI is the right tool at all is covered in *Deploying and using AI you di
 | Prompt a general model | Language tasks (drafting, summarising, extracting) over input you supply | Usage fees and reviewer time | Plausible but wrong output |
 | Add retrieval (RAG, retrieval-augmented generation, which gives the model passages looked up from your sources) | The answer depends on your documents, which change or must be cited | Search pipeline, data quality, evaluation | Exposing content through weak permissions; poor retrieval |
 | Fine-tune a model | Behaviour or format must change and prompting has not achieved it | Training data, training runs, re-tuning with each new base model | Locking in a model; loss of general ability |
-| Build an agent | The task has several steps and acts on other systems | Orchestration, many model calls, logging | Unsafe actions; runaway cost (see *Securing AI systems: the language and the checks*) |
+| Build an agent | The model needs to choose steps or tools dynamically, within authorised limits | Orchestration, many model calls, logging | Unsafe actions; runaway cost (see *Securing AI systems: the language and the checks*) |
 
-Rules and classic machine learning are often the right answer, even though the sources used here say little about them. Those sources concentrate on generative AI, so the ladder's first two rungs rest on general practice and not on cited evidence. The reasoning is simple enough: a rule that costs little to run and can be explained to an auditor beats a model that needs monitoring.
+Rules and classic machine learning are often suitable, although the sources here concentrate on generative AI. Compare them on the same task and constraints. A cheap, explainable rule may be preferable when it meets the requirements, but rules also need maintenance and testing; explainability alone does not establish accuracy or fairness.
 
-**Knowledge or behaviour?** Retrieval and fine-tuning can look like alternatives, but OpenAI (n.d.-a) frames the choice between them as two different problems. If failures come from missing or outdated knowledge, add context through retrieval. If they come from inconsistent behaviour, such as format, tone or reasoning, fine-tuning is the tool. Microsoft (2025) similarly describes retrieval as the pattern for applying a model to specific or proprietary data that it does not already know. The two can also be combined. OpenAI notes that the techniques can be used together, with fine-tuning shortening prompts while retrieval supplies current context. It also notes that adding one to the other can reduce accuracy in a particular case, so each addition needs testing. OpenAI's own advice is to begin with prompting and an evaluation set, then diagnose which kind of failure remains.
+**Knowledge or behaviour?** Diagnose the failure before adding a component. Retrieval can supply missing or current knowledge; fine-tuning can improve repeated behaviour or format, but it is not the only remedy. Clearer instructions, structured outputs, examples, validation or a different model may suffice. OpenAI (n.d.-a) recommends starting with prompting and an evaluation set. Microsoft (2025) describes retrieval for proprietary data, and OpenAI notes that retrieval and fine-tuning can be combined. Test each addition: neither guarantees an improvement.
 
-In practice, agents are the rung most often reached for too early. An agent multiplies model calls and gives the system more ways to act wrongly, so reserve it for tasks that need several steps and actions in other systems. *AI Foundations* sets out the forms of AI and what counts as an agent.
+An agent adds model-directed decisions and opportunities for error. Several steps or external actions alone do not require one: a predefined workflow may be sufficient and easier to test. Use an agent when dynamic choice is needed and the benefits justify the additional controls. *AI Foundations* explains the distinction.
 
 ## Selection criteria
 
@@ -59,7 +59,7 @@ On deployment, Microsoft (2026) notes that on-device models can keep sensitive d
 |---|---|
 | Task fit | Does it do this kind of task (chat, reasoning, embedding, multimodal, tool use)? |
 | Quality on your evals | Does it meet your acceptance criteria on your representative tasks? |
-| Context window | Is it large enough for the inputs you will send? This is how much text, counted in tokens (words or parts of words), the model can take in one request. |
+| Context window | Is there room for instructions, history, retrieved material and the answer? The token budget often covers input and output together; check separate output and reasoning limits for the chosen model. |
 | Latency | Is it fast enough for the way people or systems use it? |
 | Cost per task | What is the full cost of a completed, accepted result? |
 | Tunability | Can you adapt it by fine-tuning, or by distilling (training a smaller model to imitate a larger one), if you need to? |
@@ -73,7 +73,7 @@ Cultural popularity and the publisher are not criteria: Microsoft (2026) says th
 The gates and criteria say what to look for; a shortlist process puts them in order so that the choice is based on evidence. The process has four steps, which prompt judgement and improve the chances of a sound choice but do not guarantee one. Appendix G (card 6) explains how to compare two options fairly on the same tasks.
 
 1. **Apply the gates.** Remove every model that fails one. Record why, so the decision can be defended later.
-2. **Shortlist two or three.** More candidates multiply testing effort without improving the decision.
+2. **Create a manageable shortlist.** Two or three candidates may be enough initially; broaden it if none meets the requirements or if important options are missing.
 3. **Define acceptance criteria first.** Decide what a good result looks like before seeing any output, as OpenAI (n.d.-b) advises. *Evaluating AI systems: from tests to evals* explains how to build the eval set and who signs it off, and this guide does not repeat it.
 4. **Test side by side.** Run every candidate on the same representative tasks under the same conditions, and compare outputs on quality, latency and cost (Microsoft, 2026). Measure total time as well as model output: OpenAI (n.d.-b) recommends including review and repair time, and changing one factor at a time.
 
@@ -126,7 +126,7 @@ These prompts help judgement and improve the chances of a sound choice, but they
 - Have you tried a rule, a process change or classic machine learning before reaching for a generative model?
 - Is the problem one of knowledge (retrieval), behaviour (fine-tuning), or neither (prompting)?
 - Did the candidate models pass the security, residency, deployment and licence gates before any quality testing?
-- Is the shortlist two or three models, tested on the same representative tasks?
+- Is the shortlist broad enough to include plausible alternatives, tested on the same representative tasks?
 - Were acceptance criteria written before the tests?
 - Does the comparison include review and rework time, and cost per completed task?
 - Is any routing or tiering justified by variation in the work, and can you observe it?
@@ -143,7 +143,7 @@ The table below draws the guide together as a sequence of questions, from the ch
 | Is it a language task over input you supply? | Prompt a general model | Reconsider the problem |
 | Does it need your documents, which change or must be cited? | Add retrieval | Prompting may be enough |
 | Must behaviour or format change, and does prompting fail? | Consider fine-tuning | Stay with prompting and retrieval |
-| Does the task need several steps and actions on other systems? | Build an agent with limits and approval points | Keep to a single call |
+| Must the model choose steps or tools dynamically? | Consider an agent with limits and approval points | Use a single call or a predefined workflow as needed |
 | Does the model pass every gate? | Add it to the shortlist | Drop it and record why |
 | Does it meet acceptance criteria on your evals at an acceptable cost per task? | Choose it, and pin the version | Try the next candidate, or move up or down a tier |
 | Is the model changing or retiring? | Re-run the evals and re-check residency | Keep monitoring |

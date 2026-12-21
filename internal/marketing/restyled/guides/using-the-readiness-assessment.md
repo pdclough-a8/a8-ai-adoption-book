@@ -91,7 +91,7 @@ Turn the gaps into actions, and prioritise them by importance, effort and start 
 
 ### 7. Track and repeat
 
-Owners update each action's status and send it back. After six months, run the assessment again with the same people, agree the scores the same way, and compare the results to see whether the actions worked. When a target is met, maintain that level, then raise it or move to the next pillar.
+Owners update each action's status. After six months, repeat the assessment using the same scope, scoring method and, where possible, participants. Compare the supporting evidence as well as scores; changed scores alone do not establish that the actions caused an improvement. When a target is met, maintain that level, then raise it or address the next constraint.
 
 ## Who scores what
 
@@ -144,7 +144,7 @@ This fictional organisation, with invented numbers, shows the stages in use. It 
 
 **Plan.** The priority pillars lift the Governance and Data Foundation actions to the top. Early actions are modest and quick: checking outputs before they reach a client, limiting what agents can access, and keeping a written register of obligations. Each has an owner and a timeframe.
 
-**Track and repeat.** Six months later the same people score again. Governance is clear of the line, neither high risk remains, and fewer questions score low. This is evidence that the first actions worked.
+**Track and repeat.** In this fictional example, the same people score again six months later. Governance meets the target and the two failure-mode ratings are lower. The team checks the underlying evidence and operational results before concluding that capability has improved; the scores alone do not prove that the actions worked.
 
 **What the example shows.** The same scores read differently by role, and the discussion is where the value is. A consolidated score can land exactly on a rule, so it is worth checking the line, not just the level. Targets are recorded before scoring and do not change the order of actions. The organisation's own priorities do change it, in a way that is visible. Finally, an organisation that only buys AI can be reasonably mature and still have gaps that it cannot accept.
 

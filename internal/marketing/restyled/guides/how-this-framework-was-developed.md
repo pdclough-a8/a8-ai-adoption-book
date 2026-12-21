@@ -50,7 +50,7 @@ Evidence from so many sources needs somewhere to come together. The framework is
 
 ## 4. Comparing it with existing standards
 
-A framework that grew out of practice could easily reflect only the situations that its authors had seen, so we compared it against trusted external sources rather than rely on its origin in practice alone. This approach is **evaluation by triangulation**: checking the same framework from several angles to find gaps.
+A framework developed through practice may reflect only the situations its authors have seen. Comparing it with several external sources helps identify omissions and inconsistent terminology. This is a thematic review of content, not independent validation of outcomes, legal compliance or conformity with every requirement of a standard.
 
 | Comparison | What was done | Where to see it |
 |---|---|---|
@@ -89,6 +89,7 @@ Closing a gap once is of little use if a later edit reopens it, so several safeg
 As a first version, the framework has limitations that readers should weigh when deciding how far to rely on it:
 
 - The comparisons are the author's judgement, not independently reviewed, and cover themes rather than every clause of every framework.
+- The standards crosswalk is not a certification-readiness assessment. The full licensed ISO/IEC 42001 requirements and detailed mappings need confirmation by a qualified reviewer.
 - The coverage heatmap (Section 4) shows how well the guide covers each framework's themes, but it does not show that following the framework produces better outcomes.
 - This is an initial version with limited use and feedback as of 2026, so the next improvement cycles depend on people using it and telling us what works.
 - Regulation and standards change, and regulatory content must be confirmed by a legal expert.

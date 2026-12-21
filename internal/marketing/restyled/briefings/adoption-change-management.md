@@ -18,7 +18,7 @@ updated: 2026-11-18
 
 ## 1. Purpose and scope
 
-This chapter covers the people and process side of AI adoption, and it exists to fill a gap. When the rest of the framework was checked against the two most-cited pieces of research on successful AI adoption (Section 2.2), a mismatch appeared. The strategy, governance and compliance chapters weigh almost entirely toward algorithms, technology and data, while that research puts most of the weight on people and process.
+This chapter covers how people and processes change when AI is introduced. Strategy sets direction, governance assigns decision rights, and compliance establishes applicable duties. None of those alone ensures that a system becomes a useful part of everyday work. The research in Section 2.2 supports treating adoption and change as planned work alongside technical delivery.
 
 The chapter explains why adoption and change management is a discipline separate from strategy, readiness and literacy, and how the structure of AI delivery, which is one part of the **AI operating model**, decides whether business, technology and control functions work together. It then shows how the two most established change frameworks apply to AI, Kotter for organisational momentum and ADKAR for individual adoption, and how to close the pilot-to-production gap in practice.
 
@@ -86,7 +86,7 @@ Organisations that sanction only fully de-risked, pre-approved AI initiatives mo
 
 ### 4.5 Measuring adoption, and the human side of change
 
-Measure use as the share of eligible staff who are active each week or month, and how many return after the first few weeks, because a launch-week peak says little. Where use is required, the number of users hides the value, so look at the depth and quality of use as well. Review should also match the risk: low-risk, high-confidence cases can proceed with sampling, and human review is kept for the cases where it adds judgement.
+Measure use as the share of eligible staff active each week or month and how many return after the first few weeks. Where use is required, user counts alone say little about value, so examine the quality and outcomes of use. Sampling may be appropriate for quality assurance of low-risk work, but it does not provide human involvement in unchecked decisions. Retain individual review wherever law, risk or the agreed process requires it; model confidence alone is not a sufficient routing criterion.
 
 Change also affects roles. Consult the people whose work will change early, say plainly what happens to any time that AI frees, and plan for entry-level roles, since routine work is often where junior staff learn. Evidence on jobs is early and mixed. A review for the London School of Economics found that involving workers in how AI is designed improves outcomes (Thomas et al., 2026). *Human-centred AI adoption* covers this in more detail.
 

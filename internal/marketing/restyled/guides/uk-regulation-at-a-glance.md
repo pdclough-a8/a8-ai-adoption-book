@@ -72,10 +72,10 @@ Because the EU AI Act can apply outside the EU's borders, being based in the UK 
 If any answer is yes, the **EU AI Act** is likely to apply, with obligations that depend on whether you are the provider, deployer, importer or distributor (see *Deploying and using AI you did not build*). For a system that the Act covers, that brings:
 
 - the **risk tiers** and the duties that go with each, including conformity assessment for high-risk systems;
-- **Article 4 (AI literacy):** a legal duty to take measures to ensure a sufficient level of AI literacy among the people who operate and use your AI;
+- **Article 4 (AI literacy):** as amended in July 2026, a duty to take measures to support the development of AI literacy among staff and others operating or using AI on your behalf, without guaranteeing a specific individual level;
 - **transparency duties** (Article 50) for chatbots and synthetic content;
 - obligations for **general-purpose AI models**;
-- **EU GDPR** and the EU's revised **Product Liability Directive**, alongside the UK equivalents.
+- potentially **EU GDPR** and the EU's revised **Product Liability Directive**, each subject to its own scope and commencement rules, not automatically because the AI Act applies.
 
 If all three answers are no, the Act does not bind you. That answer can change, however, because an EU connection can arise without anyone noticing, through a customer, supplier, platform or cross-border team, so revisit the questions when AI use changes. The Act's dates have also changed, so see the *AI Regulation: EU & UK Focus* chapter, Section 4.2, and take legal advice.
 

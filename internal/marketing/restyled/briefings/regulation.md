@@ -90,7 +90,7 @@ The Act applies the risk-based approach described in Section 2.2, under which ob
 1. **Unacceptable risk**: banned outright, for example social scoring, certain biometric categorisation and manipulative systems.
 2. **High-risk**: permitted but subject to extensive obligations (Annex III use-cases, the Act's list of high-risk uses, and Annex I product-embedded AI, meaning AI built into products already covered by EU product-safety law).
 3. **Limited or transparency risk**: obligations to disclose AI use, for example for chatbots and deepfakes, under Article 50.
-4. **Minimal risk**: the large majority of AI systems, with no binding obligations beyond general good practice.
+4. **Minimal risk**: systems outside the high-risk and specific transparency provisions. General AI Act duties, including Article 4 where applicable, and other laws can still apply.
 
 ### 4.2 Implementation timeline as of 2026 (as amended by the Digital Omnibus on AI)
 The Act does not apply all at once but in phases, and the timetable has already moved. In 2026 the Digital Omnibus on AI, adopted as Regulation (EU) 2026/1744 and in force from 27 July 2026, deferred the dates for high-risk systems, and the table notes the date from which each was deferred. Check the Official Journal text before relying on a date.
@@ -99,8 +99,8 @@ The Act does not apply all at once but in phases, and the timetable has already 
 |---|---|
 | 2 Feb 2025 | Prohibited-practice bans; mandatory AI literacy obligations |
 | 2 Aug 2025 | General-purpose AI (GPAI) model obligations; governance bodies established |
-| **2 Aug 2026** | General application of the Act plus the Article 50 transparency duties, which apply to every chatbot and every piece of synthetic content; enforcement powers begin to apply; each Member State must run at least one AI sandbox |
-| **2 Dec 2026** | Grace-period deadline for Article 50(2) labelling for systems already on the market before Aug 2026 |
+| **2 Aug 2026** | General application of the Act, including Article 50 transparency duties within their defined scope and exceptions; each Member State must establish at least one AI regulatory sandbox |
+| **2 Dec 2026** | Article 50(2) marking deadline for systems placed on the market before 2 Aug 2026; additional prohibition concerning AI-generated non-consensual intimate content and child sexual abuse material takes effect |
 | **2 Dec 2027** (deferred from 2 Aug 2026) | High-risk obligations for stand-alone, use-based systems under Annex III (covering hiring, credit scoring, education, and critical infrastructure) become applicable |
 | **2 Aug 2028** (deferred from 2 Aug 2027) | High-risk AI embedded in already-regulated products under Annex I (e.g. medical devices, machinery, toys) becomes applicable |
 
@@ -110,9 +110,9 @@ The deferral was caused by delays elsewhere. European standardisation bodies mis
 
 ### 4.3 If you are building or deploying a **high-risk** AI system in the EU
 
-For a stand-alone system, high-risk status depends on what the system is used for. Annex III covers biometric identification and categorisation; access to essential private and public services such as credit scoring, insurance pricing and emergency dispatch; law enforcement uses including individual risk assessment and evidence evaluation; and employment, education and critical infrastructure.
+For a stand-alone system, high-risk status depends on its intended use and the criteria in Article 6 and Annex III, including any applicable exceptions. Listed uses include certain biometric systems, employment and education decisions, critical infrastructure, creditworthiness assessment (excluding fraud detection), and risk assessment and pricing for natural persons in life and health insurance. Not every system in those sectors is high-risk.
 
-Once a system is high-risk, the heaviest duties fall on its provider. **Provider obligations (Articles 8-15)** broadly require:
+Once a system is high-risk, the heaviest duties fall on its provider. **System requirements (Articles 8-15) and provider obligations (Article 16 onwards)** broadly require:
 - A documented **risk management system** across the system's lifecycle
 - **Data governance**, covering the quality of training, validation and testing data, and bias checks
 - **Technical documentation** and **automated logging** (traceability)
@@ -121,12 +121,12 @@ Once a system is high-risk, the heaviest duties fall on its provider. **Provider
 - **Accuracy, robustness and cybersecurity** by design
 - **Conformity assessment** before market placement, and registration in the EU database
 
-**Deployer obligations (Article 26)** are lighter but real: using the system according to its instructions, ensuring human oversight in practice, monitoring for anomalies, keeping logs and, in certain public-facing or employment contexts, conducting a **fundamental rights impact assessment**.
+**Deployer obligations (Article 26)** include following instructions, assigning competent human oversight, monitoring and keeping required logs. The separate **fundamental rights impact assessment** duty in Article 27 applies to specified deployers, including public-law bodies, private providers of public services and deployers of the listed creditworthiness and life/health insurance systems. It excludes Annex III point 2 critical-infrastructure systems and is not a blanket duty for every employer using AI.
 
 The penalties show why getting this right matters. Violations of high-risk obligations reach up to €15 million or 3% of global annual turnover, whichever is higher, and other provisions carry higher maximums still, up to €35m/7% for the most serious prohibited-practice breaches.
 
 ### 4.4 If your system is **low/minimal risk**
-Most systems fall here, and the binding obligations are light. No Act-specific obligations apply beyond general AI literacy training for staff and, if the system interacts with people or generates synthetic content, the Article 50 transparency duties, such as disclosing that a chatbot is a chatbot or labelling AI-generated audio, video or text. Even so, good practice is to adopt codes of conduct voluntarily and to document the classification rationale, since regulators may ask why a system was classed as non-high-risk.
+Systems outside the high-risk category may still have Article 4 literacy duties and specific Article 50 transparency duties. Providers must generally inform people when they interact directly with AI, unless that is obvious in context, and mark synthetic outputs in machine-readable form within the provision's technical scope and exceptions. Deployers have distinct disclosure duties for deepfakes and certain public-interest text. Human editorial review with editorial responsibility can exempt the latter disclosure; assistive editing and other exceptions also matter. This is not a blanket requirement to label every AI-assisted output. Document the classification rationale and check the exact provision for each use.
 
 If you only buy and use tools, your duties are mainly the deployer duties (see 4.6) and the AI literacy duty.
 
@@ -166,15 +166,17 @@ With no AI-specific licensing regime, compliance in the UK means mapping your AI
 
 For any AI system that uses personal data, data protection law applies alongside AI regulation. AI and data protection obligations overlap heavily and must be read together, because the AI Act does not replace GDPR and the two are cumulative.
 
-The overlaps start with **legal basis and fairness**. Training or fine-tuning a model on personal data needs a GDPR or UK GDPR legal basis, such as consent or legitimate interests, independent of AI Act compliance. **Automated decision-making** under Article 22 of the GDPR and UK GDPR then adds a further requirement. High-risk AI systems making "solely automated" decisions with legal or similarly significant effects, such as credit decisions, recruitment and insurance pricing, trigger a *right to human intervention, to contest the decision, and to an explanation*. This adds to the AI Act's high-risk obligations and does not replace them.
+The overlaps start with **lawful basis and fairness**. Processing personal data for training, fine-tuning or inference needs an appropriate lawful basis and, for special category data, an additional condition. AI Act compliance does not supply these automatically.
 
-The assessments overlap too. For EU or UK high-risk AI, a **Data Protection Impact Assessment (DPIA)**, a written assessment of the privacy risks of using personal data, is very likely mandatory alongside any AI Act conformity assessment or fundamental rights impact assessment, so it makes sense to integrate the assessments and avoid duplicated and potentially inconsistent documentation. A DPIA can also lead to an easily missed obligation, **prior consultation with the ICO** under Article 36 of the UK GDPR. If your DPIA identifies a high risk that reasonable measures cannot mitigate, you must consult the ICO *before* processing begins. You must not proceed and hope that the mitigation is judged adequate afterwards. This is a binding requirement, not best practice, and it applies alongside whatever AI Act conformity route applies.
+**Automated decision-making requires a separate review.** EU GDPR Article 22 generally restricts solely automated decisions with legal or similarly significant effects, subject to exceptions and safeguards. In the UK, Articles **22A-22D** replaced Article 22 from **5 February 2026**. The UK regime permits a wider range of significant automated decisions but requires safeguards, with additional restrictions for special category data. These tests are not limited to systems classified as high-risk under the AI Act. Meaningful human involvement requires a person able and competent to reconsider the individual decision; sampling some decisions does not change the status of unchecked decisions.
+
+For processing of personal data likely to result in a high risk to people's rights and freedoms, a **Data Protection Impact Assessment (DPIA)** is required under Article 35. Many AI uses meet that threshold, but personal-data processing or an AI Act classification does not alone settle the question. Record the screening decision and integrate related assessments without losing their distinct legal tests. If a UK DPIA identifies residual high risk that cannot be sufficiently mitigated, **consult the ICO before processing begins** under Article 36.
 
 Some requirements line up closely enough to be met together. The **data governance requirements** in Article 10 of the AI Act, covering training data quality and bias examination, closely mirror the GDPR's data minimisation and accuracy principles, so a single data governance framework can usually satisfy both. Others apply in addition. Where AI training or inference transfers personal data outside the UK or EU, for example to a cloud AI provider, the standard **cross-border transfer** mechanisms still apply on top of any AI-specific obligation. These mechanisms are standard contractual clauses (SCCs, model contract terms approved by the EU), the UK International Data Transfer Agreement (IDTA, the UK's equivalent contract) and adequacy decisions (where a country is approved as offering equivalent protection).
 
 In the UK specifically, the **Data (Use and Access) Act 2025** amends the UK GDPR and DPA 2018. It is one of the main vehicles that the government is using to address AI-adjacent data issues, such as reform of automated decision-making, without a standalone AI law. The **[ICO](https://ico.org.uk/about-the-ico/what-we-do/our-work-on-artificial-intelligence/)** is the relevant authority for both AI-driven personal-data processing and general data protection compliance in the UK.
 
-**Practical takeaway:** a DPIA, AI Act risk classification and a documented Article 22/automated-decision review should form the core of the compliance file for any AI system touching personal data.
+**Practical takeaway:** record the lawful basis, DPIA screening, applicable AI Act classification and automated-decision review. Complete the assessments and safeguards that those reviews identify, distinguishing EU and UK rules.
 
 **Other existing laws that apply to AI.** Data protection is not the only existing law in play. General law applies whether or not a system counts as "AI" under the Act, and the summaries below are meant to prompt the right questions. Several of these areas are moving, so check the current position and take advice.
 
@@ -197,12 +199,12 @@ No new rules does not mean no change, because guidance and scrutiny are both mov
 
 Regulators are also watching particular risks: bias and fairness in credit and insurance pricing, cyber risk (including AI-enabled attacks), third-party and model concentration risk (reliance on a few AI infrastructure providers), and operational resilience if AI failures cascade. Under the **Critical Third Party (CTP) regime**, HM Treasury can designate AI and cloud infrastructure providers underpinning the financial system as "critical", subjecting them to direct regulatory oversight.
 
-**Financial services in the EU** must also apply the AI Act, under which credit scoring and insurance pricing are Annex III high-risk use-cases, on top of sectoral rules such as DORA, MiFID II and the Consumer Credit Directive, plus GDPR.
+**Financial services in the EU** must also assess AI Act exposure. Annex III lists certain creditworthiness systems and risk assessment and pricing for life and health insurance for natural persons, not all insurance AI. Applicable sectoral rules and GDPR remain separate requirements.
 
 ### 7.2 Healthcare / medical devices (UK & EU)
 This is one of the most concretely regulated sectors: "Software as a Medical Device" (SaMD) rules predate the AI Act and the UK AI debate, and AI is being brought into that regime.
 
-**UK (MHRA):** A medical device is any instrument, apparatus, appliance, software, implant, reagent, material or other article intended by the manufacturer to be used for human beings. The MHRA classifies and certifies UK devices. UKCA marking is required domestically, though CE-marked EU MDR-compliant devices are accepted as of 2026.
+**UK (MHRA):** Software can be a medical device when its intended purpose meets the applicable definition; not all software used in healthcare qualifies. The manufacturer determines classification. A UK approved body assesses conformity where required, while some devices can be self-declared; the MHRA regulates and registers devices rather than generally certifying them. Great Britain accepts UKCA and, under transitional arrangements, qualifying CE-marked devices. For EU MDR/IVDR devices, CE acceptance extends to 30 June 2030; legacy devices have different conditions and deadlines. Northern Ireland follows a different route, including CE requirements. Check the MHRA's guidance for the device and market concerned.
 
 The MHRA's **[AI Airlock](https://www.gov.uk/government/collections/ai-airlock-the-regulatory-sandbox-for-aiamd)** programme is a regulatory sandbox specifically for "AI as a Medical Device" (AIaMD). Its Phase 2 involved AI-enabled ambient voice technology, cancer diagnostics, a genetic eye disease detection tool and weight-loss management technology, and it identified the need for pre-market evidence designed around realistic deployment conditions, with post-market monitoring specified from the outset.
 
@@ -219,7 +221,7 @@ Underlying professional obligations (confidentiality, competence, duty to the co
 
 ### 7.4 Other sectors to flag briefly
 - **Employment/HR**: AI in recruitment, monitoring, or performance evaluation is Annex III high-risk under the EU AI Act and is scrutinised by the ICO in the UK for automated-decision and profiling concerns.
-- **Insurance**: risk-pricing and claims AI likely falls into Annex III (access to essential services) in the EU; in the UK it is covered by the FCA Consumer Duty and general insurance conduct rules.
+- **Insurance**: Annex III specifically lists risk assessment and pricing for natural persons in life and health insurance, not every pricing or claims tool. In the UK, check the FCA Consumer Duty and applicable conduct rules.
 - **Public sector / critical infrastructure**: separate, generally stricter timelines and obligations under the AI Act, such as the 2030 transitional deadline for AI already in use by public authorities. Central government bodies in the UK are also expected to publish records of the algorithmic tools they use under the [Algorithmic Transparency Recording Standard](https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard); confirm whether it applies to you.
 
 ---
@@ -229,7 +231,7 @@ Underlying professional obligations (confidentiality, competence, duty to the co
 The chapter's main points come together in seven actions. This checklist prompts judgement and improves the chances of successful adoption but does not guarantee compliance.
 
 1. **Inventory and classify** every AI system you develop, procure or deploy, including embedded AI in third-party software, against the EU AI Act tiers, with the rationale in writing (see the *AI Compliance* chapter checklist). A UK-only organisation should classify too if it has any EU market exposure or EU user impact.
-2. **Map to data protection**: does the system process personal data? Does it make "solely automated" significant decisions? Run or refresh a DPIA.
+2. **Map to data protection**: identify personal-data processing and significant automated decisions. Screen for a DPIA, complete or refresh it where required, and distinguish UK Articles 22A-22D from EU Article 22.
 3. **Map to sector rules**: identify your sector regulator(s) (FCA, MHRA, ICO, SRA/BSB, Ofcom, etc.) and their current AI-specific guidance.
 4. **Assign ownership**: a named senior individual accountable for AI risk (mirrors both AI Act governance expectations and UK regulators' accountability expectations, e.g. SMCR, COLP).
 5. **Build/require documentation**: technical documentation, data governance records, human oversight design, and - for high-risk systems - conformity assessment evidence from your suppliers if you are a deployer rather than a developer.
@@ -247,6 +249,12 @@ Bird & Bird. (n.d.). *UK AI regulatory horizon tracker*. https://www.twobirds.co
 Council of Europe. (n.d.). *The framework convention on artificial intelligence*. https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence
 
 European Commission. (n.d.). *AI Act*. Shaping Europe's Digital Future. https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+
+European Union. (2026). *Regulation (EU) 2026/1744 amending the Artificial Intelligence Act*. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601744
+
+Information Commissioner's Office. (n.d.). *What does the UK GDPR say about automated decision-making?* https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/what-does-the-uk-gdpr-say-about-adm/
+
+Medicines and Healthcare products Regulatory Agency. (2026). *Regulating medical devices in the UK*. https://www.gov.uk/guidance/regulating-medical-devices-in-the-uk
 
 European Commission. (n.d.). *Recital 27*. AI Act Service Desk. https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-27
 

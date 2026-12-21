@@ -1,0 +1,127 @@
+---
+title: "Putting the framework into action"
+section: guide
+order: 1
+summary: "An essential route through the framework in eight steps, with three decision points that say when to move on."
+status: in-review
+owner: Paul Clough
+updated: 2026-12-19
+---
+
+# Putting the framework into action
+### An essential route in eight steps, and the three decisions that tell you when to move on
+
+---
+
+## What this chapter is for
+
+*The AI Adoption Framework* shows the parts of adoption and how they connect. It does not say what to do first, or how to tell that an organisation is ready for the next step. This chapter does that. It turns the framework into one route that an organisation can follow if it has nothing else, or use as the starting point for its own.
+
+The route has eight steps and three decision points. The steps are the work. The decision points are where the organisation stops, looks at the evidence and decides whether to move on. Each step and each decision point names the chapters that give the detail, so this chapter can stay short and the rest of the book can stay as deep as it is. The two route-map pages that follow this chapter draw the same route as a map, with the stops and gates in order.
+
+Three points shape how to read it. The route is an example and not a rule, because the order and timing differ between organisations: a step that is already done can be checked and passed over, and a step that is missing is a reason to go back. It sets a minimum and not a target, because an organisation with higher risk, more systems or a regulator to satisfy will need more, and the other chapters say what. And it contains nothing new. Every step comes from a box in the framework, so the route only puts those boxes in order.
+
+---
+
+## The essential route
+
+### Setting the foundations (steps 1 to 6)
+
+The route starts with accountability, because every later step needs someone who can decide. **Step 1** is to name an accountable executive and set up an AI working group with a short written remit (see *AI Governance* and *Governance on a page*). The executive does not need to understand the technology. They need the authority to say yes, no or not yet.
+
+**Step 2** is to find out what AI is already in use and to set the rules for it. This comes early because staff often use AI tools before any strategy exists, so the risk is present from the start. The outputs are an AI inventory, which lists the systems in use or planned, including AI features in software the organisation already owns; an acceptable-use policy; and a short set of principles (see *AI Compliance*, *Responsible AI* and *Templates: draft AI management documents*).
+
+**Step 3** is a short statement of direction: why the organisation is using AI, the two or three problems to try first, and what is out of bounds for now. One page is enough to begin with, and *AI Strategy* and *Writing the AI strategy document* explain how it grows into a full strategy.
+
+**Step 4** is to assess readiness before committing to a roadmap. The aim is not a score. It is to find the one or two gaps that hold everything else back, such as data that cannot be reached or nobody who can own the result, and to fix those first (see *AI Readiness* and *Using the readiness assessment in practice*).
+
+**Step 5** prepares the people. Everyone who will use AI at work gets a briefing, one person is nominated as a champion, and each pilot gets a change lead who is distinct from the technical lead (see *AI Literacy* and *AI Adoption and Change Management*).
+
+**Step 6** is to gather ideas, screen them and choose two or three pilots. Each pilot is given a written risk class, a baseline measure taken before it starts, a benefit owner and agreed stop criteria. Where a pilot uses personal data, the screening for a data protection impact assessment is recorded here, and the assessment itself is completed if the screening says it is needed. Early pilots run on a fast path: a time box, approved data only, a named owner, and no use that affects customers or decisions about people. The fast path means quick experimentation and not fewer controls, and the law still applies (see *Finding and shortlisting AI use cases* and *AI Project Lifecycle*).
+
+In an organisation starting with little or no AI, steps 1 to 6 typically take around three months, with the first four weeks given to steps 1 and 2, the next four to steps 3 and 4, and the last four to steps 5 and 6. This pacing comes from Analytics8's experience of supporting adoption and has not been tested in published evaluations, so treat it as a prompt for judgement. The foundations are set up once for the whole organisation and reviewed as things change. They are not repeated for each project.
+
+### Delivering each system (step 7)
+
+**Step 7** is to take each pilot through the project lifecycle. This step repeats for every system. Each one has its own accountable owner and passes through gates in which evidence, and not only a verbal agreement, decides whether it moves on (see *AI Project Lifecycle*, *Evaluating AI systems: from tests to evals* and *Securing AI systems: the language and the checks*). Some pilots will stop at this point. That is a normal and useful result, provided the reason and the lessons are recorded.
+
+How the system arrives changes the evidence but not the route. When the organisation **builds**, the full lifecycle applies, with data work, model choice, evaluation and release evidence (see *Choosing an approach and a model*). When it **buys and adopts** a tool such as an AI assistant, supplier assessment, configuration and evaluation on its own tasks and permissions replace model development (see *Deploying and using AI you did not build* and *Data and model sovereignty*). When it **enables** an AI feature in software it already owns, switching the feature on is treated as a change to an existing service, with controls that match its risk (see *Microsoft Copilot: what to consider for one specific tool*). Most organisations meet the second and third cases first, because AI features arrive in tools they already use. That is why steps 1 and 2 come before any project is planned.
+
+### Running the portfolio (step 8)
+
+**Step 8** begins once there is more than one system. The organisation reviews all its systems together at least quarterly, measures what each one costs and delivers, and decides for each whether to continue, change or stop (see *Scaling AI: operating model, portfolio and cost* and *Measuring the success of an AI system*). This step repeats for as long as the organisation uses AI. Return to step 4 and re-assess readiness every 6 to 12 months, and review the direction from step 3 at least annually.
+
+---
+
+## Three decision points
+
+The route has three decision points. Each is a short meeting that looks at evidence and records an outcome. They are called checkpoints here so that they are not confused with the gates inside a single project, which the next section explains. A checkpoint asks whether the **organisation** is ready for the next stage, and a project gate asks the same about **one system**.
+
+At each checkpoint the outcome is one of three: **go**, **go with conditions** (move on, with named actions and dates) or **not yet** (stay where you are and close the gaps). Record the decision, the evidence seen and any conditions, so that the next review can see what was agreed. *Governance on a page* gives example roles and thresholds that can be renamed to suit the organisation.
+
+### Checkpoint 1: ready to pilot?
+
+The question is whether it is safe and sensible to start trying AI on real work. A pilot is a test of whether something works. It should not be the first moment at which anyone asks who is responsible, what data the pilot may use or what would make it stop. The accountable executive decides, with the working group, and tells any existing risk or audit committee the outcome. The checkpoint comes after steps 1 to 6, at the point on the route map where the pilots are chosen.
+
+The evidence to look for is a named accountable executive and a working group with a written remit; an inventory that includes AI features in existing software and tools that staff use on their own; a published acceptable-use policy and set of principles; a short statement of direction; a baseline readiness assessment with a plan for any gap that would stop a pilot; a briefing for everyone who will use AI, with a named change lead for each pilot; and, for each pilot, a named owner, a written risk class, approved data only, a baseline, a benefit owner and stop criteria agreed in advance. Where a pilot uses personal data, there should also be a record of the data protection screening.
+
+The usual reasons for "not yet" are that nobody can say what AI the organisation already uses, that the acceptable-use policy exists but nobody has been told, and that the pilots have no way to be judged at the end. A smaller organisation may reasonably stop here for now. One page of direction, one accountable person, an inventory, a short policy and principles, a risk log and a simple check before anything goes live is enough to pilot safely, and *AI Adoption for Smaller Organisations* sets this out. The paperwork should scale with the risk and not with the number of staff.
+
+### Checkpoint 2: ready to scale?
+
+The question is whether the organisation has evidence that AI can deliver value here, and whether it can run more than one system without losing control of cost, risk or quality. Scaling too soon repeats the problems of the first pilot several times over. The accountable executive decides, with a steering group that includes the business owners who would pay for and rely on more systems. The checkpoint comes after the first systems have been through their release gate.
+
+The evidence to look for starts with results: at least one system evaluated on the organisation's own representative tasks against acceptance criteria written beforehand, and a benefit measured against the baseline taken at the start. It continues with the project's gate evidence held in one pack, evidence that people use the system as intended, the security checks that match its risk, and a known cost to run, expressed as a cost per outcome and not only as a licence or build cost. There should be a named service owner and support team, a runbook and a route for incidents. The organisation should also have closed or planned for the gaps found at checkpoint 1, have shared tools that a second system could reuse, such as an evaluation set, and have decided how AI work will be organised from here: who owns the portfolio, how new ideas are approved and who pays.
+
+The usual reasons for "not yet" are that the pilot was judged by enthusiasm and not by measures, that nobody owns the system once the project team moves on, that the cost to run it is unknown, and that the benefit is time saved which nobody has turned into either capacity used well or money saved (see *Scaling AI: operating model, portfolio and cost*). *Evaluating AI systems: from tests to evals*, *Measuring the success of an AI system* and *AI Adoption and Change Management* give the detail.
+
+### Checkpoint 3: continue, change or stop?
+
+The question is whether each system in use, and the portfolio as a whole, is still worth keeping as it is. This is the decision most organisations leave out, and it stops AI spending from growing without review. The steering group decides, at least quarterly for the portfolio and whenever a system has an incident, a major change or a change of supplier. It is the portfolio form of the periodic review at the end of *AI Project Lifecycle*, and it appears on the route map as the quarterly portfolio review.
+
+The evidence to look for is the benefit of each system measured against its original baseline, with its cost per outcome; evaluation results since release, including any drift, and an account of failures and complaints; use that is sustained and not only strong in the first weeks; and a risk class that still matches how the system is used, with incidents logged and owned and any change in the law that applies recorded with a date. The inventory should list every system with an owner, a review date and a status, the portfolio should still match the statement of direction, and readiness should have been re-assessed within the last 6 to 12 months.
+
+For each system the decision is to **continue** as it is, **change** it (re-scope, retrain, replace the supplier or tighten controls), **stop** it or **retire** it. Stopping is an expected result of a healthy portfolio and not a failure, and the reason and what was learned belong in the inventory. *AI Governance* and *Keeping up with AI* (Appendix H) support this checkpoint.
+
+---
+
+## How the checkpoints and project gates fit together
+
+A single project has its own gates, and they run each time a system passes through step 7. The route map shows three of them: the first, on impact assessment and the risk log, before design starts; the second, on the validation report, security assessment and model card, before deployment; and the third, on the go or no-go decision, before the pilot goes into production. A fourth decision, the periodic review, belongs to the live service and is the quarterly portfolio review on the map. These match gates G1 to G4 in *AI Project Lifecycle*: confirm scope and risk tier, accept the model and design, approve release, and review periodically.
+
+The project gates decide whether one system is ready. The checkpoints decide whether the organisation is ready to do more of the same. Checkpoint 1 has to be passed before the first project reaches G1, because a project needs an owner, a policy and a risk class to begin. The evidence pack from G3 is the main input to checkpoint 2. Checkpoint 3 is the portfolio form of G4. An organisation can therefore have a system that passes every project gate and still not be ready to scale, for instance because nobody can fund or support a second one.
+
+---
+
+## Starting from where you are
+
+The route is written for an organisation that starts with little or no AI, but few begin there. If staff already use AI tools informally, start at step 2 with the inventory and the policy, to find out what is in use and set rules for it, and then return to steps 1 and 3. If pilots are running but do not reach production, use the checkpoint 2 evidence as a review of each pilot, and close the gaps it finds, which usually sit in steps 4, 5 and 7. If several systems are already live, start at step 8: build the inventory, give each system a written risk class, look for gaps in evaluation, security and cost, and then hold checkpoint 3. The "Find your route" page at the front of the book matches these and other situations to chapters.
+
+---
+
+## A short illustrative example
+
+The example below is invented to show the route in use. It is not evidence about how any real organisation performs.
+
+A regional services company with about 600 staff learns from a survey that many staff use public AI assistants at work and that nobody holds a list of the tools. The finance director becomes the accountable executive, and a working group of five meets fortnightly. Within a month it has an inventory with 14 entries, a one-page acceptable-use policy and four principles. A one-page statement of direction names customer correspondence and internal reporting as the first areas, and rules out any use that decides on customers. The readiness assessment finds that nobody owns the data behind the reporting use case, so the company fixes that, briefs all staff and names a change lead for each of two pilots, each with a risk class, a baseline and a benefit owner.
+
+At checkpoint 1 the working group finds no record of the data protection screening for the correspondence pilot. The decision is to go with conditions: the screening is completed before any customer data is used. Both pilots then follow the fast path. The reporting pilot is evaluated on 40 real tasks written by the team that does the work, and passes its acceptance criteria. The correspondence pilot does not, and is stopped at its agreed stop point. At checkpoint 2 the steering group sees one system with a measured benefit, a service owner and a cost per outcome, and decides to go with conditions: it will add a further system only after a shared evaluation set exists. At the first quarterly review the group continues the reporting system, changes a tool setting that raised a complaint, and retires a licence that nobody used.
+
+---
+
+## Practical checklist
+
+1. Decide where you start, and check that the earlier steps are in place.
+2. Name the accountable executive and the working group (step 1).
+3. Start the inventory, and publish the acceptable-use policy and principles (step 2).
+4. Write the one-page statement of direction (step 3).
+5. Assess readiness, and note the one or two gaps that hold the rest back (step 4).
+6. Brief everyone, name a champion and name a change lead for each pilot (step 5).
+7. Choose two or three pilots, each with an owner, a written risk class, a baseline and stop criteria (step 6).
+8. Hold checkpoint 1 and record the decision, the evidence and any conditions.
+9. Run each pilot through the lifecycle, and keep the gate evidence in one pack (step 7).
+10. Hold checkpoint 2 before adding systems.
+11. Review the portfolio at least quarterly, and hold checkpoint 3 (step 8).
+12. Re-assess readiness every 6 to 12 months, and review the direction at least annually.
+
+Treat the list as a prompt for judgement and not as a scorecard. Working through it improves the chances of adopting AI well, but does not guarantee success.

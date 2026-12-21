@@ -2,11 +2,11 @@
      Keep to one page (about 400 words). It appears in the Handbook only, not on the website. -->
 
 
-The adoption of Artificial Intelligence (AI) in all its forms, from more traditional Machine Learning and predictive analytics, through to modern day Generative AI, including Large Language Models (LLMs) and Agentic AI, remains a challenge for individuals, organisations and societies alike. This book focuses on AI adoption within the enterprise and the kinds of activities that commonly take place to help ease its adoption. Whether you are starting out, already using AI informally, or running and scaling live systems, the chapters are written so you can enter where you are.
+Adopting artificial intelligence (AI), from machine learning and predictive analytics to generative models and agents, remains a challenge for individuals, organisations and societies. This book focuses on the enterprise: the decisions and activities that help an organisation use AI well. Whether you are starting out, using AI informally or scaling live systems, the chapters offer a place to begin.
 
-It's best viewed as a journey to travel over time rather than a one-time activity as the organisation matures and learns from experience. This reflects my own journey with Data Science and AI starting with *learning* and understanding foundational concepts, then moving to *doing* and practically applying the learning. The final stage is  *adopting* and helping organisations to operationalise and succesfully use Data Sciece and AI to deliver business value. I believe most individuals and organisations are following a similar journey with AI. 
+Adoption develops over time as an organisation learns from experience. This reflects my own path in data science and AI: first *learning* the foundations, then *doing* the practical work, and later *adopting*, helping organisations put that work into sustained use. I believe many individuals and organisations follow a similar path.
 
-When first helping organisations with AI adoption there was little practical guidance available. What was available was either too theoretical or vendor specific. Therefore, I created this handbook, both as a document for myself to record useful information relevant to adoption, but also as a resource to share with others. I hope this will be useful to you and all views expressed and mistakes are mine. If you find the book helpful or have suggestions for improvements then please let me know.  
+When I first helped organisations adopt AI, I found little guidance that was both practical and independent of a particular vendor. I created this handbook to record what I was learning and to share useful methods and sources. I hope it helps with your own decisions. The views expressed and any mistakes are mine; feedback and suggestions for improvement are welcome.
 
 
 Paul Clough

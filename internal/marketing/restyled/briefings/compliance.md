@@ -50,7 +50,7 @@ Whichever model an organisation follows, the substance of compliance is much the
 
 ### 2.2 The EU's "Lawful, Ethical, Robust" model - the direct source of the three-pillar structure
 
-The clearest institutional source for the ethics/compliance/governance split is the European Commission's **High-Level Expert Group on AI (AI HLEG)**. Its **Ethics Guidelines for Trustworthy AI** (April 2019) defined trustworthy AI as needing exactly three components, each "necessary but not sufficient" on its own and meant to "work in harmony and overlap" throughout the system's entire lifecycle:
+The European Commission's **High-Level Expert Group on AI (AI HLEG)** informs this book's three-pillar model, but does not itself define an ethics/compliance/governance split. Its **Ethics Guidelines for Trustworthy AI** (April 2019) identify three components, each "necessary but not sufficient" on its own and intended to "work in harmony and overlap" throughout the lifecycle:
 
 1. **Lawful**: respecting all applicable laws and regulations.
 2. **Ethical**: respecting ethical principles and values, going beyond legal compliance.
@@ -58,7 +58,7 @@ The clearest institutional source for the ethics/compliance/governance split is 
 
 The Guidelines set out **seven key requirements**: human agency and oversight; technical robustness and safety; privacy and data governance; transparency; diversity, non-discrimination and fairness; societal and environmental well-being; and accountability. In 2020, the AI HLEG added the **Assessment List for Trustworthy AI (ALTAI)**, a self-assessment checklist for each requirement.
 
-Because the Guidelines are the direct ancestor of the three-pillar model, they suit a Responsible AI structure that follows it. They also predate, and materially influenced, the EU AI Act and much "trustworthy AI" language elsewhere, including NIST's (Section 2.3).
+This book adapts the lawful and ethical components into compliance and ethics, with governance coordinating responsibilities, risk, controls and assurance. Robustness also requires technical and operational evidence; it is not equivalent to governance. The guidelines influenced the EU AI Act, which acknowledges them in Recital 27.
 
 ### 2.3 NIST's seven characteristics of "trustworthy AI"
 
@@ -93,7 +93,7 @@ With the concepts in place, the next question is which instruments bind an organ
 | UK | Sector rules (FCA, MHRA, ICO, etc.) applied to AI under existing law | ISO/IEC 42001, NIST AI RMF, AI assurance frameworks |
 | Global/cross-border | Varies by jurisdiction | ISO/IEC 42001, NIST AI RMF, OECD AI Principles |
 
-**No single standard gives a legal presumption of compliance.** As of 2026, ISO 42001 is not a harmonised standard under the EU AI Act, so it grants no presumption of conformity. It does, however, provide strong, certifiable evidence of the governance that the Act requires, which makes it the best preparation available as of 2026. Treat standards as **tools for generating evidence** that feed what the binding legal regime requires, not substitutes for it.
+**ISO/IEC 42001 certification does not establish AI Act compliance.** It is a management-system standard, not a harmonised AI Act standard that automatically supplies a presumption of conformity. Applicable harmonised standards can provide such a presumption for the requirements they cover. Treat management-system certification as evidence within a wider compliance assessment, not as a substitute for it.
 
 ---
 
@@ -117,7 +117,7 @@ The Annex A controls are not, however, a checklist to complete. Instead, the org
 - Certification typically takes 6-12 months, with annual surveillance audits to maintain it.
 - Major cloud and AI providers, including AWS, Anthropic and Microsoft, hold it. Check vendors' certification status in due diligence (see Section 7.5).
 
-**Relationship to the EU AI Act:** the two overlap heavily. Various industry analyses estimate that implementing ISO 42001 covers around 70% of the documentation requirements of the EU AI Act for high-risk systems (no official figure exists, and ISO 42001 certification does not demonstrate legal compliance). It is one way of building the evidence needed to demonstrate AI Act conformance.
+**Relationship to the EU AI Act:** management-system records can support AI Act evidence, but no authoritative percentage of coverage is established here. Map the obligations for the organisation's role and systems individually; certification does not establish product conformity or legal compliance.
 
 **Related ISO/IEC standards worth knowing:**
 - **ISO/IEC 22989**: AI concepts and terminology, the shared vocabulary (including the roles ISO/IEC 42001 refers to), freely available from ISO's publicly available standards.
@@ -130,9 +130,9 @@ The Annex A controls are not, however, a checklist to complete. Instead, the org
 
 The US National Institute of Standards and Technology's framework is voluntary and not jurisdiction-specific, so international organisations widely use it alongside ISO 42001.
 
-*Where it sits in the pillar model:* as a voluntary risk methodology, the AI RMF maps (Section 2.2) onto the **risk** stage of governance's risk → controls → assurance cycle, not directly onto compliance's lawful pillar.
+*Where it sits in the pillar model:* the voluntary AI RMF supports the whole risk, controls and assurance cycle, as well as governance and documentation. It does not itself impose legal obligations.
 
-**Core structure:** the framework is organised around four functions, **Govern, Map, Measure, Manage**, which apply across the AI lifecycle and promote trustworthy AI through prescriptive guidance on building user trust.
+**Core structure:** the framework is organised around four functions, **Govern, Map, Measure, Manage**, applied across the lifecycle. They are non-sequential and adaptable, not a prescribed checklist or a guarantee of trustworthiness.
 
 **Companion profiles:** NIST has extended the core framework with profiles for particular technologies and settings.
 - NIST-AI-600-1, the Generative AI Profile (July 2024), applies the AI RMF's risk-management principles to generative AI. It covers 12 risks specific to generative systems, including hallucination or confabulation, data poisoning, prompt injection, IP concerns and over-reliance. Each risk is mapped to the four core functions.
@@ -156,8 +156,8 @@ For a **high-risk** AI system in scope of the EU AI Act, "compliance" ultimately
 ### 6.1 Self-assessment vs third-party (notified body) assessment
 The first question for any high-risk system is which assessment route applies.
 
-- Under the EU AI Act, high-risk systems listed in Annex III can generally be self-assessed unless a sectoral law requires third-party involvement. For systems under Annex I, the relevant sectoral legislation's conformity assessment procedure applies instead.
-- Third-party assessment is carried out by an accredited notified body, an independent organisation authorised by an EU member state. It is mandatory for biometric identification systems, certain critical infrastructure AI systems, and AI systems that are safety components of products already subject to third-party assessment under EU product safety law.
+- Under Article 43, Annex III points 2 to 8 generally use the Annex VI internal-control procedure, without a notified body. This includes the listed critical-infrastructure systems unless the relevant Annex I product legislation also applies.
+- For Annex III point 1 biometric systems, the choice between internal control and notified-body assessment depends on the application and availability of harmonised standards or common specifications. Third-party assessment is not categorically required for every biometric system.
 - Where Annex I legislation already requires a notified body, that body may cover the sectoral and AI Act requirements together, provided that it is designated for the relevant legislation. This avoids duplicated assessment.
 
 ### 6.2 What self-assessment requires
@@ -253,7 +253,7 @@ Few of these programme components need to start from nothing, because existing c
 
 | Existing function | Overlap with AI compliance |
 |---|---|
-| **Data protection / DPO** | DPIAs, Article 22 automated-decision-making, lawful basis, cross-border transfers - see the *AI Regulation: EU & UK Focus* chapter, Section 6 |
+| **Data protection / DPO** | DPIAs, significant automated decisions (UK Articles 22A-22D; EU Article 22), lawful basis and cross-border transfers - see *AI Regulation: EU & UK Focus*, Section 6 |
 | **Ethics / responsible business functions** | Where an organisation runs a distinct AI ethics review (per the three-pillar model in Section 2.2) - e.g. an ethics board or review panel - it typically shares the same impact-assessment process as DPIAs and conformity assessments, just applying a broader values-based lens rather than a strictly legal one |
 | **Information security** | AI-specific security risks (prompt injection, data poisoning, model theft) sit naturally alongside existing ISMS/ISO 27001 programmes; NIST's Cyber AI Profile is designed explicitly to connect the two |
 | **Model risk management** (financial services) | Existing model risk frameworks (e.g. under PRA SS1/23, the Prudential Regulation Authority's model risk principles for banks) are the natural home for AI model governance in banks/insurers - regulators are explicit that AI should be governed there rather than through new bespoke rules |
@@ -300,7 +300,7 @@ European Commission. (n.d.). *Ethics guidelines for trustworthy AI*. https://dig
 
 European Commission Joint Research Centre. (n.d.). *Harmonised standards for the AI Act - Joint Research Centre policy brief*. https://ai-watch.ec.europa.eu/news/harmonised-standards-european-ai-act-2024-10-25_en
 
-European Union. (n.d.). *AI Act Article 43: Conformity assessment*. https://artificialintelligenceact.eu/article/43/
+European Commission. (n.d.). *AI Act Article 43: Conformity assessment*. AI Act Service Desk. https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-43
 
 Information Commissioner's Office. (n.d.). *AI and data protection risk toolkit*. https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/ai-and-data-protection-risk-toolkit/
 

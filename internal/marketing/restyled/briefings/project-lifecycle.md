@@ -26,7 +26,7 @@ The chapter first explains why AI checks belong inside that existing lifecycle. 
 
 ## 2. What is the AI project lifecycle? Core concepts
 
-AI development differs from conventional software engineering in its mindset. A software project is specified, built and tested against fixed requirements. An AI project is closer to a scientific one: the team states what it expects the system to do, runs experiments, measures the results with evals (repeatable tests of how the system behaves) against a baseline, and changes one thing at a time. The answer can be that the system does not yet work well enough, and that is a result, not a failure. Evals are re-run whenever the model, prompt, data or users change, because behaviour can change with any of them. The lifecycle below is built to support that way of working.
+AI delivery combines ordinary software engineering with empirical testing of model behaviour. Conventional software projects also involve uncertainty and iteration; with AI, the team additionally has to establish what a model can reliably do on representative data. It runs experiments and evals (repeatable tests of system behaviour) against a baseline, changing one factor at a time where possible. Finding that an approach is not viable is a useful result. Relevant evals are repeated when the model, prompt, data or users change.
 
 ### 2.1 Extending the existing lifecycle - the central principle
 
@@ -74,7 +74,7 @@ Fourth, the loop needs its own exits. Because an AI approach may simply not work
 The mix differs by system, and three shapes are common:
 
 - **A model served to an application.** Data science builds and registers a model; the software team builds the application that calls it, under its normal process. Two release cadences have to be kept compatible, which needs an agreed interface and versioning.
-- **A pilot built by a technical team and then turned into a product.** A pilot is evidence that something can work and not a product: it commonly lacks the security work, testing, monitoring and support that a live service needs. Treat the move to production as a decision with its own gate. Plan who will rebuild or harden what, since this usually involves teams that took no part in the pilot (see *Scaling AI*, on what pilots leave behind).
+- **A pilot built by a technical team and then turned into a product.** A pilot is evidence that something can work and not a product: it commonly lacks the security work, testing, monitoring and support that a live service needs. Treat the move to production as a decision with its own gate. Plan who will rebuild or harden what, since this usually involves teams that took no part in the pilot (see *Scaling AI: operating model, portfolio and cost*, on what pilots leave behind).
 - **A system that is bought, embedded or assembled from a hosted model.** There may be no training at all. What is released is prompts, retrieval data and configuration, and the supplier's own release cycle sits outside the organisation's control. The organisation's part is configuration, evaluation, integration and operation.
 
 Figure 16 (page {{FIGPAGE:16}}) in *Scaling AI: operating model, portfolio and cost* relates these working lifecycles, the groups that own them, the gates and the hand-offs to the five stages.
@@ -104,7 +104,7 @@ The exploratory pilot column is the minimum. The next two columns add to it and 
 |---|---|---|---|
 | Ownership and limits | A named owner, a time box and stop criteria agreed at the start | A named business owner for the users, and a plan for how the users will hear about the pilot | An accountable owner, a service owner and a support team (Sections 3.1 and 3.7) |
 | Record and risk | An entry in the AI inventory and a short note of the main risks | An initial impact assessment and a risk log with named owners | Updated impact assessments, a risk classification and the evidence pack |
-| Data | Approved data only, with the data owner's approval. Personal or sensitive data only where there is a lawful basis and, where the processing is likely to be high risk, a data protection impact assessment | A data protection impact assessment wherever personal data is used, and a retention rule for the pilot data | Data governance, retention and deletion, and a review of data and purpose (Section 3.4) |
+| Data | Approved data only, with the data owner's approval. Personal or sensitive data only with a lawful basis and any additional conditions; a DPIA where processing is likely to be high risk | Updated DPIA screening and assessment where required, plus a retention rule for pilot data | Data governance, retention and deletion, and a review of data and purpose (Section 3.4) |
 | People affected | No use that affects customers or decisions about people, and a person checks every output | Users told that the output is AI-generated, what its limits are and how to report a problem, with human review of outputs that matter | Human oversight designed in, fairness testing where people are affected, and a log of overrides (Sections 3.2 and 3.4) |
 | Tools and security | A sandbox or approved tools, no production credentials, and a check of the supplier's terms on how data is used when a hosted model is called | Access permissions set, and a security review in proportion to the risk | Security and architecture review, security testing and accreditation (formal approval that the system's security is acceptable to run) (Sections 3.2 and 3.3) |
 | Evaluation | Testing on real tasks against a baseline, with the results recorded | Evaluation on real tasks plus user feedback, with benefit measured against the baseline | Independent testing, fixed test sets re-run on every change, and live monitoring (Sections 3.2 and 3.4) |
@@ -115,10 +115,10 @@ The exploratory pilot column is the minimum. The next two columns add to it and 
 - **Names and gates.** One set of stage and gate names that every team recognises, mapped to the organisation's existing lifecycle (Section 2.2).
 - **The interface and the versions.** An agreed interface between the model and the application, and a way of recording which model version runs with which application release.
 - **Environments and data.** Which environments and data a pilot may use, and the path by which work is promoted from a sandbox to production, with the approval at each step.
-- **The definition of done.** An item that touches the model, prompts or data is not finished until the relevant evaluations have been re-run and passed (Section 3.6).
+- **The definition of done.** Apply the evaluation and evidence requirements in Section 3.6.
 - **Evidence.** The output of each lifecycle goes into the same evidence pack for the gate (Section 4.1), so that no team keeps a separate record.
 
-Alignment develops as the operating model does. Early on, a squad of data science, engineering and service staff handles the hand-offs informally. As use scales, the hand-offs are defined, a model registry and shared platform tooling record them, and the pace of each lifecycle is reviewed alongside the others. *Scaling AI: operating model, portfolio and cost* describes this progression. Figure 14 (page {{FIGPAGE:14}}) in that chapter shows the build loop and the run loop meeting at release, and Figure 16 (page {{FIGPAGE:16}}) shows the lifecycles and groups against the five stages and four gates. The hand-off from pilot to product, in Table 3, is where alignment is most often missing.
+As use scales, record hand-offs through shared tooling and review the release schedules together. *Scaling AI: operating model, portfolio and cost* explains how the operating model develops; Table 3 below specifies the hand-offs, including the move from pilot to product.
 
 ## 3. Practical activities and documents by stage
 
@@ -129,7 +129,7 @@ What does building AI checks into a lifecycle look like in practice? The activit
 The first stage settles who owns the system, what it is for and what could go wrong.
 
 - **Define project ownership**: name an accountable owner (however your organisation titles this role: Senior Responsible Owner, Product Owner, Business Owner), a technical lead and, as the *AI Adoption and Change Management* chapter recommends, a change lead distinct from the technical lead.
-- **Complete an initial impact assessment** where personal data or individuals are affected. This means a data protection impact assessment (DPIA) at minimum, plus whatever equivalent security, equality or fraud impact assessments your organisation already runs for any new system, extended to cover AI-specific questions rather than replaced.
+- **Screen for impacts and required assessments.** Where personal data is processed, complete a DPIA if processing is likely to result in high risk to people's rights and freedoms. Consider wider effects on individuals and groups, and extend existing security, equality or fraud assessments with AI-specific questions rather than replacing them.
 - **Customer and user expectations**: for systems you provide to others, record what your customers and users expect and need, and what they must do for the system to be used responsibly (ISO/IEC 42001, control A.10.4).
 - **Define the AI use case** and add it to your AI inventory (see the *AI Compliance* chapter). This is also where the system is classified against your risk taxonomy (*AI Governance*) and, where relevant, the EU AI Act's risk tiers (*AI Regulation: EU & UK Focus*).
 - **Initial risk identification**: capture both delivery-focused risks (data access, skill gaps, unclear requirements) and AI-specific risks (bias, explainability, security) in a risk log with named owners.
@@ -194,7 +194,7 @@ The stages above say what has to happen. This section turns to how an AI project
 
 **Plan for uncertainty.** An AI project is partly an experiment. Until the data has been examined and the first evaluations run, nobody knows whether the system will reach the quality the use case needs, and the answer can be no. Plans should reflect that. Start with a short, time-boxed discovery whose job is to answer the riskiest questions first: is the data available and fit for use, does a simple approach get close to the acceptance criteria, and do users want what is proposed? Give estimates as ranges rather than single dates until those questions are answered, and narrow them as evidence arrives. Agree stop criteria at the start, such as an evaluation score to be reached by a set date, so that stopping a project that will not work is a planned decision rather than a failure. A project that stops after discovery, having learned something cheaply, has done its job.
 
-**Make the AI work visible in the plan.** Much of the effort in an AI project is easy to leave off the plan: finding, cleaning and labelling data, building the evaluation set with domain experts, impact and data protection assessments, security testing, and the documentation the gates require. Work that is not planned is either skipped or discovered late. Record it in the delivery tools the organisation already uses, such as Jira, Azure DevOps or a shared board, as items with owners alongside the build work. The principle is the same as in the rest of this chapter: extend the existing tools and routines rather than run a separate AI tracker. Two practices help in particular. Extend the team's **definition of done**, so that an item that touches the model, prompts or data is not finished until the relevant evaluations have been re-run and passed. And link each gate's evidence to the items that produced it, so that the evidence pack described in Section 4 builds up as the work is done rather than being assembled at the end. Risks and issues belong in the project's existing risk log, cross-referenced to the AI risk register.
+**Make the AI work visible in the plan.** Give data preparation, expert evaluation, impact assessments, security testing and gate documentation named owners in the team's existing delivery tools. Extend the **definition of done**: a change to the model, prompts or data is complete only when the relevant evaluations pass and the evidence is recorded. Link each gate's evidence to the work that produced it, and cross-reference AI risks in the project's existing risk log.
 
 **Plan the move from project to service.** Many AI systems lose momentum when the project team hands over to the people who will run them, because nobody planned who would own and support the system once the project closed. Treat the handover as a deliverable, agreed well before go-live. Name the service owner and support team, write the runbook for common problems, and set out how incidents, changes and requests for the AI system will be handled through the organisation's existing service management processes, such as those based on ITIL (a widely used set of IT service management practices). Two additions to those processes matter for AI. Changes to the model, prompts, retrieval data or configuration should go through change control like any other change, and each should trigger the evaluations to be re-run. Incident categories should also cover AI-specific failures, such as wrong or harmful outputs at scale, a supplier's model change or a usage limit being breached. There should be a clear route from these incidents to the switch-off control described in Section 3.4. The monitoring set up in the Operate and Monitor stage then becomes part of the live service rather than a project activity that ends when the team moves on.
 
@@ -247,7 +247,7 @@ Existing delivery paths can be too slow for first pilots, which leads teams to a
 
 ### 3.9 Bought and enabled AI
 
-When AI is bought and not built, the design, develop and train stage is replaced by choosing and configuring the product. The supplier is assessed first for how well they cover data use and retention, security, notice of model changes and exit terms. Access and defaults are configured before anyone uses the product: user permissions are fixed, what connectors and agent features can reach and do is set, and what is not needed is switched off. The system is tested on real tasks with real permissions, piloted with a small group, and then rolled out in waves with training. The gate evidence is the supplier assessment, a DPIA where one is needed, a configuration record and the pilot results. After launch, monitor use and incidents, and review the arrangement at each renewal. Enabled features often arrive through a supplier update and not through a project. Treat switching one on as a change to an existing service: record it in the inventory, check the supplier terms and settings, and apply the controls for its risk level, so that a low-risk feature can follow normal change management while a high-risk one passes the full gates. *Deploying and using AI you did not build* covers this path in full.
+For bought AI, replace model development with supplier assessment, configuration and evaluation on the organisation's own tasks and permissions. Gate evidence includes the supplier review, configuration record, pilot results and any required DPIA. An enabled feature may arrive through a supplier update rather than a project; treat activation as a change to the existing service and apply controls proportionate to its risk. *Deploying and using AI you did not build* gives the full method.
 
 ### 3.10 What success looks like
 
@@ -262,7 +262,7 @@ Success is shown with evidence and not asserted. Agree targets for the character
 
 A pilot that works is not yet adoption. A pilot shows that the idea can work, but the benefit is realised only when the process, roles and habits around it change, and it can fade once attention moves elsewhere. Some months after rollout, the benefit owner should review each use against its baseline and decide whether to scale, change or stop it.
 
-Report on one page, with a row for each measure, its status, how confident the evidence is, the trend, the owner and the next action. At go-live, assemble an evidence pack: impact assessments and risk classification, the specification, the model card, evaluation and testing results, fairness and security assessments, recorded trade-offs, oversight arrangements, and the monitoring and incident plans. The *Trustworthy AI* chapter describes the pack and the characteristics it evidences. Reassess the pack whenever the model, data, use case or context changes. Risk works as a gate and not as a trade-off: unresolved critical risk blocks release or scale, whatever the other results show.
+Use *Measuring the success of an AI system* to combine these measures into one decision record, and *Trustworthy AI* for the evidence pack. Update both after material changes. Unresolved critical risk blocks release or scale, whatever the other results show.
 
 ### 3.11 Common challenges at a glance
 
@@ -273,7 +273,7 @@ Report on one page, with a row for each measure, its status, how confident the e
 | A poor handover from project to service | Treat it as a deliverable: name a service owner, write a runbook, add AI incident categories, and put changes to the model, prompts and data under change control |
 | A pilot is treated as a product | Pilots often lack security, testing, monitoring and support. Make the move to production a gate, with a named owner for each item that must be rebuilt |
 | Sign-off without evidence | Require a named document at each gate |
-| Output varies between runs | Use fixed test sets, repeated runs and ranges (see *Evaluating AI systems*) |
+| Output varies between runs | Use fixed test sets, repeated runs and ranges (see *Evaluating AI systems: from tests to evals*) |
 | Trade-offs between characteristics | No system maximises every one. Decide which matter most, record each trade-off, and have the accountable owner accept the residual position (see the *Trustworthy AI* chapter, Section 4) |
 
 ## 4. Sign-off gates: decision rights and evidence
@@ -286,7 +286,7 @@ A gate is meaningful only if it requires a **named evidence document**, not just
 
 | Gate | Typical evidence |
 |---|---|
-| Data access and use | DPIA (and equivalent data impact assessment) |
+| Data access and use | Lawful basis, DPIA screening and assessment where required, plus other applicable impact assessments |
 | Algorithmic/model assurance | Model validation report, independent review minutes |
 | Security | Security impact assessment, accreditation record |
 | Architecture/infrastructure | Design review record, architecture board minutes |

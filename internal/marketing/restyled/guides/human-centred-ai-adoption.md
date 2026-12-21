@@ -15,13 +15,13 @@ updated: 2026-11-18
 
 **Where to start.** If AI is not yet in use, the same methods apply to the task as it is done today. Established readers can go to "Testing with real users", "Designing the human and AI interaction" and "How AI changes work".
 
-Human-centred adoption means finding out how people do the work before deciding what AI should do in it. Where the *AI Adoption and Change Management* chapter deals with changing behaviour around a system, this guide starts earlier. It covers why to start with users, how to research them, how to turn what is learned into use cases, how to design the interaction between person and system, how to test it on real work, and what AI does to the work itself. It is written for the people who sponsor and shape AI use cases. The AI Playbook for the UK Government names user needs as a first-order concern (Cabinet Office, 2025). *Crosswalk: AI Playbook for the UK Government*, the appendix that maps this book to the Playbook, lists user research as a practice that the rest of this book does not describe. This guide fills that gap.
+Human-centred adoption means finding out how people do the work before deciding what AI should do in it. Where *AI Adoption and Change Management* concerns changing behaviour around a system, this chapter starts earlier: researching users, defining needs, designing the interaction and testing it on real work. It also examines effects on the work itself. The AI Playbook for the UK Government identifies user needs as a central concern (Cabinet Office, 2025); the appendix *Crosswalk: AI Playbook for the UK Government* relates that guidance to this book.
 
 ## Why start with users
 
-The evidence in *Why AI adoption succeeds and fails* shows the same thing twice. The first is workflow and context misfit (failure mode FM9), where AI is added to a workflow nobody examined. The second is user resistance and miscalibrated trust (FM10), which that chapter rates strong. A field study of radiology departments in three hospitals, described there, shows both (Lebovitz et al., 2022). The tool gave an opinion on every case, which added time even on simple ones. Although attitudes were positive, only one department consistently used its results, because of opacity and time pressure rather than hostility.
+User research helps examine two risks discussed in *Why AI adoption succeeds and fails*: workflow misfit (FM9) and resistance or miscalibrated trust (FM10). The radiology study described there illustrates why positive attitudes alone are insufficient: opacity and time pressure limited use (Lebovitz et al., 2022).
 
-Neither problem is a flaw in the model, and both would have shown up in a few hours of watching people work. User research costs little compared with a deployment that nobody uses, and it also tests an assumption that is easy to miss: that AI is the right tool at all. The Playbook says as much, describing user research as a way to confirm whether AI suits the problem, define performance measures, check that outputs are usable, and identify groups a service might exclude (Cabinet Office, 2025).
+These problems concern the interaction between the model and the work, not predictive performance alone. Observation and task testing may reveal them before a wider rollout, although a short study cannot identify every issue. User research also tests whether AI is appropriate at all. The Playbook recommends it to assess fit, define measures, check usability and identify groups a service might exclude (Cabinet Office, 2025).
 
 ## Researching users
 
@@ -69,13 +69,13 @@ The research tells you what the person needs, while the design decides how the s
 
 **Calibrate trust, which is not the same as maximising it.** The *AI Adoption and Change Management* chapter (Section 4.3) explains calibrated trust (trust that matches how reliable the system really is) and the opposite risks of overtrust and undertrust. The consultants' experiment in *Why AI adoption succeeds and fails* shows the cost of relying too much. In design terms, tell users what the system is good at and where it is weak, in terms of their own tasks, and revisit this once real use has shown where errors occur.
 
-**Show uncertainty and sources.** Where the system can say how confident it is, or point to the document or record behind an answer, users can check quickly and learn when to doubt. An answer with no source forces a choice between blind acceptance and redoing the work.
+**Show sources and validated uncertainty.** Provide the document or record behind an answer so that users can check it. Display confidence only when its relationship to correctness has been evaluated for the task and population. A language model's own assertion of confidence, or its token probabilities, is not a calibrated probability that an answer is true. Citations also need checking: a real source may not support the claim.
 
 **Make override and escalation easy.** A person who cannot easily correct, reject or escalate an output will either accept it or stop using the tool. Provide a one-step way to reject or edit, a route to a human decision-maker for people affected by the output, and a way to report errors that someone reads.
 
 **Place the human review step deliberately.** The *AI Governance* chapter (Section 3.5) sets out when human review is meaningful: the reviewer actively checks, has the authority and competence to disagree, and weighs the output against other factors. Design the step to make that possible: give the reviewer the time and information to judge, and test whether a deliberately poor output is caught.
 
-**Avoid an added step on every case.** The radiology example shows the cost of reviewing everything. Where risk differs by case, route by risk: low-risk and high-confidence cases proceed with sampling and monitoring, and the cases that need judgement go to a person. The rules for routing belong in the risk tiers and thresholds (the risk levels, and the limits that decide which route a case takes) described in *Evaluating AI systems: from tests to evals*. An eval is a repeatable, scored test of an AI system.
+**Place review according to risk and duties.** Reviewing every low-risk draft may add unnecessary work, but sampling is not a substitute for individual review where meaningful human involvement is required. Define which cases may proceed automatically, validate any routing criteria, and send cases outside those limits to a competent reviewer. *AI Governance* explains meaningful review; *Evaluating AI systems: from tests to evals* covers thresholds and testing.
 
 ## Testing with real users
 
@@ -126,7 +126,7 @@ This checklist prompts judgement and improves the chances of successful adoption
 - Have we mapped the journey and decided what AI and people each do at every step?
 - Is it clear what users can rely on the system for, and where they must check?
 - Can a user see sources or uncertainty, override easily and escalate?
-- Is human review placed where it adds judgement, and not on every case?
+- Is human review placed where risk, law and the agreed process require it, with sampling used only where appropriate?
 - Have we tested on real tasks, observed use, and measured adoption and outcome together?
 - Have we included people with access needs and staff whose roles change?
 - Have we consulted the people whose work will change, and planned for work intensity, lost learning and entry-level roles?

@@ -13,7 +13,7 @@ updated: 2026-11-18
 
 ---
 
-**Where to start.** If AI is already in use, run the intake form in Stage 2 first and put the existing systems on the long list marked as live, so that the screening in Stage 5 and the prioritising in Stage 6 cover them. A small organisation can scale the process down to one workshop in a week.
+**Where to start.** If AI is already in use, use the intake form in Stage 3 to record existing systems as live, so that screening in Stage 5 and prioritisation in Stage 6 cover them. A small organisation may be able to reduce the process to one workshop and follow-up checks.
 
 The *AI Strategy* chapter explains how to score use cases but not where they come from, and without a deliberate way of finding them the list tends to reflect the loudest voices or a favoured tool. This guide fills that gap with a seven-stage process that gathers ideas widely, then narrows them to a shortlist.
 
@@ -100,6 +100,8 @@ Treat vendor catalogues as inspiration and not as evidence. They show their own 
 
 The first stage sets direction before anything is collected, so that ideas tie to goals and everyone knows what to expect.
 
+The timings and counts below are illustrative planning assumptions, not tested thresholds for a successful process. Adjust them to the organisation's size, access to contributors and risk.
+
 - Turn the goals and value drivers from the direction-setting step (step 2) into 4 to 6 **idea lenses**, for example: grow revenue, reduce cost, improve customer or employee experience, reduce risk, make better decisions.
 - Confirm the agreed **definition of AI and the scope**, so contributors know what counts.
 - Set the **ground rules**: all ideas are welcome, nothing is committed, and every idea gets an answer.
@@ -181,7 +183,7 @@ Every idea passes through the same five gates:
 2. **Willing business owner?** Someone who will sponsor it and own the outcome.
 3. **Is AI plausibly the right tool?**
 4. **Is usable data likely to exist?**
-5. **Any obvious show-stopper?** For example, a prohibited or high-risk use, or a legal or ethical barrier.
+5. **Any legal or ethical barrier?** Stop prohibited uses and escalate unresolved barriers. A high-risk classification is not itself a prohibition; it calls for assessment of the applicable obligations, controls and delivery capability.
 
 Gates 3 to 5 differ by category, because an assistant, a feature and a custom build each raise different issues:
 

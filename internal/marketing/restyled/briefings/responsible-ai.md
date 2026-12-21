@@ -18,11 +18,11 @@ updated: 2026-11-18
 
 ## 1. Purpose and scope
 
-Whatever its starting point, an organisation has to ask whether it uses AI responsibly, and that is the question this part of the guide takes up. **Responsible AI** is a result: what an organisation has when three coequal pillars work together. **AI ethics** is the ethical pillar, covered in the *AI Ethics* chapter; **AI compliance** is the lawful pillar, covered in the *AI Compliance* chapter; and **AI governance**, which has four parts (structure and accountability, then a cycle of AI risk, controls and assurance), is covered in the *AI Governance* chapter. Responsible AI leads to **Trustworthy AI**, a property of each system and the subject of the *Trustworthy AI* chapter, and to value and impact once the system is in use.
+This chapter concerns how an organisation takes responsibility for its use of AI. The overview introduced ethics, compliance and governance as three complementary pillars; the following chapters examine each in detail. Here the focus is on how they work together and how responsibility is exercised.
 
 This chapter takes the organisational view. It explains where the term came from, how major AI developers have run it, how responsibility works at enterprise, project and individual level, and how to judge the maturity of a programme. It leaves the content of the ethical pillar to the *AI Ethics* chapter, which follows.
 
-**A note on terminology:** "Responsible AI", "Trustworthy AI" and "Ethical AI" are used inconsistently, so it helps to fix their meaning at the outset. This guide uses "Responsible AI" for the organisational practice and "Trustworthy AI" for the resulting property of a system, as the EU High-Level Expert Group on AI (HLEG) does (Section 2.2).
+**A note on terminology:** "Responsible AI", "Trustworthy AI" and "Ethical AI" are used inconsistently. This book uses "Responsible AI" for the organisational result of responsible practice and "Trustworthy AI" for the properties of a particular system. This distinction is the book's convention, informed by, but not identical to, the EU High-Level Expert Group on AI (HLEG) guidelines.
 
 ---
 
@@ -30,7 +30,7 @@ This chapter takes the organisational view. It explains where the term came from
 
 **Responsible AI** means designing, building, buying and using AI in a way that respects people, meets legal duties and remains under control. It is usually pursued through principles such as fairness and avoiding harmful bias, transparency and explainability, privacy and security, reliability and safety, human oversight, and accountability (see the [OECD AI principles](https://www.oecd.org/en/topics/ai-principles.html) and Floridi & Cowls, 2019). The framework turns the principles into practice through the three pillars: ethics decides what the principles mean for each use, compliance makes sure that legal duties are met and can be shown, and governance assigns the owners, controls and checks.
 
-Responsible AI is a **result** and not an activity. The activities are strategy, readiness, literacy, change management, the three pillars and the AI project, each with an owner and a process. Responsible AI is what an organisation has when those activities work together, which is why the framework draws it as an outline around the pillars, the project and the individual. Each pillar adds to existing governance, risk and compliance work and does not replace it.
+In this framework, Responsible AI is a **result**, supported by continuing activities rather than a separate workstream. Each pillar extends existing governance, risk and compliance work. Other sources use the term for those activities as well as their intended result.
 
 Most usage also implies doing so *deliberately and by design*, not as an afterthought added to a finished system.
 
@@ -40,7 +40,7 @@ The term grew out of a decade of shared principles. Industry and civil-society g
 
 ### 2.2 The EU definition behind the three pillars
 
-The clearest institutional definition comes from the EU High-Level Expert Group's 2019 Ethics Guidelines for Trustworthy AI: trustworthy AI must be lawful, ethical and robust, each necessary but not sufficient on its own. That three-part definition is the source of this guide's three pillars, and the *AI Compliance* chapter sets out the seven requirements that the guidelines build on it.
+The EU High-Level Expert Group's 2019 Ethics Guidelines for Trustworthy AI describe three components: lawful, ethical and robust, each necessary but not sufficient on its own. This book adapts that perspective into ethics, compliance and governance. Governance is not a synonym for robustness: technical and social robustness also depend on design, evaluation and operation. The *AI Compliance* chapter sets out the guidelines' seven requirements.
 
 ---
 
@@ -95,7 +95,7 @@ Knowing where responsibility sits still leaves the question of how far an organi
 
 1. **Ad hoc**: principles are informal or not yet written down. There is no consistent process, and issues are addressed only as they arise.
 2. **Emerging**: early elements, such as a draft policy or a named owner, exist but are informal and inconsistently applied, and action tends to follow an incident or external pressure.
-3. **Developing**: governance structures are defined and processes documented, but application varies between teams. This is broadly where standards such as ISO 42001 expect a certifiable organisation to be heading.
+3. **Developing**: governance structures are defined and processes documented, but application varies between teams. This level has no formal equivalence to ISO/IEC 42001 conformity or certification.
 4. **Advanced**: practice is consistently applied, measured and integrated into standard development workflows rather than treated as a separate compliance gate.
 5. **Optimised**: practice is embedded and actively improved. The organisation shapes external standards and shares its practice, and Responsible AI is competitive differentiation rather than pure risk mitigation.
 

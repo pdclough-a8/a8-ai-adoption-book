@@ -116,7 +116,7 @@ The strategy is the place to decide how benefits will be known, because a measur
 - **Take a baseline before the change**, such as minutes per case, error rate or cost per outcome.
 - **Set targets as ranges** for outcomes such as time saved and what it is used for, net benefit (value less the cost of running and governing the system) and cost per outcome.
 
-Time savings need particular care because they are often self-reported, and self-reported figures tend to run high. A baseline, a control group (people without the tool, for comparison) or timed tasks give a firmer result. In the UK government's Microsoft 365 Copilot trials, which ran from September to December 2024, staff reported saving 26 minutes a day on average across 20,000 licences (Government Digital Service, 2025), and HM Revenue & Customs adjusted its own figure down by about 20% to allow for survey bias (HM Revenue & Customs, 2026). The *Measuring AI success* chapter sets out a fuller model.
+Time savings need particular care because they are often self-reported, and self-reported figures tend to run high. A baseline, a control group (people without the tool, for comparison) or timed tasks give a firmer result. In the UK government's Microsoft 365 Copilot trials, which ran from September to December 2024, staff reported saving 26 minutes a day on average across 20,000 licences (Government Digital Service, 2025), and HM Revenue & Customs adjusted its own figure down by about 20% to allow for survey bias (HM Revenue & Customs, 2026). The *Measuring the success of an AI system* chapter sets out a fuller model.
 
 ### 3.6 Common challenges and practical steps
 

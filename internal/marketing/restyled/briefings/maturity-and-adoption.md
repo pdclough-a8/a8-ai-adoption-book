@@ -14,7 +14,7 @@ updated: 2026-11-20
 
 ---
 
-**Where to start.** If you are new to AI adoption, read sections 1 and 2, then the first 90 days in *The AI Adoption Framework*. If your organisation already runs AI, go to section 4 (enterprise AI adoption in 2026) and the practical checklist in section 6.
+**Where to start.** If you are new to AI adoption, read sections 1 and 2, then *Putting the framework into action*. If your organisation already runs AI, go to section 4 (enterprise AI adoption in 2026) and the practical checklist in section 6.
 
 ## 1. Purpose and scope
 
@@ -30,17 +30,9 @@ The framework can be read for what it shows and for what it leaves out. Section 
 
 ### 2.1 Reading the framework, box by box
 
-The framework contains activities and results. Strategy, readiness, literacy, change management, the three pillars and the AI project are **activities**: each has an owner and a process, and each has a chapter of its own. **Responsible AI**, **Trustworthy AI** and **value and impact** are **results**, which the activities produce when they work together. Read from top to bottom, the framework moves from enterprise capability to a single trustworthy system.
+The overview explains each box; here the distinction that matters is between **capability and demonstrated outcomes**. Strategy, readiness, literacy and change management establish enterprise capability. Ethics, compliance and governance guide its use. The *AI Project Lifecycle* applies it to a particular system, while *Trustworthy AI* explains the evidence needed to judge that system.
 
-At the top sit the four enterprise-level inputs: **AI strategy**, which defines the vision; **AI readiness**, which assesses the gaps; **AI literacy**, which builds the skills; and **AI change management**, which changes how people work. They connect into everything below them, and the *AI Strategy* chapter, *AI Readiness*, *AI Literacy* and *AI Adoption and Change Management* cover them in turn.
-
-Those four capabilities support the three pillars, which sit inside an outline labelled **Responsible AI**. The outline shows that Responsible AI is a result and not a fourth pillar: it is what the organisation has when the pillars work together, and it applies to the AI project and to the individual as well as to the enterprise. **AI ethics**, the ethical pillar, is covered in the *AI Ethics* chapter. **AI compliance**, the lawful pillar, is covered in the *AI Compliance* chapter, with the binding legal detail in the *AI Regulation: EU & UK Focus* chapter. **AI governance** has four parts, structure and accountability, then a cycle of AI risk, controls and assurance, and is covered in the *AI Governance* chapter. Each pillar adds to existing governance, risk and compliance work and does not replace it.
-
-Below Responsible AI sits the **AI Project** box, deliberately generic, with the subtitle "deliver the system with AI checks built in". Its position between Responsible AI and Trustworthy AI makes a conceptual point. Responsible AI is an enterprise-level state, and it cannot produce a trustworthy *system* directly; it has to be exercised through the delivery of each project. The *AI Project Lifecycle* chapter covers this in full, with a generic five-stage reference model, the activities and documents at each stage, and the pattern of sign-off gates.
-
-**Trustworthy AI** and **value and impact** sit at the bottom as the outcomes. Trustworthy AI is what a specific system has when the capabilities are strong, the three pillars work together, and project delivery has put that capability into practice. Value and impact are the benefits and risks measured once the system is in use, and they feed back into the enterprise capabilities. The *Trustworthy AI* chapter sets out NIST's seven characteristics of trustworthiness. The *AI Compliance* chapter gives the definition of trustworthy AI as lawful, ethical and robust from the EU High-Level Expert Group (HLEG), the direct source of this framework's structure.
-
-The central design principle, that **every box augments an existing organisational process**, applies to every box, not just to AI Project. AI Strategy extends the real business strategy, and AI Governance extends existing risk and audit functions. Section 3.4 of the *AI Governance* chapter and Section 2.1 of the *AI Project Lifecycle* chapter show the principle in practice.
+A mature programme connects these activities rather than merely documenting them. Its strategy reflects readiness constraints, project decisions reflect ethical and legal requirements, and measured benefits and harms inform later investment. The framework adapts ideas from sources including the EU High-Level Expert Group (HLEG); its structure is this book's synthesis, not an HLEG maturity model.
 
 ### 2.2 What the framework does not show, and what maturity adds
 
@@ -58,7 +50,7 @@ Section 2.2 used maturity to mean how far along the framework's shape an organis
 
 **AI adoption** is how far AI has become part of everyday work. It is often measured through *usage*, but **usage alone is not evidence of success**. Usage, adoption and value form a **hierarchy**: Usage → Adoption → Value. *Usage* is whether people use AI, however well governed or effective that use is. *Adoption* is whether AI changes behaviours, processes or decisions in a sustained way. *Value* is how those changes produce results that matter to the organisation, such as lower costs, higher revenue or a better service. Progress at one level does not guarantee progress at the next, so each level needs its own evidence. Usage can be high while maturity is low, as when many people use AI tools with no governance, no strategy and no measurable value. **AI maturity**, by contrast, measures *capability*: how developed an organisation's strategy, data foundations, talent and governance are, however much AI is in use. Maturity can be reasonably high in an organisation that adopts AI slowly and selectively.
 
-The healthiest path has adoption and maturity growing together. As Section 4 shows, most organisations were not on that path in 2026.
+The aim is to develop adoption and maturity together. Section 4 describes the gap between reported use and reported value, although those surveys do not directly measure maturity using this framework.
 
 ### 3.1 Two classic frameworks worth knowing
 
@@ -78,13 +70,13 @@ Size also makes a difference. Larger organisations, with over $1 billion in reve
 
 Stanford's reports give a wider view that points the same way. The 2026 AI Index reports organisational adoption of 88% and a rise in documented AI incidents to 362 from 233 the year before, and finds that responsible AI practice is not keeping pace with capability (Stanford HAI, 2026). The AI100 2026 report adds that the economic impact of AI is not yet visible in aggregate economic data or in company returns (Wooldridge et al., 2026). Appendix H explains how to use both reports as reference points and how to keep up with what changes.
 
-**This is the gap between adoption and maturity.** Widespread adoption, with 88% using AI somewhere, is not producing widespread maturity, with about 6% capturing serious value. The sources in this guide, from Gartner's AI maturity research and MIT's studies of the "GenAI divide" to McKinsey's own survey commentary, give the same explanation. The organisations that struggle adopted AI tools without building the foundations of strategy, readiness, literacy and Responsible AI that this guide covers. The framework's structure describes what separates the 6% from the remaining organisations, and *Why AI adoption succeeds and fails* weighs the published evidence on that question.
+**This is a gap between reported use and reported financial value, not a direct measure of maturity.** McKinsey's 6% high-performer group is defined by self-reported outcomes, not by this book's readiness scores. The findings support examining strategy, workflow redesign, leadership and governance, but they do not prove that this framework separates successful organisations from others. *Why AI adoption succeeds and fails* weighs the evidence and its limitations.
 
 ---
 
 ## 5. Bringing it together: the chapters in sequence
 
-Read in the order the framework implies, the chapters form one sequence, from setting a vision to delivering a trustworthy system, and *The AI Adoption Framework* lists the question that each one answers. Regulation runs through the whole sequence as an external constraint rather than as a box on the framework. The *AI Regulation: EU & UK Focus* chapter sets the minimum that AI compliance, and with it the whole of Responsible AI, has to clear. The regulations it covers have roots in the same 2019 HLEG framework of lawful, ethical and robust AI that this framework reflects.
+The book moves from enterprise capability to responsible practice and delivery, but that reading order is not a required implementation sequence. Use the "Find your route" page to begin with the problem at hand, then follow the chapter links. Regulation applies throughout: *AI Regulation: EU & UK Focus* explains the legal context, which must be checked for each organisation and use case.
 
 ---
 
@@ -101,7 +93,7 @@ This checklist draws the most important action from each chapter's own checklist
 7. **Governance**: Is there a named accountable owner, a working risk register and a functioning three lines of defence (operational management, risk and compliance functions, and independent audit), or does no one in particular hold responsibility for AI risk? (*AI Governance*)
 8. **Trustworthy outcome**: If asked to prove that any given AI system is reliable, explicable and fair, could the organisation produce the evidence, or would it need to be assembled from scratch under pressure? (*Trustworthy AI*)
 
-An organisation that can answer all eight points confidently already has most of the framework in place. The survey data in Section 4 suggests that few organisations could, and closing that gap is what this guide sets out to help with.
+Evidence-backed answers to these questions provide a starting point for improvement, not a maturity certification. Use the gaps to decide what to examine next.
 
 ---
 

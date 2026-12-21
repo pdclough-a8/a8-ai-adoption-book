@@ -69,7 +69,7 @@ Data work has two features that make it a good fit for assistants and a hazardou
 |---|---|---|
 | **Data analyst** | Write and explain SQL; explore a dataset and suggest cuts; draft the narrative around a chart; document metrics and definitions; answer routine questions through natural-language queries | Re-run the query and reconcile the number against a known figure; confirm the definition of each metric; do not paste sensitive or personal data into a tool without a residency and retention commitment (a supplier promise on where data is stored and how long it is kept) |
 | **Data engineer** | Write and refactor pipeline code; generate tests and data-quality checks; draft documentation and lineage notes (records of where data came from and how it changed); migrate code between platforms; diagnose failed jobs | Invented table or column names; credentials and keys in prompts; changes to production without review and a test run |
-| **Data scientist** | Draft feature and experiment code; review the literature; suggest model approaches and baselines; write model cards (short documents on a model's use, data and limits) and documentation; generate synthetic test data | Leakage between training and test data (test data the model has already seen, which inflates results); weak evaluation of the result (*Evaluating AI systems*); documentation that states more than was tested |
+| **Data scientist** | Draft feature and experiment code; review the literature; suggest model approaches and baselines; write model cards (short documents on a model's use, data and limits) and documentation; generate synthetic test data | Leakage between training and test data (test data the model has already seen, which inflates results); weak evaluation of the result (*Evaluating AI systems: from tests to evals*); documentation that states more than was tested |
 | **Analytics or BI developer** | Build and tidy dashboards and semantic models (shared definitions of business measures and how tables relate); translate requirements into queries; write user guidance | Two tools giving different answers to the same question; metric definitions that change without notice |
 
 ### Other roles
@@ -89,7 +89,7 @@ On software engineering, the evidence is not one-sided. A randomised trial of ex
 1. **In the workshops.** Share the relevant function and role tables before stage 2 of *Finding and shortlisting AI use cases*, and ask each contributor to mark the tasks in their own week that fit. Treat the entries as prompts and not as a menu.
 2. **When labelling.** Label each idea Adopt, Enable or Build, using the "usual route" column as a starting point only. The simplest route that would work is the right default.
 3. **When screening.** Carry the "watch for" and "what to check" points into the screening gates, and into acceptable-use rules and role-specific training (*AI Literacy*, Section 3.1).
-4. **When measuring.** Choose the task as the unit of measurement, for instance time to first draft or rework rate, and compare against a baseline taken before the tool arrived (*Scaling AI*).
+4. **When measuring.** Choose the task as the unit of measurement, for instance time to first draft or rework rate, and compare against a baseline taken before the tool arrived (*Scaling AI: operating model, portfolio and cost*).
 
 Using these tables does not guarantee that an idea will succeed, and they omit many tasks. They improve the chances of finding good candidates and of spotting the risks early. Judgement about the specific task, data and person remains necessary.
 

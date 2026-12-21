@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { marked } from 'marked';
 import { ROOT, IMG, OUT, BRAND, toPdf, toPng, publishPdf } from './lib.mjs';
-import { frameworkSvg, frameworkSvgRef, aiDataHierarchySvg, levelsSvg, locatorSvg, useCaseFlowSvg, ukRulesTreeSvg, bookMapSvg, journeySvg, chRefs } from './diagrams.mjs';
+import { frameworkSvg, frameworkSvgRef, aiDataHierarchySvg, modernAiSvg, levelsSvg, locatorSvg, useCaseFlowSvg, ukRulesTreeSvg, bookMapSvg, chRefs } from './diagrams.mjs';
 import { META_AUTHOR, FRONT_AUTHOR } from './meta-author.mjs';
 import { GUIDE_CSS, GUIDE_TITLE, EDITION, PARTS_G, titleCase, guideCover, guideDivider, guideAbout, guideBack, callouts } from './guide-style.mjs';
 
@@ -24,7 +24,7 @@ const FOOT = REF ? 'AI Adoption: a practical guide' : 'AI Adoption and Delivery:
 // ---- structure ----------------------------------------------------------------------------
 const PARTS = [
   { name: 'The big picture', blurb: 'What AI adoption involves, where your organisation stands, and what the evidence says works.',
-    items: ['guides/overview', 'guides/ai-foundations', 'briefings/maturity-and-adoption', 'guides/why-ai-adoption-succeeds-and-fails'] },
+    items: ['guides/overview', 'guides/ai-foundations', 'briefings/maturity-and-adoption', 'guides/why-ai-adoption-succeeds-and-fails', 'guides/putting-the-framework-into-action'] },
   { name: 'Build the enterprise capability', blurb: 'The four standing activities that make an organisation ready to use AI well, and how to run an assessment.',
     items: ['briefings/strategy', 'guides/finding-and-shortlisting-ai-use-cases', 'guides/ai-by-function-and-role', 'guides/writing-an-ai-strategy-document', 'guides/assessing-an-ai-strategy', 'briefings/readiness', 'guides/using-the-readiness-assessment', 'briefings/literacy', 'briefings/adoption-change-management', 'guides/human-centred-ai-adoption', 'guides/scaling-ai-operating-model-portfolio-and-cost'] },
   { name: 'Make it responsible', blurb: 'Ethics, compliance and governance working together, and the law and standards that frame them.',
@@ -52,6 +52,7 @@ const META = {
   'guides/ai-foundations': { hl: '', use: 'Get the vocabulary: what counts as AI, the AI stack, and why AI is hard to govern.', next: 'Apply the system test to one tool you use today and write down whether it counts as AI.', pairs: ['guides/deploying-and-using-ai', 'briefings/ethics'] },
   'briefings/maturity-and-adoption': { hl: 'all', use: 'Read the framework box by box and see where enterprise AI adoption stands in 2026.', next: 'Mark which boxes you already have in some form, however rough.', pairs: ['guides/overview', 'briefings/readiness'] },
   'guides/why-ai-adoption-succeeds-and-fails': { hl: 'adoption', use: 'See the eight practices that credible sources link to lasting value from AI, and the twelve common patterns of failure.', next: 'Pick the two failure modes closest to your biggest worry and take the first corrective step for each.', pairs: ['briefings/adoption-change-management', 'briefings/strategy'] },
+  'guides/putting-the-framework-into-action': { hl: 'all', use: 'Follow an essential route of eight steps and three decision points, from first accountability to running a portfolio.', next: 'Find your starting step, then hold the first decision point: ready to pilot?', pairs: ['guides/overview', 'briefings/project-lifecycle', 'guides/smaller-organisations'] },
   'guides/human-centred-ai-adoption': { hl: 'adoption', use: 'Start with the people who will use the system: user research, workflow fit and testing with real users.', next: 'Observe three people doing the work the AI is meant to help with, and write down what they do now.', pairs: ['briefings/adoption-change-management', 'guides/finding-and-shortlisting-ai-use-cases', 'briefings/literacy'] },
   'guides/scaling-ai-operating-model-portfolio-and-cost': { hl: 'adoption', use: 'Choose an operating model, manage AI as a portfolio, control its cost and track the benefits.', next: 'List every live and pilot AI use case with its owner, run cost and benefit, then decide which to continue, change or stop.', pairs: ['briefings/adoption-change-management', 'guides/writing-an-ai-strategy-document', 'briefings/strategy'] },
   'guides/choosing-an-approach-and-a-model': { hl: 'project', use: 'Choose the simplest approach that works, then choose the model on your own evidence, cost and constraints.', next: 'Pick one use case, write its acceptance criteria and test two candidate approaches on the same ten real tasks.', pairs: ['guides/deploying-and-using-ai', 'guides/evaluating-ai-systems', 'guides/scaling-ai-operating-model-portfolio-and-cost'] },
@@ -88,6 +89,7 @@ if (STYLED) for (const [k, v] of Object.entries(META_AUTHOR)) Object.assign(META
 const ROUTES = [
   // A plain string is a group heading. The groups follow where an organisation is on the journey.
   'Just starting',
+  ['We want a step-by-step route to follow', ['guides/putting-the-framework-into-action', 'guides/smaller-organisations'], 'briefings/strategy'],
   ['We are new to AI and need the vocabulary', ['guides/ai-foundations', GLOSS], 'briefings/strategy'],
   ['The board wants an AI plan', ['briefings/strategy', 'appA'], 'briefings/readiness'],
   ['We want to see where AI could help each team or role', ['guides/ai-by-function-and-role', 'guides/finding-and-shortlisting-ai-use-cases'], 'briefings/strategy'],
@@ -196,6 +198,7 @@ function loadMd(rel) {
     })
     .replace(/<p>\s*<img[^>]*framework-levels\.png[^>]*>\s*<\/p>/g, () => figure(levelsSvg(), 'Three levels of responsibility'))
     .replace(/<p>\s*<img src="\/images\/use-case-process-flow\.png" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figure(useCaseFlowSvg(), alt))
+    .replace(/<p>\s*<img src="\/images\/modern-ai\.svg" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figure(modernAiSvg(), alt))
     .replace(/<p>\s*<img src="\/images\/ai-data-hierarchy\.svg" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figure(aiDataHierarchySvg(), alt))
     .replace(/<p>\s*<img src="\/images\/uk-rules-decision-tree\.png" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figure(ukRulesTreeSvg(), alt))
     .replace(/<p>\s*<img src="\/images\/(readiness-assessment-process\.svg)" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, f, alt) => figure(`<img class="tall" src="${GIMG(f)}" alt="">`, alt))
@@ -254,7 +257,13 @@ const FRONT = STYLED ? FRONT_AUTHOR : {
 // ---- page furniture -----------------------------------------------------------------------
 // Inline the header logo: margin-box backgrounds are not reliably loaded from a file URL.
 const HDR_LOGO = 'data:image/png;base64,' + readFileSync(resolve(ROOT, 'public', 'images', 'logo-analytics8-print.png')).toString('base64');
-const routeMapPages = (pre = 'route-map') => [pre + '-1', pre + '-2'].map((n) => `<section class="routemap bleed">${readFileSync(resolve(ROOT, 'internal/marketing/route-map', n + '.svg'), 'utf8')}</section>`).join('');
+const routeMapPages = (pre = 'route-map') => [pre + '-1', pre + '-2'].map((n) => {
+  // Inline SVGs share the document ID namespace, including their arrow markers.
+  const svg = readFileSync(resolve(ROOT, 'internal/marketing/route-map', n + '.svg'), 'utf8')
+    .replace(/\bid="([^"]+)"/g, (_, id) => `id="${n}-${id}"`)
+    .replace(/url\(#([^)]+)\)/g, (_, id) => `url(#${n}-${id})`);
+  return `<section class="routemap bleed">${svg}</section>`;
+}).join('');
 const pageRule = (name, label, size = 'A4') => `@page ${name}{size:${size};margin:21mm 20mm 19mm 20mm;
  @top-left{content:'';width:34mm;background:url(${HDR_LOGO}) no-repeat left center;background-size:30mm auto}
  @top-right{content:"${label.replace(/"/g, '')}";font:8pt Arial;color:#6b7278;vertical-align:middle}
@@ -336,18 +345,20 @@ function build(pages, state) {
   const xref = (html, self) => {
     const seen = new Set();
     return html.replace(/<em>([^<]{4,120})<\/em>/g, (m, t) => {
-      const hit = titled.find(([, title]) => title.toLowerCase() === t.trim().toLowerCase());
+      const hit = titled.find(([, title]) => esc(title).toLowerCase() === t.trim().toLowerCase());
       if (!hit || hit[0] === self) return m;
-      const [rel] = hit, pgNo = pages && pages[numOf[rel]];
+      const [rel] = hit;
+      const pageKey = numOf[rel] || numOf[APPENDICES.find((a) => a.rel === rel)?.key];
+      const pgNo = pages && pages[pageKey];
       const first = !seen.has(rel); seen.add(rel);
-      return `<a class="xr" href="#${anchorOf[rel]}"><em>${t}</em>${first && pgNo ? `` : ''}</a>`;
+      return `<a class="xr" href="#${anchorOf[rel]}"><em>${t}</em>${first && pgNo ? `<span class="xp"> (p. ${pgNo})</span>` : ''}</a>`;
     });
   };
   // A short list of the sections in long chapters, so readers can see the shape of the chapter before they start.
   const inChapter = (html) => {
     const hs = [...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => m[1].replace(/<[^>]+>/g, '').trim())
       .filter((h) => !/^(\d+\.\s*)?(Key references|Further resources|References and further reading|References|Full reference list|Where to find the sources)$/i.test(h));
-    return hs.length >= 6 ? `<div class="inch"><div class="inch-h">In this chapter</div><ol>${hs.map((h) => `<li>${h.replace(/^\d+\.\s*/, '')}</li>`).join('')}</ol></div>` : '';
+    return hs.length >= 6 ? `<div class="inch"><div class="inch-h">In this chapter</div><ul>${hs.map((h) => `<li>${h}</li>`).join('')}</ul></div>` : '';
   };
 
   let pn = 0;
@@ -355,7 +366,7 @@ function build(pages, state) {
     pn++;
     const chs = p.items.map((rel) => {
       const c = state.md[rel], i = numOf[rel];
-      return `<section class="chapter${TIGHT.has(String(i)) ? ' tight' : ''}" id="c${i}" style="page:c${i}">${opener(`Chapter ${i}`, String(i).padStart(2, '0'), ttl(rel), c.sub, null, META[rel])}${inChapter(c.html)}<div class="prose">${xref(c.html, rel)}</div></section>`;
+      return `<section class="chapter${TIGHT.has(String(i)) ? ' tight' : ''}" id="c${i}" style="page:c${i}">${opener(`Chapter ${i}`, String(i).padStart(2, '0'), ttl(rel), c.sub, null, META[rel])}${inChapter(c.html)}<div class="prose">${xref(c.html, rel)}</div></section>${rel === 'guides/putting-the-framework-into-action' ? routeMapPages('route-map-handbook') : ''}`;
     }).join('\n');
     const list = p.items.map((rel) => `<li><span>${numOf[rel]}</span>${esc(ttl(rel))}</li>`).join('');
     return `<section class="part bleed"><div class="pnum">${pn}</div><div class="pn">Part ${pn}</div><h1>${esc(p.name)}</h1><p>${esc(p.blurb)}</p><ul>${list}</ul></section>\n${chs}`;
@@ -399,7 +410,7 @@ ${coverDark()}
   <p>${FRONT.aboutBody1}</p>
   <p>${FRONT.aboutBody2}</p>
   <div class="note plain"><b>Guidance only, not legal advice.</b> This guide is an informational overview and does not offer legal advice. Anything relating to regulation, including how a law applies to your organisation or system, is guidance that must be confirmed and approved by a legal expert before you rely on it. Regulation, standards, products and adoption data change quickly, so treat the content as a snapshot as of 2026 and check primary sources before relying on anything time-sensitive.</div>
-  <p class="small"><b>Use of AI.</b> AI tools assisted with the design, drafting and build of this book, and all content has been reviewed by the author.</p>
+  <p class="small"><b>Use of AI.</b> AI tools assisted with design, drafting, editing and build. This editorial revision is a draft awaiting the author's approval; source checks do not replace author or specialist review.</p>
   <p class="small">Published by Analytics8. Edition: October 2026. Some chapters are still being reviewed and may change.</p>
   <p class="small license"><a href="https://creativecommons.org/licenses/by-nd/4.0/"><img src="${CCBY}" alt="Creative Commons Attribution-NoDerivatives 4.0 International License" style="height:8mm;vertical-align:middle;margin-right:2.5mm"></a> Licensed under <a href="https://creativecommons.org/licenses/by-nd/4.0/" style="color:inherit">CC BY-ND 4.0</a>.</p></section>
 <section class="front" style="page:front"><h2>Foreword</h2><div class="prose">${foreword}</div></section>
@@ -407,16 +418,12 @@ ${coverDark()}
 <section class="front" style="page:front"><h2>How this book guides you</h2>
   <p class="lede">${FRONT.guidesLede}</p>
   <ol class="devices">${FRONT.devices.map(([h, t]) => `<li><b>${h}</b> ${t}</li>`).join('')}</ol>
-  <h3>Map of the book</h3>
+  </section>
+<section class="front" style="page:front"><h2>Map of the book</h2>
   <p>${FRONT.frameworkPara}</p>
-  <figure class="fig" style="margin:1mm 0"><div style="width:80%;margin:0 auto">${bookMapSvg((r) => numOf[r === 'glossary' ? GLOSS : r], true)}</div><figcaption><b>Map of the book.</b> Ch and Chs are chapter numbers, as on the contents page. The framework itself is Figure 1 (Chapter 1).</figcaption></figure></section>
-<section class="front" style="page:front"><h2>An example adoption journey</h2>
-  <p class="lede">${FRONT.journeyLede}</p>
-  <p>${FRONT.journeyBody1}</p>
-  <p>${FRONT.journeyBody2}</p>
-  <figure class="fig" style="margin:1mm 0"><div style="width:100%;margin:0 auto">${journeySvg(chRefs((r) => numOf[r === 'glossary' ? GLOSS : r], true))}</div><figcaption><b>An example adoption journey.</b> Ch and Chs are chapter numbers, as on the contents page. The phases overlap, and the timings are indicative.</figcaption></figure></section>
-${routeMapPages('route-map-handbook')}
-<section class="front" style="page:front"><h2>Find your route</h2><p class="lede">${FRONT.routesLede}</p>${routes}<div style="break-inside:avoid"><h3>Where to find the tools</h3>${tools}</div></section>
+  <figure class="fig" style="margin:1mm 0"><div style="width:80%;margin:0 auto">${bookMapSvg((r) => numOf[r === 'glossary' ? GLOSS : r], true)}</div><figcaption><b>Map of the book.</b> Ch and Chs are chapter numbers, as on the contents page. The framework itself is Figure 1 (Chapter 1).</figcaption></figure>
+  <div style="break-inside:avoid"><h3>Where to find the tools</h3>${tools}</div></section>
+<section class="front" style="page:front"><h2>Find your route</h2><p class="lede">${FRONT.routesLede}</p>${routes}</section>
 ${body}
 ${apps}
 ${indexSection}
@@ -537,8 +544,7 @@ body{font-size:9.6pt;line-height:1.45;color:#1d2125}
 .prose h3{font-size:11.5pt;margin:4.5mm 0 1.5mm;break-after:avoid}
 .prose h4{font-size:9.5pt;margin:3mm 0 1mm;break-after:avoid;text-transform:uppercase;letter-spacing:.08em}
 .prose p,.prose li{orphans:3;widows:3}
-.tight .prose{line-height:1.36}.tight .prose h2{margin-top:5.5mm}.tight .prose td{padding-top:.8mm;padding-bottom:.8mm}
-.prose a{color:inherit;text-decoration:underline;text-decoration-color:#ff5c35;text-decoration-thickness:1.2pt;text-underline-offset:1.5pt;word-break:break-word}
+.prose a{color:inherit;text-decoration:underline;text-decoration-color:#ff5c35;text-decoration-thickness:.25pt;text-underline-offset:1.5pt;word-break:break-word}
 .prose .url{display:block;font-size:6.8pt;color:#6b7278;word-break:break-all;margin:.3mm 0 1mm;line-height:1.3}
 .prose hr{border:0;border-top:.5pt solid #d6d9dc;margin:4mm 0}
 .prose blockquote{background:#f2f3f4;border:.4pt solid #b4b9be;margin:3.5mm 0;padding:2.8mm 4.5mm;break-inside:avoid;font-size:9.2pt}
@@ -562,8 +568,8 @@ body{font-size:9.6pt;line-height:1.45;color:#1d2125}
 a.xr{color:inherit;text-decoration:none}svg a{text-decoration:none}.xp{color:#6b7278;font-size:.88em;white-space:nowrap}
 .inch{margin:0 0 5mm;padding:2.5mm 0;border-top:.5pt solid #d6d9dc;border-bottom:.5pt solid #d6d9dc;font-size:8.4pt;line-height:1.35}
 .inch-h{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:7.5pt;color:#6b7278;margin-bottom:1.2mm}
-.inch ol{columns:2;column-gap:8mm;margin:0;padding-left:5mm}.inch li{break-inside:avoid;margin:0 0 .6mm}
-.prose p.ref{font-size:8pt;line-height:1.3;margin:0 0 1.3mm}.prose p.disc{font-size:8.2pt;line-height:1.35;color:#4a5056}
+.inch ul{columns:2;column-gap:8mm;margin:0;padding-left:5mm}.inch li{break-inside:avoid;margin:0 0 .6mm}
+.prose p.ref{font-size:8pt;line-height:1.45;margin:0 0 1.6mm}.prose p.disc{font-size:8.2pt;line-height:1.35;color:#4a5056}
 .checks{list-style:none;padding-left:0!important}.checks li{padding:.8mm 0;border-bottom:.4pt solid #d6d9dc}
 .start{display:inline-block;background:#ff5c35;color:#1d2125;font-size:6.5pt;letter-spacing:.08em;text-transform:uppercase;padding:.3mm 1.4mm;margin-right:2mm;vertical-align:.3mm}
 .stepq{font-style:italic;color:#3d4246;margin:-1mm 0 2mm}table.stepx th{width:30mm;border-top:.6pt solid #d6d9dc;border-bottom:0;font-size:7.5pt;text-transform:uppercase;letter-spacing:.08em;color:#6b7278;padding-top:2mm}table.stepx td{border-top:.6pt solid #d6d9dc;border-bottom:0}table.stepx ul{margin:0;padding-left:4.5mm}
@@ -597,8 +603,7 @@ for (let pass = 0; pass < 6; pass++) {
   writeFileSync(resolve(OUT, '_work', 'sections.json'), JSON.stringify(SECS));
   res = JSON.parse(execFileSync('python', [finder, resolve(OUT, '_work', 'print.tmp.pdf'), resolve(OUT, '_work', 'sections.json'), INDEX_TERMS]).toString());
   pages = REF ? { sec: res.sec || {}, rm: res.pages - 2 } : { ...res.ch, __idx: res.idx || {}, __idxpage: res.idxpage || 0 }; FIGS = res.figs || {};
-  if (!REF) for (const k of res.sparse || []) TIGHT.add(String(k));
-  if (REF) for (const t of res.sparse_sec || []) TIGHT.add(t);
+  // Spacing is never squeezed to save a page: a nearly empty last page is accepted.
   const sig = JSON.stringify(pages) + [...TIGHT].join(',');
   console.log('pass', pass + 1, 'pages', res.pages);
   if (sig === prev) break;
