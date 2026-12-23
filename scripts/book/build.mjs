@@ -87,9 +87,9 @@ if (STYLED) for (const [k, v] of Object.entries(META_AUTHOR)) Object.assign(META
 // Where each chapter sits on the essential route (see the chapter Putting the framework into action).
 const ROUTE_STEP = {
   'briefings/governance': 'Step 1: accountability', 'guides/governance-on-a-page': 'Step 1: accountability',
-  'briefings/responsible-ai': 'Step 2: rules and principles', 'briefings/ethics': 'Step 2: rules and principles', 'briefings/compliance': 'Step 2: rules and principles',
-  'briefings/regulation': 'Steps 2 and 7: rules, and checks in delivery', 'guides/data-and-model-sovereignty': 'Steps 2 and 7: rules, and checks in delivery',
-  'briefings/strategy': 'Step 3: direction', 'guides/writing-an-ai-strategy-document': 'Step 3: direction',
+  'briefings/responsible-ai': 'Step 2: scan and set rules', 'briefings/ethics': 'Step 2: scan and set rules', 'briefings/compliance': 'Step 2: scan and set rules',
+  'briefings/regulation': 'Steps 2 and 7: scan and rules, and checks in delivery', 'guides/data-and-model-sovereignty': 'Steps 2 and 7: scan and rules, and checks in delivery',
+  'briefings/strategy': 'Step 3: strategy', 'guides/writing-an-ai-strategy-document': 'Step 3: strategy',
   'briefings/readiness': 'Step 4: readiness, repeated every 6 to 12 months', 'guides/using-the-readiness-assessment': 'Step 4: readiness, repeated every 6 to 12 months',
   'briefings/literacy': 'Step 5: people', 'briefings/adoption-change-management': 'Step 5: people', 'guides/human-centred-ai-adoption': 'Step 5: people',
   'guides/finding-and-shortlisting-ai-use-cases': 'Step 6: pilots',

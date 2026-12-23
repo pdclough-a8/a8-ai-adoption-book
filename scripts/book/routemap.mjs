@@ -31,18 +31,18 @@ function page1() {
   const X = 62, LX = 96, LW = 362;
   const stops = [
     ['1  Name an accountable executive', 'and set up the AI working group with a written remit (11)', 'S'],
-    ['2  Find what AI is in use, set the rules', 'An inventory of built, bought and embedded AI, each with an owner; an acceptable-use policy; principles (11, 7, 9)', 'S'],
-    ['3  Set direction', 'Why AI, the first problems, what is out of scope (5)', 'S'],
-    ['4  Assess readiness', 'Eight pillars; fix the binding constraint first (6)', 'S'],
+    ['2  Scan and set rules', 'What AI is in use, with an owner for each, and which laws, regulators and sector guidance apply; an acceptable-use policy and principles (11, 10, 7, 9)', 'S'],
+    ['3  Develop the AI strategy', 'Start with a one-page direction (why AI, first problems, what is out of scope), then build it into an approved strategy and roadmap as use cases and readiness results come in (5)', 'S'],
+    ['4  Assess readiness', 'Eight pillars, including a check of the data and systems already in place; fix the binding constraint first (6)', 'S'],
     ['5  Prepare the people', 'Brief everyone, nominate a champion, name a change lead for each pilot; coach line managers (7, 8)', 'S'],
-    ['6  Gather ideas, choose two or three pilots', 'Gather, screen and score ideas; label each Adopt, Enable or Build; take a baseline and name a benefit owner for each (1, 5, 8, 11)', 'S'],
-    ['Checkpoint 1: ready to pilot?', 'Go, go with conditions or not yet, decided on the evidence', 'C'],
+    ['6  Gather ideas, choose two or three pilots', 'Gather and screen ideas for the strategy; choose pilots from the shortlist; label each Adopt, Enable or Build; take a baseline, name a benefit owner (1, 5, 8, 11)', 'S'],
+    ['Checkpoint 1: ready to pilot?', 'Controls in place before pilots start: go, go with conditions or not yet', 'C'],
     ['Early pilots on the fast path', 'Fast means quick experimentation, not fewer controls: a sandbox, non-production data, a time box, a named owner and stop criteria; no use that affects customers or decisions about people; the law still applies; working group review (12, 13)', ''],
   ];
   let s = svgOpen('Page 1 of the AI adoption route map: the enterprise foundations an organisation sets up once, on a single shared line, ending where the route splits into Adopt, Build and Enable.');
   s += header('SET UP ONCE', 'Enterprise foundations', 'One shared line for the whole organisation. Review it as things change; do not repeat it for each project.');
   let y = 140; const ys = [];
-  stops.forEach(([, d]) => { ys.push(y); y += 18 + wrap(d, LW, 12.5).length * 16 + 19; });
+  stops.forEach(([, d]) => { ys.push(y); y += 18 + wrap(d, LW, 12.5).length * 16 + 14; });
   const yEnd = y - 14;
   s += line([[X, ys[0]], [X, yEnd]], INK, 11);
   stops.forEach(([t, d, e], i) => {
@@ -64,10 +64,10 @@ function page1() {
   s += `<path d="M${X - 30},${ye + 78} H${X + 40}" stroke="${INK}" stroke-width="2" marker-end="url(#arr)"/>` + T(X + 50, ye + 82, 'Continue on page 2: repeat for each project', 11.5, { bold: true });
   const px = 478, pw = 198, py = 134;
   let yy;
-  s += `<rect x="${px}" y="${py}" width="${pw}" height="474" rx="8" fill="${PAPER}" stroke="#b4b9be" stroke-width="1"/>`;
+  s += `<rect x="${px}" y="${py}" width="${pw}" height="452" rx="8" fill="${PAPER}" stroke="#b4b9be" stroke-width="1"/>`;
   s += T(px + 14, py + 26, 'How to read this map', 13.5, { bold: true });
   yy = py + 54;
-  const item = (icon, txt) => { const ls = wrap(txt, pw - 52, 11.5); s += icon(px + 24, yy) + para(px + 46, yy + 4, ls, 11.5); yy += Math.max(30, ls.length * 14.5 + 14); };
+  const item = (icon, txt) => { const ls = wrap(txt, pw - 52, 11.5); s += icon(px + 24, yy) + para(px + 46, yy + 4, ls, 11.5); yy += Math.max(25, ls.length * 14.5 + 9); };
   item((x, y2) => ess(x, y2), 'An essential stop (Section 13): enough to start for a smaller organisation, and a first pass for a larger one.');
   item((x, y2) => ring(x, y2), 'A stop: an activity.');
   item((x, y2) => `<circle cx="${x}" cy="${y2}" r="14" fill="#fff" stroke="${INK}" stroke-width="3.2"/>` + ring(x, y2), 'An interchange: the routes start here.');
@@ -75,10 +75,10 @@ function page1() {
   item((x, y2) => `<rect x="${x - 14}" y="${y2 - 8}" width="28" height="16" rx="8" fill="#fff" stroke="${INK}" stroke-width="3.2"/>`, 'A checkpoint: a go/no-go decision for the whole organisation.');
   item((x, y2) => `<rect x="${x - 14}" y="${y2 - 9}" width="28" height="18" rx="3" fill="${PAPER}" stroke="${MUTE}" stroke-width="1.6"/>`, 'A zone: a stage of the project route (page 2).');
   s += para(px + 14, yy + 6, wrap('Numbers in brackets are guide sections. Not every organisation needs every stop, and the risk level decides.', pw - 28, 11.5), 11.5, { fill: '#3d4246' });
-  s += `<rect x="${px}" y="${py + 498}" width="${pw}" height="118" rx="8" fill="#fff" stroke="${INK}" stroke-width="1.8" stroke-dasharray="5 4"/>`;
-  s += T(px + 14, py + 524, 'Pilots that stop', 13.5, { bold: true }) + para(px + 14, py + 544, wrap('Stopping or parking a pilot is a normal outcome, not a failure (13). Record why, and keep what was learned.', pw - 28, 11.5), 11.5, { fill: '#3d4246' });
-  s += `<rect x="${px}" y="${py + 624}" width="${pw}" height="196" rx="8" fill="${PAPER}" stroke="#b4b9be" stroke-width="1"/>`;
-  s += T(px + 14, py + 650, 'About this route', 13.5, { bold: true }) + para(px + 14, py + 670, wrap('This is the full route, as a large organisation with mature delivery processes might run it. A smaller organisation uses the S stops (steps 1 to 6). Who approves at each gate depends on the risk level: the system owner, the AI working group or the accountable executive (11).', pw - 28, 11.5, 0.5), 11.5, { fill: '#3d4246' });
+  s += `<rect x="${px}" y="${py + 470}" width="${pw}" height="112" rx="8" fill="#fff" stroke="${INK}" stroke-width="1.8" stroke-dasharray="5 4"/>`;
+  s += T(px + 14, py + 496, 'Pilots that stop', 13.5, { bold: true }) + para(px + 14, py + 516, wrap('Stopping or parking a pilot is a normal outcome, not a failure (13). Record why, and keep what was learned.', pw - 28, 11.5), 11.5, { fill: '#3d4246' });
+  s += `<rect x="${px}" y="${py + 590}" width="${pw}" height="232" rx="8" fill="${PAPER}" stroke="#b4b9be" stroke-width="1"/>`;
+  s += T(px + 14, py + 616, 'About this route', 13.5, { bold: true }) + para(px + 14, py + 636, wrap('These are the key stops, not every activity, and the order is flexible: stops can overlap and one already done can be passed over. Accountability comes first, and checkpoint 1 comes before the first pilot starts. Appendix B lists other activities, such as a risk register and an incident log. A smaller organisation uses the S stops (steps 1 to 6). Approval at each gate depends on the risk level (11).', pw - 28, 10.5, 0.5), 10.5, { fill: '#3d4246' });
   s += footer(1) + '</svg>';
   return s;
 }

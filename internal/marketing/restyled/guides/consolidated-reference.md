@@ -641,13 +641,15 @@ Organisations of any size can start with the same foundations. For smaller organ
 
 | Step | What to establish | Section |
 |---|---|---|
-| **Direction** | A clear AI vision and priority use cases | 5 |
+| **Strategy** | A one-page direction first, developed into an approved AI strategy and roadmap as use cases are identified | 5 |
 | **Accountability** | A named AI lead with decision-making authority | 11 |
-| **Visibility** | An inventory of AI systems and tools | 11 |
+| **Visibility** | An inventory of AI systems and tools, and a note of the laws, regulators and sector guidance that apply | 10, 11 |
 | **Rules** | An AI policy and a small set of AI principles | 7, 11 |
 | **People** | Basic AI training and a nominated champion | 7, 8 |
 | **Opportunities** | Prioritised use cases with owners and baselines | 5 |
 | **Delivery** | A simple process for assessing, testing and monitoring AI use | 12 |
+
+These are the key steps and not every activity, and the order can vary: steps can overlap, and one that is already done can be checked and passed over. The checklist in Section 14 lists the others.
 
 ### The AI operating model
 
@@ -661,7 +663,7 @@ The AI adoption journey is usually consistent across organisations, but the leve
 
 A practical starting point is to map existing delivery, risk, security, procurement, data protection and change processes to the AI lifecycle (Section 12), then test and improve them using real projects. Governance comes early because staff often use AI tools before any strategy exists, so the risk is present from the start. Where to start depends on current levels of AI use:
 
-- **Little or no AI use:** Establish the seven foundations in sequence.
+- **Little or no AI use:** Establish the seven foundations, in whatever order suits the organisation.
 - **Informal AI use already underway:** Start with an AI inventory and policy to understand and govern existing use.
 - **Pilots that do not scale:** Review pilots against their intended benefits and strengthen governance and operating model arrangements.
 
