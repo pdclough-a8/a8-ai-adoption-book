@@ -18,7 +18,7 @@ updated: 2026-11-18
 
 ## 1. Purpose and scope
 
-AI compliance, covered in the *AI Compliance* chapter, is the work of gathering *evidence* that an organisation follows the rules. This chapter covers the structures, roles and risk-management processes that direct how AI is developed and deployed in the first place, which together make up **AI governance**. Both differ from the *legal* requirements set out in the *AI Regulation: EU & UK Focus* chapter. In the three-pillar model (*Responsible AI*; *AI Compliance*, Section 2.2), governance puts **robustness** into practice: it turns principles into practice through four parts: structure and accountability, then a cycle of AI risk, controls and assurance.
+AI compliance, covered in the *AI Compliance* chapter, is the work of gathering *evidence* that an organisation follows the rules. This chapter covers the structures, roles and risk-management processes that direct how AI is developed and deployed in the first place, which together make up **AI governance**. Both differ from the *legal* requirements set out in the *AI Regulation: EU & UK Focus* chapter. In the three-pillar model (*Responsible AI*, Section 2.2), governance puts **robustness** into practice: it turns principles into practice through four parts: structure and accountability, then a cycle of AI risk, controls and assurance.
 
 The chapter first separates governance from risk management, then sets out the structures and roles from the board to named owners. It then covers risk management in depth and its link to the EU AI Act's own risk management requirement, and names the ISO standards for governance and risk beyond ISO/IEC 42001.
 
@@ -38,9 +38,15 @@ The terms are often used interchangeably but answer different questions:
 
 Risk management is the operational process inside governance: governance needs it for information, and it needs governance to supply someone empowered to act on its findings.
 
-### 2.2 Why AI needs governance attention distinct from general IT/data governance
+### 2.2 Data governance and AI governance
 
-AI raises questions that traditional IT governance often cannot catch. *AI Foundations* (Section 5) explains the technical reasons, among them probabilistic outputs and drift after deployment, which mean oversight must continue after launch. Two organisational differences matter as much. The first is **third-party and foundation-model dependency**: most organisations do not build their own models, so governance must cover AI embedded in vendor products and foundation-model APIs, not just internal systems. The second is **diffuse accountability**. One AI system can span data science, IT, legal, a business unit and an external vendor, so the question of who owns it is often unclear without deliberate governance.
+**Data governance** is the set of roles, rules and processes that decide who owns data, how its quality is kept up, who may use it and for what, and how long it is kept. An organisation needs it whether or not it uses AI, because reporting, analytics, operations and AI all depend on the same data. It is a foundation for all use of data, not an AI task, and it is usually led by a head of data or a data owner and not by the AI team.
+
+AI governance builds on this foundation and does not replace it. An AI system inherits the quality, access rules and privacy controls of the data it uses, so weak data governance limits what AI can do reliably and makes its risks harder to see. The *AI Readiness* chapter assesses this as the Data Foundation pillar. Data governance does not have to be complete before the first AI pilot: a low-risk pilot on well-understood data can run while the foundations are strengthened. However, the scale of AI use should not run ahead of them, because pilots that rely on data with no owner, no inventory or uncertain quality often stall when the organisation tries to scale them.
+
+The practical starting points are a named owner for each important data set, an inventory of what data exists and where it is held, basic quality checks, access rules and retention rules. Batchelder (2024) gives a practical approach to building a data governance programme and is a useful resource for organisations that do not yet have one.
+
+AI also raises questions that IT governance and data governance often cannot catch. *AI Foundations* (Section 5) explains the technical reasons, among them probabilistic outputs and drift after deployment, which mean oversight must continue after launch. Two organisational differences matter as much. The first is **third-party and foundation-model dependency**: most organisations do not build their own models, so governance must cover AI embedded in vendor products and foundation-model APIs, not just internal systems. The second is **diffuse accountability**. One AI system can span data science, IT, legal, a business unit and an external vendor, so the question of who owns it is often unclear without deliberate governance.
 
 ### 2.3 The four parts of AI governance in the framework
 
@@ -112,7 +118,7 @@ The three lines divide responsibilities; they are not successive stages of the "
 
 "Human oversight" is among the most-cited but least-defined governance mechanisms: easy to assert, hard to verify. The ICO's AI and Data Protection Risk Toolkit gives a testable, three-part definition worth adopting wholesale. A human review is only *meaningful* if (1) the reviewer **actively checks** the recommendation rather than routinely applying it, (2) the reviewer has the **actual authority and competence to go against** it, not a nominal ability, and (3) the reviewer **weighs up and interprets** the output alongside other relevant factors, rather than simply receiving it.
 
-A reviewer who routinely accepts AI decisions without these checks provides only tokenistic review. The process may still count as solely automated. In the UK, Articles 22A-22D apply from 5 February 2026, with safeguards for significant automated decisions and further restrictions for special category data; EU GDPR Article 22 has a different test. Sampling outputs for quality assurance does not provide meaningful human involvement in every unchecked decision. See *AI Regulation: EU & UK Focus*, Section 6.
+A reviewer who routinely accepts AI decisions without these checks provides only tokenistic review. The process may still count as solely automated. In the UK, Articles 22A-22D apply from 5 February 2026, with safeguards for significant automated decisions and further restrictions for special category data; EU GDPR Article 22 has a different test. Sampling outputs for quality assurance does not provide meaningful human involvement in every unchecked decision. See *AI Regulation: EU & UK Focus*, Section 3.2.
 
 Two implications follow. First, reviewers need training on how to challenge and interpret AI outputs, not just access to override them (see the role-specific tier in the *AI Literacy* chapter, Section 3.1). Second, the process needs periodic *integrity testing*, which checks whether a reviewer would catch and correct a deliberately poor recommendation, because a process never tested against a bad output is an assumption, not a control.
 
@@ -160,7 +166,7 @@ Under the EU AI Act, risk management is not purely best practice. Article 9 make
 
 ### 4.4 Risk appetite and risk registers
 
-Established AI risk management uses two tools from enterprise risk. The first is a **risk appetite statement**, agreed at board or executive level, that says explicitly how much AI-related risk the organisation will accept in a given context. This means that risk decisions are not made ad hoc by whoever is closest to a given AI project. The second is an **AI risk register**, a regularly updated log of identified risks per system with their likelihood and severity, mitigation status and owner. The register is the operational counterpart to the AI inventory described in the *AI Compliance* chapter (Section 7.2).
+Established AI risk management uses two tools from enterprise risk. The first is a **risk appetite statement**, agreed at board or executive level, that says explicitly how much AI-related risk the organisation will accept in a given context. This means that risk decisions are not made ad hoc by whoever is closest to a given AI project. The second is an **AI risk register**, a regularly updated log of identified risks per system with their likelihood and severity, mitigation status and owner. The register is the operational counterpart to the AI inventory described in the *AI Compliance* chapter (Section 6.2).
 
 ### 4.5 Practical risk tools
 
@@ -214,19 +220,21 @@ Adapt each item to the organisation's size, sector and structures.
 
 1. **Establish accountable ownership** - a named executive and a cross-functional AI working group, not an informal or purely technical arrangement.
 2. **Build (or extend) a risk taxonomy** covering performance, bias, safety, security, privacy, explainability, third-party, reputational, and legal risk - not just technical performance.
-3. **Set up a risk register** linked to the AI inventory (see the *AI Compliance* chapter, Section 7.2), with named owners and mitigation status per risk.
+3. **Set up a risk register** linked to the AI inventory (see the *AI Compliance* chapter, Section 6.2), with named owners and mitigation status per risk.
 4. **Set a risk appetite statement** at board/executive level, so risk trade-offs are not made ad hoc.
 5. **Adopt the three-lines model** (or your organisation's existing equivalent) so first-line teams, second-line governance, and third-line audit each have a clear, distinct role.
 5a. **Extend existing structures rather than building parallel AI-specific ones** - algorithmic review, risk appetite statements, impact assessments, and change management should extend what exists, not become new AI-only equivalents.
 5b. **Apply the three-part meaningful-human-review test** (actively checks, has real authority to override, weighs up other factors) to every human-oversight control, and periodically test the review process against a deliberately poor recommendation to confirm it would be caught.
 6. **Consider Article 9** if you provide a system that may be high-risk under the EU AI Act - if it applies, your internal risk management framework can be the evidence base for that requirement, not a separate exercise.
-7. **Choose your standards mix** - ISO 38507 for board-level framing, ISO 23894 for the risk process itself, ISO 42001 if you want the certifiable management system (see the *AI Compliance* chapter, Section 4).
+7. **Choose your standards mix** - ISO 38507 for board-level framing, ISO 23894 for the risk process itself, ISO 42001 if you want the certifiable management system (see the *AI Compliance* chapter, Sections 3 and 5).
 8. **Review continuously** - risk management is a lifecycle activity; include monitoring and re-assessment triggers rather than treating sign-off as a one-time event.
 9. **Measure governance by its outcomes** - the time from idea to decision, uses approved, changed or stopped, and incidents found before harm - and not by counting meetings or documents.
 
 ---
 
 ## 7. References
+
+Batchelder, W. S. (2024). *Data governance handbook: A practical approach to building trust in data*. Packt Publishing. https://www.packtpub.com/en-us/product/data-governance-handbook-9781803242477
 
 European Commission. (n.d.). *Article 9: Risk management system*. AI Act Service Desk. https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-9
 

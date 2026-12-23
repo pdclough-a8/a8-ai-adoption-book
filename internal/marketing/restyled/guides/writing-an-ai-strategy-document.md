@@ -2,7 +2,7 @@
 title: "Writing the AI strategy document"
 section: guide
 order: 14
-summary: "How to turn the six strategy steps into a credible written strategy: what each of the twelve sections must show, the supporting diagrams, a scaled-down version for smaller organisations, and published strategies to learn from."
+summary: "How to turn the six strategy steps into a credible written strategy: what each of the twelve sections must show, the supporting diagrams, a scaled-down version for smaller organisations, how to review a strategy, and published strategies to learn from."
 status: in-review
 owner: Paul Clough
 updated: 2026-11-18
@@ -144,7 +144,7 @@ The comparison is not a criticism. A short, readable strategy can be the right c
 
 ## Supporting diagrams for the strategy
 
-Some parts of a strategy are easier to show than to describe. Seven diagrams cover most of what a strategy needs to show, and each one replaces a page of description. They appear here in the order of the sections they support.
+Some parts of a strategy are easier to show than to describe. Three diagrams replace a page of description each: the prioritisation matrix, the operating model and the roadmap. They appear here in the order of the sections they support. The other parts of a strategy usually work better as tables.
 
 **Prioritising use cases (section 5).** Plot each shortlisted idea by value and feasibility, and shade it by risk tier. Quick wins go first, strategic bets get investment and de-risking, and parked ideas stay parked with a stated reason.
 
@@ -153,22 +153,6 @@ Some parts of a strategy are easier to show than to describe. Seven diagrams cov
 **Choosing an operating model (section 6).** A central hub sets standards and runs the shared platform, while domain teams own use cases, budget and outcomes. The hub provides consistency where it matters, and the domain teams provide speed where it matters.
 
 ![Hub-and-spoke operating model](/images/strategy-hub-and-spoke.png)
-
-**Fitting governance into what exists (section 6).** Solid arrows show escalation, and dashed lines show where the new design and risk forum (the one new body, which reviews AI designs and their risks) consults existing functions, and is consulted by them. Only one body is new: every other body keeps its remit and extends it to cover AI.
-
-![AI governance structure and fit with existing bodies](/images/strategy-governance-fit.png)
-
-**Taking an idea from intake to retirement (section 6).** Accountability sits at three gates: confirm scope and risk tier, approve release, and review periodically. Low-risk use cases follow a fast path in which assessment and approval are combined into a single sign-off.
-
-![Use case lifecycle with gates and accountable roles](/images/strategy-use-case-lifecycle.png)
-
-**The capabilities that AI delivery needs (section 7).** The stack has four layers, from infrastructure up to use cases, with security, privacy and governance controls on one side and skills on the other. Use the layers to show the current and target level of each capability.
-
-![Capability stack for AI delivery](/images/strategy-capability-stack.png)
-
-**Tiering risk (section 8).** Two questions sort most use cases into a tier. The questions here are illustrative only, so tailor them to the organisation's regulatory context and risk appetite.
-
-![Illustrative risk tiering decision flow](/images/strategy-risk-tiering.png)
 
 **Sequencing the roadmap (section 10).** The roadmap runs in three phases, each ending in a gate with evidence attached, because later phases depend on what the earlier ones show.
 
@@ -248,9 +232,13 @@ The sections line up with both as follows. The mapping is indicative, and a stra
 
 Two points follow from the check. A strategy that sets principles and risk appetite should also point to the AI policy that applies them, because ISO/IEC 42001 expects one. And it should say how often it is reviewed, which the Bank of England does and many strategies do not.
 
-## Before you issue the draft
+## Checking and reviewing a strategy
 
-These prompts test a draft before it goes for approval. A strategy that reads well on these points still depends on how it is put into practice. For a fuller review of a finished strategy, use *Assessing an AI strategy*.
+Two checks apply to a strategy. A quick test comes before a draft goes for approval, and a fuller review applies to a strategy that already exists, whether it is the organisation's own, a supplier's or a client's.
+
+### Before you issue the draft
+
+These prompts test a draft before approval. A strategy that reads well on these points still depends on how it is put into practice.
 
 - Could the executive summary be read on its own and still support a decision?
 - Does every priority trace back to a business goal in section 2?
@@ -262,6 +250,37 @@ These prompts test a draft before it goes for approval. A strategy that reads we
 - Are benefits tied to owners and baselines?
 - Does the roadmap show what is deferred, and why?
 - Is anything in the draft generic enough to appear unchanged in another organisation's strategy?
+
+### Reviewing an existing strategy
+
+The twelve sections also serve as the list of areas to review. A review describes what the document says. It does not judge whether the strategy is good or will work, because no source behind this guide shows that any strategy element causes success (see *Why AI adoption succeeds and fails*). A strategy can be reviewed in four ways, which answer different questions:
+
+| Aspect | Question | Evidence needed |
+|---|---|---|
+| **Completeness** | Does the strategy address the sections that this guide expects? | The document alone |
+| **Coherence** | Do the choices it makes fit each other? | The document alone |
+| **Delivery** | Has it been put into practice, and did it deliver what it said? | Evidence beyond the document |
+| **Independence** | Has anyone outside the team that wrote it checked the claims? | A reviewer, an audit, or external data |
+
+Most reviews do the first two well. Delivery and independence usually need conversations and records, which is why a strategy can look complete on paper with stalled pilots behind it. Keep the four aspects separate in the write-up, so that readers see which conclusions rest on the document alone.
+
+For each of the twelve sections, quote what the document says and rate it *clear* (an explicit choice), *partly* (vague or incomplete), *implied* (inferable but not stated), *not found* or *not applicable*. Do not count an implied choice as a clear one. Do not add up the ratings either, because a total does not show where the gaps are. Look instead at where the strategy is detailed and where it is silent, and ask why. Three patterns recur:
+
+- **Strong on process, silent on measurement.** The strategy explains how use cases were found, who owns it and how skills will grow, but names no measures, funding or review cycle. Ask how anyone would know that it works.
+- **Governance referred to but not built in.** Responsible AI is mentioned, but no structure, principles or monitoring follow, so governance is added after pilots have scaled.
+- **Complete on paper, with no evidence of delivery.** No use case has moved beyond pilot and no results are reported.
+
+The research also cautions against treating any one pattern as the right one. Hofmann and colleagues (2025) grouped 51 large organisations into four patterns, from technology leaders to cautious operators, and say that these are not ideal types. A cautious strategy that is clear about its limits is therefore no weaker than an ambitious one that is vague about its risks.
+
+A strategy can also cover every section and still contradict itself. These checks prompt a second look and do not deliver verdicts. Ask whether the strategy:
+
+- accepts high risk but adds no controls beyond those already in place;
+- aims to renew the business or service model while accepting only minimal risk;
+- claims a systematic method for finding use cases but gives no criteria for choosing between them;
+- describes a roadmap with no time horizon, owners or funding;
+- states goals with no linked measures, or a risk appetite with no governance to apply it.
+
+A strategy document describes intent, so evidence of delivery has to come from outside it. Look for use cases that run beyond pilot and for how long, value measured against a baseline and confirmed by someone other than the builders, and changes to the portfolio where the expected value did not appear. Grebe and colleagues (2023), in a self-reported survey of 2,296 managers, describe this kind of reprioritisation as a practice of leading firms. The Audi case describes a four-year path from exploration to deployment at several sites, with performance measures agreed with users before scaling (Sagodi et al., 2024). Case studies by consultancies or the organisation's own staff describe what the organisation chose to share, so treat self-reported results and vendor or consultancy accounts as claims to check and not as findings.
 
 ## Published strategies to learn from
 
@@ -300,6 +319,10 @@ Cotswold District Council. (2026). *AI adoption strategy and roadmap*. https://m
 
 Department for Transport. (2025). *Transport artificial intelligence action plan*. https://assets.publishing.service.gov.uk/media/68519a48510376e43ffdb344/transport-ai-action-plan.pdf
 
+Grebe, M., Franke, M. R., & Heinzl, A. (2023). Artificial intelligence: How leading companies define use cases, scale-up utilization, and realize value. *Informatik Spektrum, 46*(4), 197-209. https://doi.org/10.1007/s00287-023-01548-6
+
+Hofmann, P., Meierhöfer, S., Müller, L., Oberländer, A. M., & Protschky, D. (2025). Conceptualizing the design space of artificial intelligence strategy: A taxonomy and corresponding clusters. *Business & Information Systems Engineering, 68*(2), 401-430. https://doi.org/10.1007/s12599-025-00941-7
+
 International Organization for Standardization. (2023). *ISO/IEC 42001:2023 Information technology - Artificial intelligence - Management system*. https://www.iso.org/standard/81230.html
 
 National Institute of Standards and Technology. (2023). *Artificial intelligence risk management framework (AI RMF 1.0)* (NIST AI 100-1). https://doi.org/10.6028/NIST.AI.100-1
@@ -311,6 +334,8 @@ National Science Foundation. (2025, September). *AI strategy for OMB memorandum 
 Oxford City Council. (2026). *AI strategy*. https://mycouncil.oxford.gov.uk/documents/s88756/Appendix%201%20-%20AI%20Strategy%2022.01.26%20SCRUTINY%20FINAL%20VERSION.pdf
 
 Right to Succeed. (2025). *Artificial intelligence (AI) policy and guidance 2025/26*. https://www.righttosucceed.org.uk/_files/ugd/ff2be4_44d58e087f1d4670aa132beb3b946870.pdf
+
+Sagodi, A., van Giffen, B., Schniertshauer, J., Niehues, K., & vom Brocke, J. (2024). How Audi scales artificial intelligence in manufacturing. *MIS Quarterly Executive*, 185-204. https://doi.org/10.17705/2msqe.00094
 
 Stockton-on-Tees Borough Council. (n.d.). *Strategic AI approach*. https://moderngov.stockton.gov.uk/documents/s19380/AI%20Strategic%20Approach%20V2.docx.pdf
 

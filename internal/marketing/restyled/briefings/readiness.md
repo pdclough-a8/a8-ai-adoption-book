@@ -18,7 +18,7 @@ updated: 2026-11-18
 
 ## 1. Purpose and scope
 
-This chapter concerns **AI readiness**, the input to the framework that assesses the gaps. Even a sound strategy can fail because the organisation cannot carry it out. *Assessing an AI strategy* asks whether a strategy holds up on paper. Readiness asks the more practical question of whether the organisation could deliver it. The chapter first explains how readiness differs from maturity, then sets out the eight pillars, five maturity levels and risk view of the Analytics8 AI Readiness Assessment. It compares other organisational frameworks and the leading national benchmark, and ends with how to run an assessment.
+This chapter concerns **AI readiness**, the input to the framework that assesses the gaps. Even a sound strategy can fail because the organisation cannot carry it out. The review section of *Writing the AI strategy document* asks whether a strategy holds up on paper. Readiness asks the more practical question of whether the organisation could deliver it. The chapter first explains how readiness differs from maturity, then sets out the eight pillars, five maturity levels and risk view of the Analytics8 AI Readiness Assessment. It compares other organisational frameworks and the leading national benchmark, and ends with how to run an assessment.
 
 ---
 
@@ -51,7 +51,7 @@ The pillars define what the assessment looks at. Seven form the core, and the ei
 | Pillar | What it looks at |
 |---|---|
 | **Strategy & Leadership** | A documented strategy linked to business goals, active sponsorship, defined outcomes, a build/buy/partner stance, and a funded roadmap that accounts for the cost of scaling |
-| **Data Foundation** | Data inventory and ownership, quality, access to data and knowledge content, architecture, and privacy controls. A hard prerequisite: better models, talent or governance cannot compensate for unusable data |
+| **Data Foundation** | Data inventory and ownership, quality, access to data and knowledge content, architecture, and privacy controls. A hard prerequisite for scaling AI: better models, talent or governance cannot compensate for unusable data. The work belongs to the organisation's wider data governance, which supports all use of data and is not an AI-only task (*AI Governance*, Section 2.2) |
 | **Technology & Infrastructure** | Compute, deployment and monitoring practice (MLOps/LLMOps, that is, machine learning and large language model operations: deploying, monitoring and updating models), AI embedded in real workflows, tool selection, and security and cost settings |
 | **People & Culture** | Access to AI expertise, leadership literacy, staff training and change support, trust in outputs, and openness to experimentation. Capability-building and adoption-building are treated as one pillar because they depend on each other |
 | **Governance, Risk & Responsible AI** | Governance structure, risk assessment, output evaluation and monitoring, vendor due diligence, and regulatory awareness |

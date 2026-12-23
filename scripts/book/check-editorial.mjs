@@ -14,8 +14,9 @@ const structure = build.slice(build.indexOf('const PARTS = ['), build.indexOf('/
 const paths = [...new Set([...structure.matchAll(/['"]((?:guides|briefings|resources)\/[\w-]+)['"]/g)].map((m) => m[1]))];
 const docs = paths.map((rel) => ({ rel, text: read(`internal/marketing/restyled/${rel}.md`) }));
 const titles = new Set(docs.map((d) => d.text.match(/^title: "(.+)"$/m)?.[1]));
-const oldTitles = ['Scaling AI', 'Evaluating AI systems', 'Deploying and using AI', 'Measuring AI success',
-  'AI Change Management', 'Writing an AI strategy document'];
+const oldTitles = ['AI by function and role', 'Assessing an AI strategy', 'Scaling AI', 'Evaluating AI systems', 'Deploying and using AI', 'Measuring AI success',
+  'AI Change Management', 'Writing an AI strategy document',
+  'Regulation at a glance for UK organisations', 'Framework and standards'];
 let tables = 0;
 const visit = (tokens, rel) => {
   for (const token of tokens) {
@@ -53,11 +54,11 @@ contains('briefings/regulation', /5 February 2026/, 'Retain UK commencement date
 contains('briefings/regulation', /2 Dec 2027/, 'Retain verified Annex III deadline');
 contains('briefings/regulation', /2 Aug 2028/, 'Retain verified Annex I deadline');
 excludes('briefings/regulation', /every chatbot and every piece|MHRA classifies and certifies/, 'Avoid blanket legal claims');
-contains('briefings/compliance', /points 2 to 8 generally use the Annex VI internal-control/, 'Retain Article 43 distinction');
+contains('briefings/regulation', /points 2 to 8 generally use the Annex VI internal-control/, 'Retain Article 43 distinction');
 excludes('briefings/project-lifecycle', /DPIA\) at minimum|assessment wherever personal data is used/, 'DPIA screening is risk-based');
 contains('guides/human-centred-ai-adoption', /not a calibrated probability/, 'Do not equate LLM confidence and truth');
 contains('guides/data-and-model-sovereignty', /an illustration only/, 'Keep the vendor table labelled as illustrative');
-contains('guides/framework-and-standards', /not an independent assessment of completeness/, 'A crosswalk is not certification evidence');
+contains('briefings/compliance', /not an independent assessment of completeness/, 'A crosswalk is not certification evidence');
 contains('guides/measuring-ai-success', /pseudonymous interaction identifiers/, 'Keep privacy safeguards for evaluation');
 excludes('guides/measuring-ai-success', /\*\*Level 2: a causal analysis/, 'Regression alone does not establish cause');
 

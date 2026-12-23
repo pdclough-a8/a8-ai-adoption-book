@@ -172,10 +172,10 @@ export function bookMapSvg(num, link = false) {
   };
   let s = `<svg viewBox="0 0 640 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of the book: the big picture, enterprise capability, Responsible AI, delivering one system, and working material, with chapter numbers">`;
   s += `<rect x="20" y="6" width="600" height="30" fill="${SOFT}" stroke="${INK}" stroke-width="1"/>` + t(34, 25, 'THE BIG PICTURE', 9.5, `font-weight="700" letter-spacing="1.4" fill="${MUTE}"`)
-    + `<text x="150" y="25" font-size="10.5" ${F}><tspan font-weight="700" fill="${ORANGE}">${chs(['guides/overview', 'guides/ai-foundations', 'guides/why-ai-adoption-succeeds-and-fails'])}</tspan><tspan>: the framework, foundations and what the evidence says</tspan></text>`;
+    + `<text x="150" y="25" font-size="10.5" ${F}><tspan font-weight="700" fill="${ORANGE}">${chs(['guides/overview', 'guides/putting-the-framework-into-action', 'guides/ai-foundations', 'guides/why-ai-adoption-succeeds-and-fails'])}</tspan><tspan>: the framework, foundations and what the evidence says</tspan></text>`;
   s += label(20, 56, 'What the organisation needs: standing activities');
   const top = [
-    ['Strategy', 'Vision, use cases, roles', ['briefings/strategy', 'guides/finding-and-shortlisting-ai-use-cases', 'guides/ai-by-function-and-role', 'guides/writing-an-ai-strategy-document', 'guides/assessing-an-ai-strategy']],
+    ['Strategy', 'Vision, use cases, roles', ['briefings/strategy', 'guides/finding-and-shortlisting-ai-use-cases', 'guides/writing-an-ai-strategy-document']],
     ['Readiness', 'Gaps and assessment', ['briefings/readiness', 'guides/using-the-readiness-assessment']],
     ['Literacy', 'Skills and training', ['briefings/literacy']],
     ['Change', 'Adoption, design, scaling', ['briefings/adoption-change-management', 'guides/human-centred-ai-adoption', 'guides/scaling-ai-operating-model-portfolio-and-cost']],
@@ -185,7 +185,7 @@ export function bookMapSvg(num, link = false) {
   s += `<rect x="20" y="154" width="600" height="116" fill="${SOFT}" stroke="${INK}" stroke-width="1.2"/>` + t(36, 174, 'RESPONSIBLE AI', 11, 'font-weight="700" letter-spacing="1.4"')
     + t(160, 174, `${chs(['briefings/responsible-ai'])}: ethics, compliance and governance together`, 10, `fill="${MUTE}"`);
   s += card(36, 186, 170, 72, 'Ethics', 'Is it the right thing to do?', chs(['briefings/ethics']));
-  s += card(216, 186, 170, 72, 'Compliance', 'Law and standards', chs(['briefings/compliance', 'briefings/regulation', 'guides/uk-regulation-at-a-glance', 'guides/framework-and-standards']));
+  s += card(216, 186, 170, 72, 'Compliance', 'Law and standards', chs(['briefings/regulation', 'briefings/compliance']));
   s += card(396, 186, 208, 72, 'Governance', 'Roles, risk, security, sovereignty', chs(['briefings/governance', 'guides/securing-ai-systems', 'guides/data-and-model-sovereignty']));
   s += arrow(320, 270, 292);
   s += label(20, 306, 'Deliver one AI system') + `<text x="620" y="306" font-size="9.5" ${F} text-anchor="end" font-style="italic" fill="${MUTE}">Lifecycle and gates: <tspan font-weight="700" fill="${ORANGE}">${chs(['briefings/project-lifecycle'])}</tspan>. Who does what: the figure in <tspan font-weight="700" fill="${ORANGE}">${chs(['guides/scaling-ai-operating-model-portfolio-and-cost'])}</tspan></text>`;
@@ -226,7 +226,7 @@ const JOURNEY_ROWS = [
   [['Responsible AI', 'and security'], [
     ['Accountable executive and committee; principles; risk tiers; DPIA check for personal data', ['briefings/responsible-ai', 'briefings/governance', 'governance-on-a-page']],
     ['Risk-tiered checks in delivery; supplier checks; security testing before release', ['briefings/project-lifecycle', 'securing-ai-systems', 'deploying-and-using-ai']],
-    ['Internal audit; ISO/IEC 42001 path if needed; evidence for regulatory dates', ['briefings/governance', 'framework-and-standards', 'briefings/regulation']]]],
+    ['Internal audit; ISO/IEC 42001 path if needed; evidence for regulatory dates', ['briefings/governance', 'briefings/compliance', 'briefings/regulation']]]],
   [['Delivery and', 'evidence'], [
     ['First pilots, often bought tools; agree success measures and take baselines', ['deploying-and-using-ai', 'measuring-ai-success']],
     ['Evals and the success model at each lifecycle stage; hand over to the run team', ['evaluating-ai-systems', 'measuring-ai-success', 'briefings/project-lifecycle']],

@@ -38,7 +38,7 @@ The two are correlated but not identical, and the difference works in both direc
 
 If trust has to rest on evidence, the next question is evidence of what. The book draws on three complementary framings of the answer, running from the organisational to the technical.
 
-The broadest is **the EU HLEG's "lawful, ethical, robust"** (2019), which informs this book's adapted three-pillar model (*AI Compliance*, Section 2.2). The HLEG also sets out **seven key requirements**, listed in Section 3.1, and published the **Assessment List for Trustworthy AI (ALTAI)** to support self-assessment.
+The broadest is **the EU HLEG's "lawful, ethical, robust"** (2019), which informs this book's adapted three-pillar model (*Responsible AI*, Section 2.2). The HLEG also sets out **seven key requirements**, listed in Section 3.1, and published the **Assessment List for Trustworthy AI (ALTAI)** to support self-assessment.
 
 The most technical framing is **NIST's seven characteristics** (AI 100-1). They are the closest to a technical specification and the most widely cited, which is why Section 3 uses them as its starting point.
 

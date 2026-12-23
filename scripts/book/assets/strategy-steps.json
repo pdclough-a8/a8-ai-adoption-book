@@ -96,7 +96,7 @@
     "Write up and present to the executive team or board",
     "Hand over to the AI lead and accountable executive",
     "Make sure the steering group, policy and register are started",
-    "Start Tier 1 use cases; set gate reviews and the annual review; test with Assessing an AI strategy"
+    "Start Tier 1 use cases; set gate reviews and the annual review; test with the review section of Writing the AI strategy document"
    ],
    "gather": "Executive presentation with a short written report. Handover session with the AI lead. Agree dates for the first gate review.",
    "outcomes": [
@@ -105,7 +105,7 @@
     "First projects under way",
     "Review calendar"
    ],
-   "guide": "AI Project Lifecycle; Assessing an AI strategy"
+   "guide": "AI Project Lifecycle; Writing the AI strategy document"
   }
  ],
  "note": "Runs through every step: governance (named owner, steering group, policy, register), literacy and change (training, champions, communication), and readiness. These are iterative, not strictly sequential: a readiness gap often reshapes the strategy, and a skills gap found during delivery can force a re-sequence. Each step can produce a rough first version that is refined later. How to gather is a suggestion: interviews tend to give candid views on risk and goals, and working sessions build shared ownership of priorities."

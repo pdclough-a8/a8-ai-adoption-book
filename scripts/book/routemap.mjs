@@ -30,15 +30,13 @@ const footer = (n) => T(24, H - 14, 'Analytics8 | AI adoption route map', 9.5, {
 function page1() {
   const X = 62, LX = 96, LW = 362;
   const stops = [
-    ['Set direction', 'Why AI, the first problems, what is out of scope (5)', 'S'],
-    ['Name an accountable executive', 'and set up the AI working group (11)', 'S'],
-    ['Start the AI inventory', 'Built, bought and embedded AI, each with an owner (11)', 'S'],
-    ['Publish the AI policy, agree principles', 'Approved tools, what may go in, prohibited uses (7, 9)', 'S'],
-    ['Brief staff, nominate a champion', 'Baseline literacy for everyone (7, 8)', 'S'],
-    ['Equip line managers', 'Coach teams on AI use, put AI practices into team objectives, gather staff feedback (8)', ''],
-    ['Assess readiness', 'Eight pillars; fix the binding constraint first (6)', ''],
-    ['Open a front door for ideas', 'Gather, screen and score; watch the work first (5, 8, 11)', ''],
-    ['Choose two or three pilots', 'Label each Adopt, Enable or Build; take a baseline and name a benefit owner for each (1, 5)', 'S'],
+    ['1  Name an accountable executive', 'and set up the AI working group with a written remit (11)', 'S'],
+    ['2  Find what AI is in use, set the rules', 'An inventory of built, bought and embedded AI, each with an owner; an acceptable-use policy; principles (11, 7, 9)', 'S'],
+    ['3  Set direction', 'Why AI, the first problems, what is out of scope (5)', 'S'],
+    ['4  Assess readiness', 'Eight pillars; fix the binding constraint first (6)', 'S'],
+    ['5  Prepare the people', 'Brief everyone, nominate a champion, name a change lead for each pilot; coach line managers (7, 8)', 'S'],
+    ['6  Gather ideas, choose two or three pilots', 'Gather, screen and score ideas; label each Adopt, Enable or Build; take a baseline and name a benefit owner for each (1, 5, 8, 11)', 'S'],
+    ['Checkpoint 1: ready to pilot?', 'Go, go with conditions or not yet, decided on the evidence', 'C'],
     ['Early pilots on the fast path', 'Fast means quick experimentation, not fewer controls: a sandbox, non-production data, a time box, a named owner and stop criteria; no use that affects customers or decisions about people; the law still applies; working group review (12, 13)', ''],
   ];
   let s = svgOpen('Page 1 of the AI adoption route map: the enterprise foundations an organisation sets up once, on a single shared line, ending where the route splits into Adopt, Build and Enable.');
@@ -49,7 +47,8 @@ function page1() {
   s += line([[X, ys[0]], [X, yEnd]], INK, 11);
   stops.forEach(([t, d, e], i) => {
     const yy = ys[i];
-    if (i === 8) s += `<circle cx="${X}" cy="${yy}" r="19" fill="#fff" stroke="${INK}" stroke-width="3.4"/>`; // interchange: the routes start here
+    if (i === 5) s += `<circle cx="${X}" cy="${yy}" r="19" fill="#fff" stroke="${INK}" stroke-width="3.4"/>`; // interchange: the routes start here
+    if (e === 'C') { s += `<rect x="${X - 18}" y="${yy - 16}" width="${LX + LW - X + 18}" height="40" rx="20" fill="#fff" stroke="${INK}" stroke-width="3.4"/>` + T(X + 8, yy + 1, t, 13, { bold: true }) + T(X + 8, yy + 16, d, 10.5, { fill: '#3d4246' }); return; }
     s += e ? ess(X, yy) : ring(X, yy);
     s += T(LX, yy + 5, t, 16, { bold: true }) + para(LX, yy + 23, wrap(d, LW, 12.5), 12.5, { fill: '#3d4246' });
   });
@@ -72,13 +71,14 @@ function page1() {
   item((x, y2) => ess(x, y2), 'An essential stop (Section 13): enough to start for a smaller organisation, and a first pass for a larger one.');
   item((x, y2) => ring(x, y2), 'A stop: an activity.');
   item((x, y2) => `<circle cx="${x}" cy="${y2}" r="14" fill="#fff" stroke="${INK}" stroke-width="3.2"/>` + ring(x, y2), 'An interchange: the routes start here.');
-  item((x, y2) => `<rect x="${x - 14}" y="${y2 - 8}" width="28" height="16" rx="8" fill="#fff" stroke="${INK}" stroke-width="3.2"/>`, 'A gate: a go/no-go point where the evidence is checked before a project moves on, as at a ticket barrier (page 2).');
-  item((x, y2) => `<rect x="${x - 14}" y="${y2 - 9}" width="28" height="18" rx="3" fill="${PAPER}" stroke="${MUTE}" stroke-width="1.6"/>`, 'A zone: a stage of the project route. Discovery, Alpha, Beta, Live and Retirement are the zones (page 2).');
+  item((x, y2) => `<rect x="${x - 14}" y="${y2 - 8}" width="28" height="16" rx="8" fill="#fff" stroke="${INK}" stroke-width="3.2"/>`, 'A gate: a go/no-go point for one project, where the evidence is checked before it moves on (page 2).');
+  item((x, y2) => `<rect x="${x - 14}" y="${y2 - 8}" width="28" height="16" rx="8" fill="#fff" stroke="${INK}" stroke-width="3.2"/>`, 'A checkpoint: a go/no-go decision for the whole organisation.');
+  item((x, y2) => `<rect x="${x - 14}" y="${y2 - 9}" width="28" height="18" rx="3" fill="${PAPER}" stroke="${MUTE}" stroke-width="1.6"/>`, 'A zone: a stage of the project route (page 2).');
   s += para(px + 14, yy + 6, wrap('Numbers in brackets are guide sections. Not every organisation needs every stop, and the risk level decides.', pw - 28, 11.5), 11.5, { fill: '#3d4246' });
   s += `<rect x="${px}" y="${py + 498}" width="${pw}" height="118" rx="8" fill="#fff" stroke="${INK}" stroke-width="1.8" stroke-dasharray="5 4"/>`;
   s += T(px + 14, py + 524, 'Pilots that stop', 13.5, { bold: true }) + para(px + 14, py + 544, wrap('Stopping or parking a pilot is a normal outcome, not a failure (13). Record why, and keep what was learned.', pw - 28, 11.5), 11.5, { fill: '#3d4246' });
   s += `<rect x="${px}" y="${py + 624}" width="${pw}" height="196" rx="8" fill="${PAPER}" stroke="#b4b9be" stroke-width="1"/>`;
-  s += T(px + 14, py + 650, 'About this route', 13.5, { bold: true }) + para(px + 14, py + 670, wrap('This is the full route, as a large organisation with mature delivery processes might run it. A smaller organisation uses the S stops. Who approves at each gate depends on the risk level: the system owner, the AI working group or the accountable executive (11).', pw - 28, 11.5, 0.5), 11.5, { fill: '#3d4246' });
+  s += T(px + 14, py + 650, 'About this route', 13.5, { bold: true }) + para(px + 14, py + 670, wrap('This is the full route, as a large organisation with mature delivery processes might run it. A smaller organisation uses the S stops (steps 1 to 6). Who approves at each gate depends on the risk level: the system owner, the AI working group or the accountable executive (11).', pw - 28, 11.5, 0.5), 11.5, { fill: '#3d4246' });
   s += footer(1) + '</svg>';
   return s;
 }
@@ -92,7 +92,7 @@ function page2() {
   const gate = (y, name, detail) => `<rect x="20" y="${y - 19}" width="${W - 40}" height="38" rx="19" fill="#fff" stroke="${INK}" stroke-width="3.4"/>` + T(W / 2, y - 2, name, 12.5, { bold: true, anchor: 'middle' }) + T(W / 2, y + 12, detail, 10.5, { anchor: 'middle', fill: '#3d4246' });
   const side = (top, bot, a, b) => { const c = (top + bot) / 2; return `<g transform="rotate(-90 13 ${c})">` + T(13, c, a, 10.5, { bold: true, anchor: 'middle', ls: 1 }) + '</g>' + (b ? `<g transform="rotate(-90 26 ${c})">` + T(26, c, b, 9.5, { anchor: 'middle', fill: MUTE }) + '</g>' : ''); };
   let s = svgOpen('Page 2 of the AI adoption route map: the project lifecycle, repeated for each project, with three routes (Adopt, Build, Enable) through Discovery, Alpha, Beta, Live and Retirement and three gates.');
-  s += header('REPEAT FOR EACH PROJECT', 'Delivery routes', 'Pick the route that fits the AI you are bringing in. Section 12 covers every stop unless a number says otherwise.');
+  s += header('STEP 7: REPEAT FOR EACH PROJECT', 'Delivery routes', 'Pick the route that fits the AI you are bringing in. Section 12 covers every stop unless a number says otherwise.');
   const bands = [];
   const yD = 108, yInit = yD + 22;
   const initD = wrap('Accountable owner and change lead; risk classification; impact assessment and DPIA where needed; inventory entry; supplier checks', 380, 10.5);
@@ -118,7 +118,7 @@ function page2() {
   bands.push([yG2 + 20, yG3 - 20, '#fff', 'BETA', 'deploy']);
   const yM = yG3 + 46, yOp = yM + 20;
   const opD = wrap('Drift, bias and accuracy; incidents; log of human overrides; a switch-off; re-run evals when anything changes; review at each renewal', 380, 10.5);
-  const revD = 'Some months on, check that work has changed and the baseline has moved; then scale, adapt or retire (12, 13)';
+  const revD = 'Some months on, check that work has changed and the baseline has moved; then scale, adapt or retire (12, 13). Checkpoint 2: ready to scale?';
   const yRev = yOp + 18 + opD.length * 13.5 + 16, yQ = yRev + 18 + wrap(revD, 380, 10.5).length * 13.5 + 6, yDe = yQ + 42, yEnd = yDe + 44;
   bands.push([yG3 + 20, yDe - 14, PAPER, 'LIVE', 'operate and monitor']);
   bands.push([yDe - 14, yEnd + 36, '#fff', 'RETIREMENT', 'decommission']);
@@ -135,7 +135,7 @@ function page2() {
   s += rh(XA - 6, 'ADOPT', 'an assistant', COL.adopt) + rh(XB - 6, 'BUILD', 'a solution', COL.build) + rh(XE - 6, 'ENABLE', 'a feature you own', COL.enable);
   s += stn(XB, yOp - 6, ['Operate and monitor', '', true], 380) + para(XB + 18, yOp + 25, opD, 10.5, { fill: '#3d4246' });
   s += stn(XB, yRev - 6, ['Review adoption and benefit', revD], 380);
-  s += stn(XB, yQ - 6, ['Quarterly portfolio review', 'Continue, change or stop. Monitoring and assurance reports (13)'], 380);
+  s += stn(XB, yQ - 6, ['Step 8, checkpoint 3: quarterly portfolio review', 'Continue, change or stop. Monitoring and assurance reports (13)'], 380);
   s += stn(XB, yDe - 6, ['Decommission', 'Retirement plan; data deletion; inventory updated; lessons fed back; closure record'], 380);
   s += `<rect x="${XB - 22}" y="${yEnd}" width="44" height="7" rx="3" fill="${INK}"/>`;
   s += para(XB + 36, yEnd + 6, wrap('Lessons, incidents and measured value feed back to the enterprise foundations (13)', 340, 10.5, 0.55), 10.5, { bold: true });
@@ -150,12 +150,12 @@ const p1 = page1(), p2 = page2();
 writeFileSync(resolve(dir, 'route-map-1.svg'), p1);
 writeFileSync(resolve(dir, 'route-map-2.svg'), p2);
 // Handbook copies: the stops cite the practical guide's section numbers, so swap them for the Handbook's chapter numbers.
-const CH = { 1: '1', 5: '5', 6: '10', 7: '12', 8: '13', 9: '17', 10: '18', 11: '19', 12: '25-30', 13: '15' };
+const CH = { 1: '1', 5: '5', 6: '8', 7: '10', 8: '11', 9: '15', 10: '16', 11: '17', 12: '21-26', 13: '13' };
 // Each chapter number links to its chapter in the Handbook PDF (a range links at both ends).
 const chLink = (v) => v.split('-').map((n) => `<a href="#c${n}">${n}</a>`).join('-');
 const forHandbook = (svg) => svg
   .replace(/\((\d+(?:, \d+)*)\)/g, (_, l) => `(Ch ${l.split(', ').map((n) => CH[n]).map(chLink).join(', ')})`)
-  .replace('Section 13)', 'Chapter 34)').replace('are guide sections', 'are Handbook chapters').replace('Numbers in brackets are guide<', 'Numbers in brackets are Handbook<').replace('>sections. Not every<', '>chapters. Not every<').replace('Section 12 covers every stop', 'Chapters 25 to 30 cover every stop');
+  .replace('Section 13)', 'Chapter 30)').replace('are guide sections', 'are Handbook chapters').replace('Numbers in brackets are guide<', 'Numbers in brackets are Handbook<').replace('>sections. Not every<', '>chapters. Not every<').replace('Section 12 covers every stop', 'Chapters 21 to 26 cover every stop');
 writeFileSync(resolve(dir, 'route-map-handbook-1.svg'), forHandbook(p1));
 writeFileSync(resolve(dir, 'route-map-handbook-2.svg'), forHandbook(p2));
 const html = `<!doctype html><meta charset="utf-8"><style>@page{size:210mm 297mm;margin:0}html,body{margin:0}.pg{width:210mm;height:297mm;break-after:page;overflow:hidden}.pg svg{width:210mm;height:297mm;display:block}</style><div class="pg">${p1}</div><div class="pg">${p2}</div>`;

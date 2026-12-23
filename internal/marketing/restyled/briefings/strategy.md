@@ -91,11 +91,11 @@ Once a use case is chosen, the next question is how to source it. For each prior
 - **Differentiation**: build where AI capability is core to competitive advantage, and buy or partner where it is a commodity.
 - **Data sensitivity and sovereignty**: some use cases may require keeping data and models in-house or within specific jurisdictions.
 - **Speed to value**: buying or partnering is typically faster than building, which matters for early pilots.
-- **Governance and compliance implications**: third-party AI still needs the AI inventory, risk classification and vendor due diligence covered in the *AI Compliance* chapter (Section 7.5), because "buy" does not mean "no governance needed".
+- **Governance and compliance implications**: third-party AI still needs the AI inventory, risk classification and vendor due diligence covered in the *AI Compliance* chapter (Section 6.5), because "buy" does not mean "no governance needed".
 
 ### 3.4 The steps in practice
 
-Building a strategy is a piece of work in its own right, and the table gives the usual order of that work for the person leading the work, whether in the organisation or an adviser. The steps overlap and repeat, and each can start as a rough first version. The three guides that follow take up the detail: step 3 in *Finding and shortlisting AI use cases*, the finished document in *Writing the AI strategy document*, and the review of a strategy that already exists in *Assessing an AI strategy*.
+Building a strategy is a piece of work in its own right, and the table gives the usual order of that work for the person leading the work, whether in the organisation or an adviser. The steps overlap and repeat, and each can start as a rough first version. The two guides that follow take up the detail: step 3 in *Finding and shortlisting AI use cases*, and the finished document, with a short method for reviewing a strategy that already exists, in *Writing the AI strategy document*.
 
 | Step | What is done | Outcomes | Suggested way to gather |
 |---|---|---|---|

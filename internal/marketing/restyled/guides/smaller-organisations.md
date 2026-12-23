@@ -126,7 +126,7 @@ Internal audit (9.2) need not mean a separate function either: an annual check b
 3. Start the AI inventory with your very first tool, not retrospectively.
 4. Agree 3-5 AI principles with whoever leads the organisation, and actually use them as a check before launch.
 5. Name one accountable owner - a real person, not "the team." (See *Governance on a page* for how the roles combine in a small organisation.)
-6. Run every new AI use case through the EU AI Act's four risk tiers, in writing, even informally. If you are UK-only with no EU connection this is a benchmark, not a legal duty (see *Regulation at a glance for UK organisations*).
+6. Run every new AI use case through the EU AI Act's four risk tiers, in writing, even informally. If you are UK-only with no EU connection this is a benchmark, not a legal duty (see *AI Regulation: EU & UK Focus*, Section 1).
 7. Screen each use of personal data for high risk to people, as AI uses often are. Where the processing is likely to result in a high risk, a DPIA is a legal obligation whatever the size of the organisation.
 8. Pilot small, check in at two weeks then monthly, and keep the risk log current.
 9. Revisit Section 6 each time you consider a new AI use case - you usually reach the trigger to scale up without noticing it.

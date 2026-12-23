@@ -30,7 +30,7 @@ The first question is what your role is for each AI system, because obligations 
 | **EU AI Act** | **Provider** (develops a system or model, or has one developed, and places it on the market under its own name); **deployer** (uses a system under its own authority, other than personal non-professional use); **importer** and **distributor** (bring a system into, or make it available on, the EU market); together with providers they are **operators** |
 | **ISO/IEC 42001 (clause 4.1)** | Organisations determine their roles, which can include AI provider, producer (developer, operator, tester, deployer, assessor, procurer, governance), customer (including users), partner (integrators, data providers), subject (people affected) and authority (regulators) |
 
-Roles are not fixed. **A deployer can become a provider** under Article 25 of the EU AI Act, for example by rebranding or substantially modifying a high-risk system (see the *AI Regulation: EU & UK Focus* chapter, Section 4.6). So fine-tuning or building a service around a third-party model and offering the result as your own product needs a role check.
+Roles are not fixed. **A deployer can become a provider** under Article 25 of the EU AI Act, for example by rebranding or substantially modifying a high-risk system (see the *AI Regulation: EU & UK Focus* chapter, Section 4.3). So fine-tuning or building a service around a third-party model and offering the result as your own product needs a role check.
 
 **Your role also decides the scope of your assessment.** The AI Readiness Assessment lets you choose whether you build AI, only use AI tools, or both, and questions that apply only to building are then marked not applicable. Decide this up front, and record it.
 

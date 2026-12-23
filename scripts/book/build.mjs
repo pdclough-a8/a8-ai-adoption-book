@@ -24,13 +24,16 @@ const FOOT = REF ? 'AI Adoption: a practical guide' : 'AI Adoption and Delivery:
 // ---- structure ----------------------------------------------------------------------------
 const PARTS = [
   { name: 'The big picture', blurb: 'What AI adoption involves, where your organisation stands, and what the evidence says works.',
-    items: ['guides/overview', 'guides/ai-foundations', 'guides/why-ai-adoption-succeeds-and-fails', 'guides/putting-the-framework-into-action'] },
-  { name: 'Build the enterprise capability', blurb: 'The four standing activities that make an organisation ready to use AI well, and how to run an assessment.',
-    items: ['briefings/strategy', 'guides/finding-and-shortlisting-ai-use-cases', 'guides/ai-by-function-and-role', 'guides/writing-an-ai-strategy-document', 'guides/assessing-an-ai-strategy', 'briefings/readiness', 'guides/using-the-readiness-assessment', 'briefings/literacy', 'briefings/adoption-change-management', 'guides/human-centred-ai-adoption', 'guides/scaling-ai-operating-model-portfolio-and-cost'] },
+    items: ['guides/overview', 'guides/putting-the-framework-into-action', 'guides/ai-foundations', 'guides/why-ai-adoption-succeeds-and-fails'] },
+  { name: 'Build the enterprise capability', blurb: 'Four capabilities make an organisation ready to use AI well: strategy, readiness, literacy and change. Some have supporting chapters on practice and assessment.',
+    items: ['briefings/strategy', 'guides/finding-and-shortlisting-ai-use-cases', 'guides/writing-an-ai-strategy-document', 'briefings/readiness', 'guides/using-the-readiness-assessment', 'briefings/literacy', 'briefings/adoption-change-management', 'guides/human-centred-ai-adoption', 'guides/scaling-ai-operating-model-portfolio-and-cost'],
+    groups: { 'briefings/strategy': 'Strategy', 'briefings/readiness': 'Readiness', 'briefings/literacy': 'Literacy', 'briefings/adoption-change-management': 'Change' } },
   { name: 'Make it responsible', blurb: 'Ethics, compliance and governance working together, and the law and standards that frame them.',
-    items: ['briefings/responsible-ai', 'briefings/ethics', 'briefings/compliance', 'briefings/governance', 'guides/securing-ai-systems', 'briefings/regulation', 'guides/uk-regulation-at-a-glance', 'guides/data-and-model-sovereignty', 'guides/framework-and-standards'] },
+    items: ['briefings/responsible-ai', 'briefings/ethics', 'briefings/compliance', 'briefings/governance', 'guides/securing-ai-systems', 'briefings/regulation', 'guides/data-and-model-sovereignty'],
+    groups: { 'briefings/responsible-ai': 'Responsible AI', 'briefings/ethics': 'The three pillars', 'guides/securing-ai-systems': 'Security, law and data' } },
   { name: 'Deliver trustworthy AI', blurb: 'Take AI from idea to production with the right checkpoints, whether you build it or buy it.',
-    items: ['briefings/project-lifecycle', 'guides/evaluating-ai-systems', 'guides/measuring-ai-success', 'briefings/trustworthy-ai', 'guides/deploying-and-using-ai', 'guides/choosing-an-approach-and-a-model', 'guides/microsoft-copilot-case-study'] },
+    items: ['briefings/project-lifecycle', 'guides/evaluating-ai-systems', 'guides/measuring-ai-success', 'briefings/trustworthy-ai', 'guides/deploying-and-using-ai', 'guides/choosing-an-approach-and-a-model', 'guides/microsoft-copilot-case-study'],
+    groups: { 'briefings/project-lifecycle': 'Project delivery', 'guides/deploying-and-using-ai': 'Buying and deploying' } },
   { name: 'The hands-on toolkit', blurb: 'Roles, templates and a lighter version of the framework to start from.',
     items: ['guides/governance-on-a-page', 'guides/templates', 'guides/smaller-organisations'] },
 ];
@@ -51,7 +54,7 @@ const META = {
   'guides/overview': { hl: 'all', use: 'See how the whole framework fits together and which chapter answers which question.', next: 'Pick your route (Find your route, at the front) and open the chapter it points to.', pairs: ['guides/ai-foundations', 'guides/why-ai-adoption-succeeds-and-fails'] },
   'guides/ai-foundations': { hl: '', use: 'Get the vocabulary: what counts as AI, the AI stack, and why AI is hard to govern.', next: 'Apply the system test to one tool you use today and write down whether it counts as AI.', pairs: ['guides/deploying-and-using-ai', 'briefings/ethics'] },
   'guides/why-ai-adoption-succeeds-and-fails': { hl: 'adoption', use: 'See the eight practices that credible sources link to lasting value from AI, and the twelve common patterns of failure.', next: 'Pick the two failure modes closest to your biggest worry and take the first corrective step for each.', pairs: ['briefings/adoption-change-management', 'briefings/strategy'] },
-  'guides/putting-the-framework-into-action': { hl: 'all', use: 'Follow an essential route of eight steps and three decision points, from first accountability to running a portfolio.', next: 'Find your starting step, then hold the first decision point: ready to pilot?', pairs: ['guides/overview', 'briefings/project-lifecycle', 'guides/smaller-organisations'] },
+  'guides/putting-the-framework-into-action': { hl: 'all', use: 'Follow an essential route of eight steps and three checkpoints, from first accountability to running a portfolio.', next: 'Find your starting step, then hold the first checkpoint: ready to pilot?', pairs: ['guides/overview', 'briefings/project-lifecycle', 'guides/smaller-organisations'] },
   'guides/human-centred-ai-adoption': { hl: 'adoption', use: 'Start with the people who will use the system: user research, workflow fit and testing with real users.', next: 'Observe three people doing the work the AI is meant to help with, and write down what they do now.', pairs: ['briefings/adoption-change-management', 'guides/finding-and-shortlisting-ai-use-cases', 'briefings/literacy'] },
   'guides/scaling-ai-operating-model-portfolio-and-cost': { hl: 'adoption', use: 'Choose an operating model, manage AI as a portfolio, control its cost and track the benefits.', next: 'List every live and pilot AI use case with its owner, run cost and benefit, then decide which to continue, change or stop.', pairs: ['briefings/adoption-change-management', 'guides/writing-an-ai-strategy-document', 'briefings/strategy'] },
   'guides/choosing-an-approach-and-a-model': { hl: 'project', use: 'Choose the simplest approach that works, then choose the model on your own evidence, cost and constraints.', next: 'Pick one use case, write its acceptance criteria and test two candidate approaches on the same ten real tasks.', pairs: ['guides/deploying-and-using-ai', 'guides/evaluating-ai-systems', 'guides/scaling-ai-operating-model-portfolio-and-cost'] },
@@ -60,22 +63,18 @@ const META = {
   'guides/measuring-ai-success': { hl: 'project', use: 'See whether a system is successful as a whole: technical quality, use, trust, support, risk and benefit, and which team captures which evidence.', next: 'List the measures already captured for one live system under each dimension, name an owner for each and mark the gaps.', pairs: ['guides/evaluating-ai-systems', 'briefings/trustworthy-ai', 'guides/scaling-ai-operating-model-portfolio-and-cost'] },
   'guides/data-and-model-sovereignty': { hl: 'compliance', use: 'Understand data residency, data sovereignty and model sovereignty, and match each AI tool to the sensitivity of the data.', next: 'Classify the data your staff put into AI tools, then check each tool against that classification.', pairs: ['guides/deploying-and-using-ai', 'briefings/regulation', 'guides/microsoft-copilot-case-study'] },
   'guides/microsoft-copilot-case-study': { hl: 'all', use: 'See what one specific tool needs, from permissions to residency to adoption, using Microsoft Copilot as the example.', next: 'List which Copilot products your organisation has switched on, and who owns each.', pairs: ['guides/deploying-and-using-ai', 'guides/data-and-model-sovereignty', 'guides/securing-ai-systems'] },
-  'briefings/strategy': { hl: 'strategy', use: 'Define what AI is for, prioritise use cases and agree a route from pilot to scale.', next: 'Work through the six steps in Section 3.4 (summarised in Appendix A) and draft a one-page strategy.', pairs: ['guides/assessing-an-ai-strategy', 'briefings/readiness', 'appA'] },
-  'guides/ai-by-function-and-role': { hl: 'strategy', use: 'See which tasks AI can assist in each business function and job role, including data roles, and what to check first.', next: 'Pick one function or role, mark the tasks in a typical week that fit, and add them to the idea list.', pairs: ['guides/finding-and-shortlisting-ai-use-cases', 'briefings/literacy', 'guides/human-centred-ai-adoption'] },
-  'guides/finding-and-shortlisting-ai-use-cases': { hl: 'strategy', use: 'Gather a wide set of AI ideas and narrow them to a shortlist the business can plan around.', next: 'Fix the idea lenses from your goals, then open an intake form and book the first workshop.', pairs: ['briefings/strategy', 'guides/writing-an-ai-strategy-document', 'appA'] },
-  'guides/writing-an-ai-strategy-document': { hl: 'strategy', use: 'Write the strategy document: what each of the twelve sections must show and how much detail belongs in it.', next: 'Draft the one-sentence ambition and the three to five priorities, then test them against the review prompts.', pairs: ['briefings/strategy', 'guides/finding-and-shortlisting-ai-use-cases', 'guides/assessing-an-ai-strategy'] },
-  'guides/assessing-an-ai-strategy': { hl: 'strategy', use: 'Review a strategy you already have, area by area, and look for evidence it is being delivered.', next: 'Run the review on your current strategy and list what you could not find.', pairs: ['briefings/strategy', 'briefings/readiness'] },
+  'briefings/strategy': { hl: 'strategy', use: 'Define what AI is for, prioritise use cases and agree a route from pilot to scale.', next: 'Work through the six steps in Section 3.4 (summarised in Appendix A) and draft a one-page strategy.', pairs: ['guides/writing-an-ai-strategy-document', 'briefings/readiness', 'appA'] },
+  'guides/finding-and-shortlisting-ai-use-cases': { hl: 'strategy', use: 'Gather a wide set of AI ideas, with prompts by function and role, and narrow them to a shortlist the business can plan around.', next: 'Fix the idea lenses from your goals, then open an intake form and book the first workshop.', pairs: ['briefings/strategy', 'guides/writing-an-ai-strategy-document', 'appA'] },
+  'guides/writing-an-ai-strategy-document': { hl: 'strategy', use: 'Write the strategy document, or review an existing one: what each of the twelve sections must show and how much detail belongs in it.', next: 'Draft the one-sentence ambition and the three to five priorities, then test them against the review prompts.', pairs: ['briefings/strategy', 'guides/finding-and-shortlisting-ai-use-cases', 'briefings/readiness'] },
   'briefings/readiness': { hl: 'readiness', use: 'Find the constraint that holds AI back, using eight pillars, five levels and a risk view.', next: 'Choose a light, standard or deep approach, then follow the seven stages in the next chapter.', pairs: ['guides/using-the-readiness-assessment', 'briefings/governance'] },
   'guides/using-the-readiness-assessment': { hl: 'readiness', use: 'Run an assessment from framing to repeat, and turn the results into a plan.', next: 'Hold the sponsor conversation and agree the targets before anyone scores.', pairs: ['briefings/readiness', 'briefings/strategy', 'guides/templates'] },
   'briefings/literacy': { hl: 'literacy', use: 'Plan tiered training by audience and meet the AI literacy duty where it applies.', next: 'List your audiences and what each needs to know. Start with an acceptable-use briefing for everyone.', pairs: ['guides/templates', 'briefings/adoption-change-management'] },
   'briefings/adoption-change-management': { hl: 'adoption', use: 'Get from pilot to production: operating model, change method and champions.', next: 'Name an owner for adoption on each live pilot and plan how its users will hear about it.', pairs: ['briefings/literacy', 'briefings/project-lifecycle'] },
   'briefings/responsible-ai': { hl: 'responsible ethics compliance governance', use: 'See how ethics, compliance and governance fit together as one organisational state.', next: 'Ask who owns each of the three in your organisation today.', pairs: ['briefings/ethics', 'briefings/compliance', 'briefings/governance'] },
   'briefings/ethics': { hl: 'ethics', use: 'Ask "is it right?" as well as "is it lawful?", and test for bias.', next: 'Write an impact note for one live or planned system (template 6).', pairs: ['guides/templates', 'briefings/trustworthy-ai'] },
-  'briefings/compliance': { hl: 'compliance', use: 'Build evidence against ISO/IEC 42001, the NIST AI RMF and the EU AI Act.', next: 'Start an AI system register (template 4).', pairs: ['briefings/regulation', 'guides/framework-and-standards'] },
+  'briefings/compliance': { hl: 'compliance', use: 'Choose a standard, build a compliance programme and see how this framework maps to ISO/IEC 42001.', next: 'Start an AI system register (template 4).', pairs: ['briefings/regulation', 'guides/templates'] },
   'briefings/governance': { hl: 'governance', use: 'Decide who decides, who is accountable, and how AI risk is managed.', next: 'Fill in the roles on Governance on a page.', pairs: ['guides/governance-on-a-page', 'briefings/responsible-ai'] },
-  'briefings/regulation': { hl: 'compliance', use: 'Understand the binding legal backdrop in the EU and the UK.', next: 'Ask a legal expert which obligations apply to your organisation.', pairs: ['guides/uk-regulation-at-a-glance', 'briefings/compliance'] },
-  'guides/uk-regulation-at-a-glance': { hl: 'compliance', use: 'See quickly what applies to a UK organisation, and what applies only with an EU connection.', next: 'List your AI systems and mark any with an EU connection.', pairs: ['briefings/regulation', 'briefings/compliance'] },
-  'guides/framework-and-standards': { hl: 'compliance', use: 'Choose a standard and see how this framework maps to ISO/IEC 42001.', next: 'Pick the clauses where you know you have a gap.', pairs: ['briefings/compliance', 'appE'] },
+  'briefings/regulation': { hl: 'compliance', use: 'See what applies to a UK organisation, then the EU AI Act, existing UK law and sector rules.', next: 'List your AI systems, mark any with an EU connection, and ask a legal expert which obligations apply.', pairs: ['briefings/compliance', 'guides/deploying-and-using-ai'] },
   'briefings/project-lifecycle': { hl: 'project', use: 'Add AI checkpoints and gate evidence to the delivery lifecycle you already have.', next: 'Map the five stages onto your own lifecycle and agree the evidence for each gate.', pairs: ['briefings/trustworthy-ai', 'appB'] },
   'briefings/trustworthy-ai': { hl: 'trustworthy', use: 'Define what trustworthy means for one system and how to evidence it.', next: 'For one system, list the evidence you could show at sign-off.', pairs: ['briefings/project-lifecycle', 'briefings/ethics'] },
   'guides/deploying-and-using-ai': { hl: 'project compliance', use: 'If you buy or use AI someone else built: know your role, vendor terms and deployer duties.', next: 'Complete a supplier check (template 7) for the AI tool your people use most.', pairs: ['guides/templates', 'briefings/compliance'] },
@@ -85,19 +84,35 @@ const META = {
   'guides/consolidated-reference': { hl: 'all', use: 'Scan one master list of actions, merged across all the chapters.', next: 'Use it as a prompt for judgement, not a scorecard. Mark what you will do, defer and decline.', pairs: ['appB', 'guides/templates'] },
 };
 if (STYLED) for (const [k, v] of Object.entries(META_AUTHOR)) Object.assign(META[k], v);
+// Where each chapter sits on the essential route (see the chapter Putting the framework into action).
+const ROUTE_STEP = {
+  'briefings/governance': 'Step 1: accountability', 'guides/governance-on-a-page': 'Step 1: accountability',
+  'briefings/responsible-ai': 'Step 2: rules and principles', 'briefings/ethics': 'Step 2: rules and principles', 'briefings/compliance': 'Step 2: rules and principles',
+  'briefings/regulation': 'Steps 2 and 7: rules, and checks in delivery', 'guides/data-and-model-sovereignty': 'Steps 2 and 7: rules, and checks in delivery',
+  'briefings/strategy': 'Step 3: direction', 'guides/writing-an-ai-strategy-document': 'Step 3: direction',
+  'briefings/readiness': 'Step 4: readiness, repeated every 6 to 12 months', 'guides/using-the-readiness-assessment': 'Step 4: readiness, repeated every 6 to 12 months',
+  'briefings/literacy': 'Step 5: people', 'briefings/adoption-change-management': 'Step 5: people', 'guides/human-centred-ai-adoption': 'Step 5: people',
+  'guides/finding-and-shortlisting-ai-use-cases': 'Step 6: pilots',
+  'briefings/project-lifecycle': 'Step 7: delivery, with gates G1 to G4', 'guides/evaluating-ai-systems': 'Step 7: delivery', 'guides/securing-ai-systems': 'Step 7: delivery',
+  'guides/deploying-and-using-ai': 'Step 7: delivery', 'guides/choosing-an-approach-and-a-model': 'Step 7: delivery', 'guides/microsoft-copilot-case-study': 'Step 7: delivery',
+  'briefings/trustworthy-ai': 'Step 7: delivery', 'guides/measuring-ai-success': 'Steps 7 and 8: delivery and portfolio',
+  'guides/scaling-ai-operating-model-portfolio-and-cost': 'Step 8: portfolio, with checkpoints 2 and 3',
+  'guides/smaller-organisations': 'Steps 1 to 6, scaled down',
+};
+if (STYLED) for (const [k, v] of Object.entries(ROUTE_STEP)) META[k].step = v;
 const ROUTES = [
   // A plain string is a group heading. The groups follow where an organisation is on the journey.
   'Just starting',
   ['We want a step-by-step route to follow', ['guides/putting-the-framework-into-action', 'guides/smaller-organisations'], 'briefings/strategy'],
   ['We are new to AI and need the vocabulary', ['guides/ai-foundations', GLOSS], 'briefings/strategy'],
   ['The board wants an AI plan', ['briefings/strategy', 'appA'], 'briefings/readiness'],
-  ['We want to see where AI could help each team or role', ['guides/ai-by-function-and-role', 'guides/finding-and-shortlisting-ai-use-cases'], 'briefings/strategy'],
+  ['We want to see where AI could help each team or role', ['guides/finding-and-shortlisting-ai-use-cases'], 'briefings/strategy'],
   ['We want to know where we stand today', ['briefings/readiness', 'guides/using-the-readiness-assessment'], 'briefings/strategy'],
   'Early or informal use',
   ['Staff use AI tools without a policy, or accountability is unclear', ['guides/governance-on-a-page', 'briefings/literacy'], 'guides/templates'],
   ['We buy or use AI that others built, such as Copilot or ChatGPT', ['guides/deploying-and-using-ai', 'guides/microsoft-copilot-case-study'], 'briefings/literacy'],
   ['We are worried about security or data leaving the organisation', ['guides/securing-ai-systems', 'guides/data-and-model-sovereignty'], 'briefings/governance'],
-  ['A regulation or deadline is coming', ['guides/uk-regulation-at-a-glance', 'briefings/regulation'], 'briefings/compliance'],
+  ['A regulation or deadline is coming', ['briefings/regulation'], 'briefings/compliance'],
   ['We have to choose between tools, approaches or models', ['guides/choosing-an-approach-and-a-model', 'guides/evaluating-ai-systems'], 'guides/scaling-ai-operating-model-portfolio-and-cost'],
   'Piloting',
   ['We are about to deliver a specific AI project', ['briefings/project-lifecycle', 'appB'], 'briefings/trustworthy-ai'],
@@ -109,13 +124,13 @@ const ROUTES = [
   ['We are scaling and need an operating model', ['guides/scaling-ai-operating-model-portfolio-and-cost', 'briefings/adoption-change-management'], 'briefings/governance'],
   ['We need assurance on systems that are already live', ['guides/evaluating-ai-systems', 'guides/securing-ai-systems'], 'guides/measuring-ai-success'],
   ['A live system has drifted, failed or caused an incident', ['guides/evaluating-ai-systems', 'guides/templates'], 'briefings/governance'],
-  ['We want to work towards ISO/IEC 42001', ['guides/framework-and-standards', 'briefings/compliance'], 'guides/templates'],
-  ['We supply or work with the UK public sector', ['appD', 'guides/uk-regulation-at-a-glance'], 'briefings/compliance'],
+  ['We want to work towards ISO/IEC 42001', ['briefings/compliance'], 'guides/templates'],
+  ['We supply or work with the UK public sector', ['appD', 'briefings/regulation'], 'briefings/compliance'],
 ];
 const TOOLS = [
   ['Build a strategy in six steps', 'appA'], ['See every activity to consider', 'appB'],
   ['Twelve draft templates', 'guides/templates'], ['Roles, RACI and escalation', 'guides/governance-on-a-page'],
-  ['Map to ISO/IEC 42001', 'guides/framework-and-standards'],
+  ['Map to ISO/IEC 42001', 'briefings/compliance'],
 ];
 
 if (REF) {
@@ -334,7 +349,7 @@ function build(pages, state) {
     <div class="bignum">${bignum}</div><div class="ch-no">${label}</div>
     <h1>${esc(title)}</h1>${sub ? `<div class="ch-sub">${esc(sub)}</div>` : ''}${lede ? `<p class="lede">${esc(lede)}</p>` : ''}
     ${meta ? `<div class="glance"><div class="loc">${locatorSvg(meta.hl)}</div>
-      <dl><dt>Use it to</dt><dd>${esc(meta.use)}</dd><dt>Do this next</dt><dd>${esc(meta.next)}</dd><dt>Pairs with</dt><dd>${meta.pairs.map(ref).join('<br>')}</dd></dl></div>` : ''}`;
+      <dl><dt>Use it to</dt><dd>${esc(meta.use)}</dd><dt>Do this next</dt><dd>${esc(meta.next)}</dd>${meta.step ? `<dt>On the route</dt><dd>${esc(meta.step)}</dd>` : ''}<dt>Pairs with</dt><dd>${meta.pairs.map(ref).join('<br>')}</dd></dl></div>` : ''}`;
 
   // Italic chapter names in the text become links to that chapter, with its page number at the first mention in each chapter.
   const anchorOf = {};
@@ -370,7 +385,7 @@ function build(pages, state) {
       const c = state.md[rel], i = numOf[rel];
       return `<section class="chapter${TIGHT.has(String(i)) ? ' tight' : ''}" id="c${i}" style="page:c${i}">${opener(`Chapter ${i}`, String(i).padStart(2, '0'), ttl(rel), c.sub, null, META[rel])}${inChapter(c.html)}<div class="prose">${xref(c.html, rel)}</div></section>${rel === 'guides/putting-the-framework-into-action' ? routeMapPages('route-map-handbook') : ''}`;
     }).join('\n');
-    const list = p.items.map((rel) => `<li><span>${numOf[rel]}</span>${esc(ttl(rel))}</li>`).join('');
+    const list = p.items.map((rel) => `${p.groups?.[rel] ? `<li class="grp">${esc(p.groups[rel])}</li>` : ''}<li><span>${numOf[rel]}</span>${esc(ttl(rel))}</li>`).join('');
     return `<section class="part bleed"><div class="pnum">${pn}</div><div class="pn">Part ${pn}</div><h1>${esc(p.name)}</h1><p>${esc(p.blurb)}</p><ul>${list}</ul></section>\n${chs}`;
   }).join('\n');
 
@@ -417,12 +432,8 @@ ${coverDark()}
   <p class="small license"><a href="https://creativecommons.org/licenses/by-nd/4.0/"><img src="${CCBY}" alt="Creative Commons Attribution-NoDerivatives 4.0 International License" style="height:8mm;vertical-align:middle;margin-right:2.5mm"></a> Licensed under <a href="https://creativecommons.org/licenses/by-nd/4.0/" style="color:inherit">CC BY-ND 4.0</a>.</p></section>
 <section class="front" style="page:front"><h2>Foreword</h2><div class="prose">${foreword}</div></section>
 <section class="front toc" style="page:front"><h2>Contents</h2>${toc}</section>
-<section class="front" style="page:front"><h2>How this book guides you</h2>
-  <p class="lede">${FRONT.guidesLede}</p>
-  <ol class="devices">${FRONT.devices.map(([h, t]) => `<li><b>${h}</b> ${t}</li>`).join('')}</ol>
-  </section>
-<section class="front" style="page:front"><h2>Map of the book</h2>
-  <p>${FRONT.frameworkPara}</p>
+<section class="front" style="page:front"><h2>How to use this book</h2>
+  <p>${FRONT.guidesLede}</p>
   <figure class="fig" style="margin:1mm 0"><div style="width:80%;margin:0 auto">${bookMapSvg((r) => numOf[r === 'glossary' ? GLOSS : r], true)}</div><figcaption><b>Map of the book.</b> Ch and Chs are chapter numbers, as on the contents page. The framework itself is Figure 1 (Chapter 1).</figcaption></figure>
   <div style="break-inside:avoid"><h3>Where to find the tools</h3>${tools}</div></section>
 <section class="front" style="page:front"><h2>Find your route</h2><p class="lede">${FRONT.routesLede}</p>${routes}</section>
@@ -525,13 +536,13 @@ body{font-size:9.6pt;line-height:1.45;color:#1d2125}
 .routes tr.rg{break-after:avoid}
 .routes tr.rg td{background:#f2f4f5;font-size:7.8pt;letter-spacing:.08em;text-transform:uppercase;font-weight:700;padding:1.4mm 2mm;border-bottom:none;width:auto}
 .glancefig svg{width:100%;max-height:158mm;display:block;margin:0 auto}
-.part{background:#1d2125;color:#fff;width:210mm;height:297mm;padding:84mm 22mm 0;position:relative;overflow:hidden;break-before:page}
+.part{background:#1d2125;color:#fff;width:210mm;height:297mm;padding:58mm 22mm 0;position:relative;overflow:hidden;break-before:page}
 .part .pnum{position:absolute;right:8mm;bottom:-34mm;font-size:420pt;font-weight:800;color:#ff5c35;line-height:1;letter-spacing:-.05em}
 .part .pn{color:#ff5c35;letter-spacing:.24em;text-transform:uppercase;font-weight:700;font-size:9.5pt;position:relative}
 .part h1{font-size:40pt;line-height:1.05;margin:4mm 0 0;letter-spacing:-.02em;max-width:130mm;position:relative}
 .part p{font-size:12.5pt;color:#c9cdd1;max-width:105mm;margin:8mm 0 8mm;position:relative}
 .part ul{list-style:none;padding:0;margin:0;font-size:10.5pt;position:relative;max-width:105mm}
-.part li{padding:2mm 0;border-top:.5pt solid #4a5056}.part li span{display:inline-block;width:8mm;color:#ff5c35;font-weight:800}
+.part li{padding:2mm 0;border-top:.5pt solid #4a5056}.part li.grp{border-top:none;padding:3mm 0 .5mm;font-size:8pt;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#ff5c35}.part li span{display:inline-block;width:8mm;color:#ff5c35;font-weight:800}
 .chapter .bignum{font-size:80pt;font-weight:800;color:#ff5c35;line-height:.8;letter-spacing:-.05em;margin:4mm 0 3mm}
 .chapter .ch-no{font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:9pt;color:#6b7278}
 .chapter h1{font-size:28pt;line-height:1.08;margin:2mm 0 2mm;letter-spacing:-.02em}

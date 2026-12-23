@@ -82,7 +82,7 @@ The taxonomies describe the threats, but they say little about how an organisati
 
 The **Guidelines for secure AI system development**, published by the NCSC with CISA and international partners in November 2023, are voluntary and follow the lifecycle in four parts: secure design, development, deployment, and operation and maintenance. The UK Department for Science, Innovation and Technology's **Code of Practice for the Cyber Security of AI** (January 2025) is also voluntary. It sets out 13 principles across the AI lifecycle and is positioned as an addendum to the Software Code of Practice.
 
-**ISO/IEC 27001** (information security management) and **ISO/IEC 42001** (AI management system) work differently. Both are management system standards, which means that they require the organisation to assess risk, apply controls and review them. AI security checks supply evidence for those controls, and the AI-specific risks belong in the same risk register as other information security risks (see *Framework and standards*).
+**ISO/IEC 27001** (information security management) and **ISO/IEC 42001** (AI management system) work differently. Both are management system standards, which means that they require the organisation to assess risk, apply controls and review them. AI security checks supply evidence for those controls, and the AI-specific risks belong in the same risk register as other information security risks (see *AI Compliance*, Section 3).
 
 Whether any of these apply to a given organisation is a legal and contractual question for a legal expert.
 

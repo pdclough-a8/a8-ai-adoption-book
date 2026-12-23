@@ -40,7 +40,7 @@ The term grew out of a decade of shared principles. Industry and civil-society g
 
 ### 2.2 The EU definition behind the three pillars
 
-The EU High-Level Expert Group's 2019 Ethics Guidelines for Trustworthy AI describe three components: lawful, ethical and robust, each necessary but not sufficient on its own. This book adapts that perspective into ethics, compliance and governance. Governance is not a synonym for robustness: technical and social robustness also depend on design, evaluation and operation. The *AI Compliance* chapter sets out the guidelines' seven requirements.
+The EU High-Level Expert Group's 2019 Ethics Guidelines for Trustworthy AI describe three components: lawful, ethical and robust, each necessary but not sufficient on its own. This book adapts that perspective into ethics, compliance and governance. Governance is not a synonym for robustness: technical and social robustness also depend on design, evaluation and operation. The *Trustworthy AI* chapter (Section 3.1) sets out the guidelines' seven requirements.
 
 ---
 

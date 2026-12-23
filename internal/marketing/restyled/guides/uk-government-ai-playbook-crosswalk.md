@@ -32,7 +32,7 @@ The comparison starts with the Playbook's ten principles, each of which maps to 
 | # | Playbook principle | In this guide | Status |
 |---|---|---|---|
 | 1 | You know what AI is and what its limitations are | *AI Foundations*: definitions, types, what makes AI hard to govern. Limitations are spread across chapters; there is no single list of generative AI limitations | Aligned |
-| 2 | You use AI lawfully, ethically and responsibly | *AI Regulation: EU & UK Focus*, *AI Compliance*, *AI Ethics* and *Responsible AI*; *Regulation at a glance for UK organisations* | Aligned |
+| 2 | You use AI lawfully, ethically and responsibly | *AI Regulation: EU & UK Focus*, *AI Compliance*, *AI Ethics* and *Responsible AI* | Aligned |
 | 3 | You know how to use AI securely | *Securing AI systems: the language and the checks*: AI-specific threats, security testing, red teaming and threat modelling; security checks in the *AI Project Lifecycle* chapter; security perspective in *AI Foundations*. No dedicated section on secure by design | Partly |
 | 4 | You have meaningful human control at the right stages | *AI Governance*, Section 3.5 (meaningful human review); the individual level of responsibility | Aligned |
 | 5 | You understand how to manage the full AI life cycle | *AI Project Lifecycle*: five stages from Initiate and Plan to Decommission, with sign-off gates | Aligned |
@@ -81,9 +81,9 @@ Beyond the principles, the Playbook is organised in four sections, running from 
 | Playbook topic | In this guide | Status |
 |---|---|---|
 | Ethics: six themes (see below) | *AI Ethics* and *Responsible AI*, and the EU High-Level Expert Group's seven requirements (*AI Compliance*) | Aligned |
-| Transparency, including labelling chatbot responses, and the Algorithmic Transparency Recording Standard (ATRS, the way UK public bodies publish details of their algorithmic tools) | Transparency in the *AI Ethics* chapter, the *AI Regulation: EU & UK Focus* chapter and *Deploying and using AI you did not build*; the ATRS is noted in *Regulation at a glance for UK organisations* and listed in Appendix E | Partly |
-| Legal considerations | *AI Regulation: EU & UK Focus*; *Regulation at a glance for UK organisations* | Aligned |
-| Data protection and privacy (early engagement with data protection officers, privacy by design, data minimisation) | *AI Regulation: EU & UK Focus*, Section 6; ICO toolkit; impact note template | Aligned |
+| Transparency, including labelling chatbot responses, and the Algorithmic Transparency Recording Standard (ATRS, the way UK public bodies publish details of their algorithmic tools) | Transparency in the *AI Ethics* chapter, the *AI Regulation: EU & UK Focus* chapter and *Deploying and using AI you did not build*; the ATRS is noted in *AI Regulation: EU & UK Focus* (Section 3.4) and listed in Appendix E | Partly |
+| Legal considerations | *AI Regulation: EU & UK Focus*, Section 1 | Aligned |
+| Data protection and privacy (early engagement with data protection officers, privacy by design, data minimisation) | *AI Regulation: EU & UK Focus*, Section 3.2; ICO toolkit; impact note template | Aligned |
 | Security (secure by design, AI-specific threats, testing, content filtering, validation) | *Securing AI systems: the language and the checks*; no dedicated section on secure by design | Partly |
 | Governance (assurance framework, review board, escalation, documented review processes) | *AI Governance*; the *Blueprint* (Appendix B); *Templates: draft AI management documents* (register, risk log, review note) | Aligned |
 
@@ -100,7 +100,7 @@ Within its section on using AI safely and responsibly, the Playbook sets out six
 | Contestability and redress | UK GDPR human intervention and contest rights (*AI Regulation: EU & UK Focus*); affected-person literacy. Not treated as a principle in its own right in the *AI Ethics* chapter | Partly |
 | Societal wellbeing and public good | Societal and environmental well-being, one of the EU High-Level Expert Group's seven requirements (*AI Compliance*); stakeholder engagement | Aligned |
 
-The Playbook's themes closely match the five cross-cutting principles in the UK government's 2023 white paper, which regulators apply (see *Regulation at a glance for UK organisations*), plus societal wellbeing.
+The Playbook's themes closely match the five cross-cutting principles in the UK government's 2023 white paper, which regulators apply (see *AI Regulation: EU & UK Focus*, Section 3.1), plus societal wellbeing.
 
 ## Named tools and references
 
@@ -108,7 +108,7 @@ The Playbook also points readers to specific tools and references. The table not
 
 | Named in the Playbook | Issued by | In this guide |
 |---|---|---|
-| [Algorithmic Transparency Recording Standard](https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub) | UK Government | Public-sector requirement; noted in *Regulation at a glance for UK organisations* and listed in Appendix E |
+| [Algorithmic Transparency Recording Standard](https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub) | UK Government | Public-sector requirement; noted in *AI Regulation: EU & UK Focus* (Section 3.4) and listed in Appendix E |
 | [Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework) | UK Government | Listed in Appendix E |
 | [Introduction to AI assurance](https://www.gov.uk/government/publications/introduction-to-ai-assurance) | DSIT | Listed in Appendix E |
 | Service Standard, Technology Code of Practice | UK Government | The Service Standard is referenced as a delivery lifecycle in the *AI Project Lifecycle* chapter |
@@ -117,7 +117,7 @@ The Playbook also points readers to specific tools and references. The table not
 
 ## Where the guide goes further
 
-The differences between the two run in both directions. The guide goes beyond the Playbook in the same ways that it goes beyond the standards: a scored readiness assessment, adoption and change management, literacy as a programme and the three levels of responsibility (see *Framework and standards*). It also offers **crosswalks to ISO/IEC 42001 and the NIST AI RMF**, with a route for smaller organisations, and **draft templates** for the records that an AI management system keeps.
+The differences between the two run in both directions. The guide goes beyond the Playbook in the same ways that it goes beyond the standards: a scored readiness assessment, adoption and change management, literacy as a programme and the three levels of responsibility (see *AI Compliance*, Section 8.3). It also offers **crosswalks to ISO/IEC 42001 and the NIST AI RMF**, with a route for smaller organisations, and **draft templates** for the records that an AI management system keeps.
 
 ## Where the Playbook goes further
 
@@ -127,4 +127,4 @@ Anyone working in or for a government department should take these from the Play
 
 ## Notes on this comparison
 
-Addressing any difference above in the framework would be a separate, deliberate step. *Framework and standards* compares the framework with ISO/IEC 42001 and the NIST AI RMF in the same way. Because the Playbook is a living document, read it directly rather than rely on this comparison alone, and check whether it has been updated since and whether DSIT's AI Management Essentials has been published.
+Addressing any difference above in the framework would be a separate, deliberate step. The *AI Compliance* chapter (Section 8) compares the framework with ISO/IEC 42001 and the NIST AI RMF in the same way. Because the Playbook is a living document, read it directly rather than rely on this comparison alone, and check whether it has been updated since and whether DSIT's AI Management Essentials has been published.

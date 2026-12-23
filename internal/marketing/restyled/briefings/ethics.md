@@ -160,7 +160,7 @@ The table summarises the difficulties that recur when ethics is put into practic
 
 ## 5. A sector illustration: AI ethics in health
 
-Health shows how the principles in Section 3 adapt to a high-stakes setting, and it connects to the discussion of medical devices in the *AI Regulation: EU & UK Focus* chapter, Section 7.2.
+Health shows how the principles in Section 3 adapt to a high-stakes setting, and it connects to the discussion of medical devices in the *AI Regulation: EU & UK Focus* chapter, Section 5.2.
 
 The **World Health Organization's "Ethics and governance of artificial intelligence for health"** (June 2021), the result of two years of consultation among 20 international experts, set out **six consensus principles** as the basis for AI regulation and governance in health:
 

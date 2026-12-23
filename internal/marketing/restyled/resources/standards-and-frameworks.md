@@ -18,7 +18,7 @@ updated: 2026-11-20
 
 ## How to use this directory
 
-The framework works alongside trusted external standards, not in place of them (see *Framework and standards*), so readers will often want to go to the sources themselves. This directory lists the main ones. Because standards and regulation change, check the current version at the source. Most ISO standards are sold by ISO and national standards bodies, although a small number are freely available.
+The framework works alongside trusted external standards, not in place of them (see *AI Compliance*, Section 2), so readers will often want to go to the sources themselves. This directory lists the main ones. Because standards and regulation change, check the current version at the source. Most ISO standards are sold by ISO and national standards bodies, although a small number are freely available.
 
 ## Management-system and risk standards
 
@@ -26,8 +26,8 @@ The formal standards come first, led by the AI management system standard that o
 
 | Source | Issued by | What it is | Certifiable? | In this guide |
 |---|---|---|---|---|
-| [ISO/IEC 42001](https://www.iso.org/home/insights-news/resources/iso-42001-explained-what-it-is.html) | ISO / IEC | The AI management system standard: requirements (clauses 4 to 10) and 38 reference controls (Annex A). Certification bodies include [BSI](https://www.bsigroup.com/en-US/products-and-services/standards/iso-42001-ai-management-system/) | Yes | AI Compliance; *Framework and standards* |
-| [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) | NIST (US) | A voluntary risk methodology built on four functions: Govern, Map, Measure, Manage. The [AI Resource Center](https://airc.nist.gov/) holds the Playbook and crosswalks | No | AI Compliance; *Framework and standards* |
+| [ISO/IEC 42001](https://www.iso.org/home/insights-news/resources/iso-42001-explained-what-it-is.html) | ISO / IEC | The AI management system standard: requirements (clauses 4 to 10) and 38 reference controls (Annex A). Certification bodies include [BSI](https://www.bsigroup.com/en-US/products-and-services/standards/iso-42001-ai-management-system/) | Yes | *AI Compliance* |
+| [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) | NIST (US) | A voluntary risk methodology built on four functions: Govern, Map, Measure, Manage. The [AI Resource Center](https://airc.nist.gov/) holds the Playbook and crosswalks | No | *AI Compliance* |
 | [ISO/IEC 22989](https://standards.iso.org/ittf/PubliclyAvailableStandards/) | ISO / IEC | AI concepts and terminology: a shared vocabulary. Free from ISO's Publicly Available Standards | No | *AI Foundations* |
 | [ISO/IEC 38507](https://www.iso.org/standard/56641.html) | ISO / IEC | Governance implications of the use of AI by organisations | No | AI Governance |
 | ISO/IEC 23894 and ISO/IEC 5338 | ISO / IEC | Guidance on AI risk management, and AI system life cycle processes. Find them in [ISO's AI standards family](https://www.iso.org/sectors/it-technologies/ai) | No | AI Compliance |

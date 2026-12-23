@@ -54,10 +54,10 @@ A framework developed through practice may reflect only the situations its autho
 
 | Comparison | What was done | Where to see it |
 |---|---|---|
-| **ISO/IEC 42001** | Crosswalk by clause and by Annex A control (Annex A is the standard's list of controls); the documented information and activities that the standard expects, checked against the framework, for full and smaller organisations | *Framework and standards* |
-| **NIST AI RMF** | Mapping to the four functions (Govern, Map, Measure, Manage) | *Framework and standards* |
+| **ISO/IEC 42001** | Crosswalk by clause and by Annex A control (Annex A is the standard's list of controls); the documented information and activities that the standard expects, checked against the framework, for full and smaller organisations | *AI Compliance* |
+| **NIST AI RMF** | Mapping to the four functions (Govern, Map, Measure, Manage) | *AI Compliance* |
 | **UK Government AI Playbook** | The ten principles, four sections and six ethical themes compared; differences reported | *Crosswalk: AI Playbook for the UK Government* |
-| **EU AI Act, UK law and regulators** | Regulation chapters; a one-page view of what applies to a UK organisation | *Regulation at a glance for UK organisations* |
+| **EU AI Act, UK law and regulators** | Regulation chapters; a one-page view of what applies to a UK organisation | *AI Regulation: EU & UK Focus* |
 | **Professional body of knowledge** | The knowledge areas of a professional AI governance certification compared against the framework | Internal completeness check |
 | **All of the above together** | A single heatmap of coverage across 22 themes, with an explanation of how it was derived | Not reproduced in this book |
 | **The AI Readiness Assessment** | Pillars, maturity levels and failure modes aligned to the assessment, as the single source of truth | *AI Readiness*; *Using the readiness assessment in practice* |
@@ -71,7 +71,7 @@ The comparisons found real gaps, which we closed, and some differences, which we
 | ISO/IEC 42001 | Missing: a documented scope and context, an AI policy set by top management, the Statement of Applicability (the record of which controls apply, and why), measuring the management system, a route for raising concerns, document control, competence records | Added to the chapters, the *Blueprint* (Appendix B) and the checklist; draft templates written; a route to ISO readiness for smaller organisations (*AI Adoption for Smaller Organisations*) |
 | Professional body of knowledge | Thin: deploying and using AI you did not build, AI fundamentals, practical risk tools, roles such as importers and distributors, other laws that apply | Guides added on *AI Foundations* and *Deploying and using AI you did not build*; additions to the *AI Governance* chapter, *AI Project Lifecycle* and *AI Regulation: EU & UK Focus* |
 | UK Government AI Playbook | Differences in AI security detail, user research and public-sector procurement | Reported in the crosswalk (Appendix D); security and user research later got chapters of their own (*Securing AI systems: the language and the checks*, *Human-centred AI adoption*), and procurement was deliberately left out |
-| UK clarity | The framework read as if EU rules bound everyone | A UK-specific scan table of what applies, what applies only with an EU connection, and what is a benchmark (*Regulation at a glance for UK organisations*) |
+| UK clarity | The framework read as if EU rules bound everyone | A UK-specific scan table of what applies, what applies only with an EU connection, and what is a benchmark (*AI Regulation: EU & UK Focus*, Section 1.2) |
 | Ownership | Activities had no clear owner or approver | *Governance on a page* and typical owners and approvers on every Blueprint activity |
 | Readiness Assessment | Older pillar names and maturity labels | The guide matches the assessment, with a test that fails if they drift |
 
