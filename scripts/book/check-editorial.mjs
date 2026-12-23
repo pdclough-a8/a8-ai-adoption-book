@@ -56,7 +56,7 @@ excludes('briefings/regulation', /every chatbot and every piece|MHRA classifies 
 contains('briefings/compliance', /points 2 to 8 generally use the Annex VI internal-control/, 'Retain Article 43 distinction');
 excludes('briefings/project-lifecycle', /DPIA\) at minimum|assessment wherever personal data is used/, 'DPIA screening is risk-based');
 contains('guides/human-centred-ai-adoption', /not a calibrated probability/, 'Do not equate LLM confidence and truth');
-contains('guides/data-and-model-sovereignty', /working comparison for author verification/, 'Retain pending product verification');
+contains('guides/data-and-model-sovereignty', /an illustration only/, 'Keep the vendor table labelled as illustrative');
 contains('guides/framework-and-standards', /not an independent assessment of completeness/, 'A crosswalk is not certification evidence');
 contains('guides/measuring-ai-success', /pseudonymous interaction identifiers/, 'Keep privacy safeguards for evaluation');
 excludes('guides/measuring-ai-success', /\*\*Level 2: a causal analysis/, 'Regression alone does not establish cause');

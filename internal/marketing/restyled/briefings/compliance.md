@@ -14,6 +14,8 @@ updated: 2026-11-18
 
 ---
 
+> **Legal content.** This chapter summarises law and guidance as at December 2026, for general information. It is not legal advice and it does not decide whether a law applies to your organisation. Check the primary sources and take legal advice before you rely on it (see the notice at the front of the book).
+
 **Where to start.** If you are new to AI compliance, begin with an inventory and an acceptable-use policy (Sections 7.2 and 7.6). If you already use AI, add risk classification and supplier checks (Sections 7.2 and 7.5). If your programme is established, go to traceability (Section 7.3), ISO/IEC 42001 (Section 4) and NIST (Section 5).
 
 ## 1. Purpose and scope
@@ -22,7 +24,7 @@ This chapter covers the lawful pillar of Responsible AI, where one distinction i
 
 It starts with what AI compliance is and the concepts that recur across every framework. It then covers the two main voluntary standards (ISO/IEC 42001 and the NIST AI Risk Management Framework), conformity assessment and CE marking for high-risk AI under the EU AI Act, and the building blocks of an internal programme. It ends with the links to existing compliance functions such as data protection, information security and model risk, and with professional certification for the people doing this work.
 
-In practice, the first steps are to keep an inventory of AI in use, classify each system by risk, check whether a data protection impact assessment (DPIA) is needed where personal data is involved, and review suppliers. A DPIA is required where processing is likely to result in a high risk to people, and the ICO's guidance on AI expects most uses of AI that involve personal data to meet that test (Information Commissioner's Office, n.d.). The rest of this chapter explains the law and standards behind those steps and how to build them into a programme.
+In practice, the first steps are to keep an inventory of AI in use, classify each system by risk, check whether a data protection impact assessment (DPIA) is needed where personal data is involved, and review suppliers. A DPIA is required where processing is likely to result in a high risk to people. The ICO's guidance on AI suggests that many uses of AI that involve personal data will meet that test, so each use needs to be screened (Information Commissioner's Office, n.d.). The rest of this chapter explains the law and standards behind those steps and how to build them into a programme.
 
 **Caveat:** this practice area moves fast. Standards are being revised, notified-body capacity is scaling, and "what auditors expect" is settling.
 
@@ -191,7 +193,7 @@ The structure is the one the *AI Governance* chapter (Section 3.2) sets out: a *
 ### 7.2 Inventory and risk classification
 Compliance starts with knowing what AI the organisation has, which means a live **AI inventory** covering internally built systems, procured and vendor AI, and AI embedded inside other software that the organisation buys. This last category is very commonly missed.
 
-Next comes a **methodology for classifying risk** that maps each system against the EU AI Act's four tiers. They are the most detailed public taxonomy available and so the most rigorous framework to benchmark against, even for UK-only deployments. Every system then needs a written **classification rationale**, including systems classified as *not* high-risk, because regulators and auditors will ask why, not just what.
+Next comes a **methodology for classifying risk** that maps each system against the EU AI Act's four tiers. They are a detailed public taxonomy and a useful benchmark, even for UK-only deployments, but they are a legal classification for EU purposes and not a measure of how rigorous your own risk assessment is. Every system then needs a written **classification rationale**, including systems classified as *not* high-risk, because regulators and auditors will ask why, not just what.
 
 ### 7.3 Documentation
 Documentation is what turns the programme into evidence that can be shown to an auditor or regulator. A working programme typically keeps:

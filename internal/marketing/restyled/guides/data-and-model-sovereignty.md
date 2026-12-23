@@ -13,6 +13,8 @@ updated: 2026-11-18
 
 ---
 
+> **Legal content.** This chapter summarises law and guidance as at December 2026, for general information. It is not legal advice and it does not decide whether a law applies to your organisation. Check the primary sources and take legal advice before you rely on it (see the notice at the front of the book).
+
 **Where to start.** If you are just starting, begin with the three-tier table and the account-tier table in the section *Match the tool to the data*. Use only organisational accounts, and ask the vendor the questions in *Questions to ask vendors* before you buy.
 
 Organisations adopting AI tools are often told that their data stays "in the UK" or "in the EU", and that this settles the question. It does not, because where data is stored is only one of the things that decide whose law can reach it and who controls the model that processes it. Written for a UK organisation using commercial AI services, this guide takes the data protection duties in the *AI Regulation: EU & UK Focus* chapter down to the level of individual tools. It separates three ideas that vendors tend to blur, sets out the UK legal frame for personal data sent abroad, and gives a practical way to match each tool to the data it may handle. Vendor statements are dated and will change, so re-check them before relying on them.
@@ -67,18 +69,20 @@ Personal accounts fall under consumer terms, which is why they should not be use
 
 ## How common tools differ
 
-The same model can be processed in a different place depending on how it is bought. The table is a **working comparison for author verification**, recording claims reported as of September 2026. Row-specific primary sources and contract terms have not yet been confirmed in this review. Do not treat its suitability labels as approvals or use it for procurement until each row has a dated source, the applicable service tier and confirmation for the organisation's tenant. The questions in the next section remain the basis for that check.
+The same model can be processed in a different place depending on how it is bought. The table below is **an illustration only**. It shows the kind of differences to look for, based on claims reported as of September 2026, and it will date quickly. It is not a recommendation, an approval or a basis for procurement. Residency terms vary by service tier, model, region and contract, so build your own version for the tools you use: take each row's position from the vendor's current documentation for your tier, record the date, and confirm it for your tenant. The questions in the next section are the basis for that check.
 
-| Tool or tier | Residency position (as of September 2026) | Suitability |
+| Tool or tier | Residency position (as of September 2026, illustrative) | Where to check |
 |---|---|---|
-| Azure OpenAI | Standard processes in the chosen region; Data Zone stays within the US, EU or APAC zone; Global can process in any region. Block Global deployments with Azure Policy | Best fit for personal data, with a DPIA |
-| Microsoft Copilot with OpenAI models | UK in-country processing announced for the end of 2026; confirm status for your tenant | Good, once the Anthropic and flex-routing settings (which can send processing outside the region at busy times) are reviewed |
-| Claude Team or Enterprise (first party) | Data stored in the US; processing may be routed to other regions; no UK or EU option | Internal confidential data with a DPIA; not for personal data with residency needs |
-| Claude through AWS Bedrock or Google Vertex | EU-scoped regional processing; UK-only pinning not documented; separate contract with the cloud provider | Viable where EU processing satisfies the requirement |
-| Claude in Microsoft Foundry | Global or US Data Zone only; Anthropic is the independent processor, not Microsoft | Not for residency-sensitive data |
-| ChatGPT Enterprise or API | UK residency at rest; in-region inference offered for Europe, not the UK; Business tier has no residency | Acceptable with caveats recorded in the DPIA |
-| Gemini (Workspace or Vertex) | Workspace data regions offer US or Europe; on Vertex, UK in-country support depends on model version | Depends on model and edition |
-| Databricks Genie | Partner-powered AI is on by default; disabling it uses Databricks-hosted models; cross-geo processing is on by default outside the US and EU, which appears to include the UK | Good, if geo and partner settings are set deliberately |
+| Azure OpenAI | Standard processes in the chosen region; Data Zone stays within the US, EU or APAC zone; Global can process in any region. Block Global deployments with Azure Policy | [Microsoft Trust Center](https://www.microsoft.com/trust-center) |
+| Microsoft Copilot with OpenAI models | UK in-country processing announced for the end of 2026; confirm status for your tenant. Settings such as Anthropic models and flex routing can send processing outside the region at busy times | [Microsoft Trust Center](https://www.microsoft.com/trust-center) |
+| Claude Team or Enterprise (first party) | Data stored in the US; processing may be routed to other regions; no UK or EU option | [Anthropic Trust Center](https://trust.anthropic.com) |
+| Claude through AWS Bedrock or Google Vertex | EU-scoped regional processing; UK-only pinning not documented; separate contract with the cloud provider | [AWS Bedrock data protection](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html); [Google Cloud data residency](https://cloud.google.com/terms/data-residency) |
+| Claude in Microsoft Foundry | Global or US Data Zone only; Anthropic is the independent processor, not Microsoft | [Microsoft Trust Center](https://www.microsoft.com/trust-center) |
+| ChatGPT Enterprise or API | UK residency at rest; in-region inference offered for Europe, not the UK; Business tier has no residency | [OpenAI enterprise privacy](https://openai.com/enterprise-privacy/) |
+| Gemini (Workspace or Vertex) | Workspace data regions offer US or Europe; on Vertex, UK in-country support depends on model version | [Google Cloud data residency](https://cloud.google.com/terms/data-residency) |
+| Databricks Genie | Partner-powered AI is on by default; disabling it uses Databricks-hosted models; cross-geo processing is on by default outside the US and EU, which appears to include the UK | [Databricks Trust Center](https://www.databricks.com/trust) |
+
+The links go to each vendor's top-level trust or documentation page, so find the page for your tier and region from there. Whether a tool is suitable for your data is a decision for your own assessment against the data-tier table above, and not something this table decides.
 
 Three cautions apply. First, one model can be governed differently on each surface: the same Claude model falls under different processor arrangements in a direct subscription, in Microsoft Foundry and inside Microsoft Copilot. In Copilot, as of September 2026, Anthropic acts as a Microsoft subprocessor but is excluded from the EU Data Boundary (Microsoft's commitment to keep EU customer data within the EU). A setting for Copilot in Word, Excel and PowerPoint was on by default for UK tenants created after 25 March 2026. Second, Copilot's "flex routing" can send inference outside the EU Data Boundary during capacity peaks, regardless of the model chosen. Third, several of these points come from consultancy articles rather than vendor terms, so verify contract-critical ones with the vendor.
 

@@ -14,6 +14,8 @@ updated: 2026-11-18
 
 ---
 
+> **Legal content.** This chapter summarises law and guidance as at December 2026, for general information. It is not legal advice and it does not decide whether a law applies to your organisation. Check the primary sources and take legal advice before you rely on it (see the notice at the front of the book).
+
 **Where to start.** New to AI? Read Sections 2.2, 3, 4.1 and 8 first. Go to Sections 4.3 and 6 when you have a high-risk system or a system that uses personal data.
 
 ## 1. Purpose and scope
@@ -44,7 +46,7 @@ The first is **risk-based regulation**: tiering AI systems by the severity of po
 
 Most regimes also distinguish **provider from deployer**. The provider is the organisation that builds a system and places it on the market, and it carries the heaviest documentation and conformity obligations. The deployer is the organisation that uses it, and its obligations are lighter but real: human oversight, monitoring, and use within stated parameters.
 
-Jurisdiction is usually **extraterritorial, or market-based**. Like the GDPR's "targeting" test, most AI statutes apply according to where a system's output is used or who it affects, not just where the developer is based. This is why the EU AI Act can bind a UK-only company whose system's outputs reach EU users.
+Jurisdiction is usually **extraterritorial, or market-based**. Like the GDPR's "targeting" test, most AI statutes apply according to where a system's output is used or who it affects, not just where the developer is based. This is why the EU AI Act may apply to a UK-only company whose system's outputs are used in the EU. Whether it does depends on the organisation's role and the system's intended use, so treat it as a question to confirm.
 
 Two further kinds of obligation recur. **Transparency and disclosure obligations** are duties to tell people they are interacting with AI, or that content is AI-generated, whether or not the system is high-risk. **Conformity assessment** is the formal process, by self-assessment or independent third-party review, of checking and evidencing that a system meets the applicable legal requirements before it is placed on the market. Section 4.3 touches on it, and the *AI Compliance* chapter, Section 6, covers the mechanics, including self-assessment versus review by a notified body (an independent organisation approved to carry out such checks) and CE marking (the mark that shows a product meets EU requirements).
 
@@ -132,7 +134,7 @@ Systems outside the high-risk category may still have Article 4 literacy duties 
 If you only buy and use tools, your duties are mainly the deployer duties (see 4.6) and the AI literacy duty.
 
 ### 4.5 General-purpose AI (GPAI) models
-If you are a provider of a foundation or GPAI model, or fine-tune one, separate obligations apply from August 2025, covering technical documentation, a copyright policy and training-content summaries. Models presenting "systemic risk" carry extra obligations.
+If you are a provider of a foundation or GPAI model, separate obligations apply from August 2025, and fine-tuning or modifying a model may in some circumstances make you a provider (this depends on the extent of the change and the guidance in force, so take advice), covering technical documentation, a copyright policy and training-content summaries. Models presenting "systemic risk" carry extra obligations.
 
 ### 4.6 Obligations by role: providers, deployers, importers and distributors
 
@@ -159,7 +161,7 @@ With no AI-specific licensing regime, compliance in the UK means mapping your AI
 1. **UK GDPR / Data Protection Act 2018 / Data (Use and Access) Act 2025** (see Section 6)
 2. **Sector regulator expectations** relevant to your industry (Section 7)
 3. **General consumer protection, equality, and employment law**, because AI-driven decisions affecting consumers or employees can trigger discrimination, unfair contract terms, or consumer protection liability even with no AI-specific rule in play
-4. **EU AI Act extraterritorial reach**, if outputs affect people in the EU or the system is placed on the EU market
+4. **EU AI Act reach beyond the EU**, which may apply if outputs are used in the EU or the system is placed on the EU market (to be confirmed for your role and system)
 
 ---
 

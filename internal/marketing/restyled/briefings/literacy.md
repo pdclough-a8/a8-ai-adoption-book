@@ -158,7 +158,7 @@ The table summarises the challenges that recur, with a practical step for each.
 ## 6. Practical checklist
 
 
-1. **Confirm your Article 4 exposure** - if you provide or deploy AI systems with any EU nexus, this is a binding obligation, not a voluntary best practice (see the *AI Regulation: EU & UK Focus* chapter, Section 4.2).
+1. **Confirm your Article 4 exposure** - if you provide or deploy AI systems and may be within the scope of the EU AI Act, this may be a binding obligation rather than voluntary best practice; confirm whether it applies to your role and systems (see the *AI Regulation: EU & UK Focus* chapter, Section 4.2).
 2. **Divide your training into tiers by role** - general/baseline, role-specific, deep technical, and affected-person literacy are different programmes, not one course delivered to everyone.
 3. **Keep the compliance approach proportionate** - the Commission has been explicit that no specific format, certification, or test is mandated; proportionality to role and context is the standard.
 4. **Publish an acceptable-use policy** - a clear, simple statement of what can and can't go into AI tools is one of the highest-value, lowest-cost literacy interventions available.

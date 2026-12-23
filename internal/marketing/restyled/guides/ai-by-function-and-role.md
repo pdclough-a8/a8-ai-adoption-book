@@ -46,7 +46,7 @@ The table gives a few examples for each function, the route that usually fits, a
 
 | Function | Tasks AI can assist | Usual route | Watch for |
 |---|---|---|---|
-| **HR and people** | Draft job descriptions and policies; answer employee questions from the handbook; summarise survey comments; plan learning content | Adopt or Enable | Recruitment, monitoring and performance evaluation are high-risk uses under the EU AI Act; personnel records are red-tier data, the most sensitive tier of regulated or personal data (*Regulation*; *Data and model sovereignty*) |
+| **HR and people** | Draft job descriptions and policies; answer employee questions from the handbook; summarise survey comments; plan learning content | Adopt or Enable | Some recruitment, monitoring and performance-evaluation uses may be high-risk under the EU AI Act, depending on purpose and scope; personnel records are red-tier data, the most sensitive tier of regulated or personal data (*Regulation*; *Data and model sovereignty*) |
 | **Finance** | Summarise variances and commentary; reconcile and flag anomalies; forecast cash and demand; draft board and investor papers | Enable or Build | Wrong numbers stated confidently; audit trail for anything that reaches reporting |
 | **Legal** | Compare contracts with a playbook; summarise long documents; draft and review clauses; track obligations | Adopt or Build | Confidentiality and privilege; professional duties remain with the lawyer; fabricated citations |
 | **Marketing and sales** | Draft and adapt copy; personalise messages; summarise accounts and calls; score and route leads | Adopt or Enable | Brand and claims accuracy; consent and personal data; disclosure of AI-generated content |

@@ -156,7 +156,7 @@ Three further practices check that the lifecycle is working, rather than assumin
 
 ### 4.3 The legal basis: EU AI Act Article 9
 
-Under the EU AI Act, risk management is not purely best practice. Article 9 makes a "risk management system" binding for high-risk AI systems, to be established, implemented, documented and maintained across the system's lifecycle. Here the voluntary practices in this chapter meet binding law: an internal risk management framework is the evidence base for Article 9 compliance for any in-scope high-risk system.
+Under the EU AI Act, risk management is not purely best practice. Article 9 makes a "risk management system" binding for high-risk AI systems, to be established, implemented, documented and maintained across the system's lifecycle. Here the voluntary practices in this chapter meet binding law: an internal risk management framework can serve as the evidence base for Article 9, which applies only to systems that are high-risk under the Act and in scope for your role.
 
 ### 4.4 Risk appetite and risk registers
 
@@ -219,7 +219,7 @@ Adapt each item to the organisation's size, sector and structures.
 5. **Adopt the three-lines model** (or your organisation's existing equivalent) so first-line teams, second-line governance, and third-line audit each have a clear, distinct role.
 5a. **Extend existing structures rather than building parallel AI-specific ones** - algorithmic review, risk appetite statements, impact assessments, and change management should extend what exists, not become new AI-only equivalents.
 5b. **Apply the three-part meaningful-human-review test** (actively checks, has real authority to override, weighs up other factors) to every human-oversight control, and periodically test the review process against a deliberately poor recommendation to confirm it would be caught.
-6. **Align with Article 9** if you have any EU AI Act exposure - treat your internal risk management framework as the evidence base for that legal requirement, not a separate exercise.
+6. **Consider Article 9** if you provide a system that may be high-risk under the EU AI Act - if it applies, your internal risk management framework can be the evidence base for that requirement, not a separate exercise.
 7. **Choose your standards mix** - ISO 38507 for board-level framing, ISO 23894 for the risk process itself, ISO 42001 if you want the certifiable management system (see the *AI Compliance* chapter, Section 4).
 8. **Review continuously** - risk management is a lifecycle activity; include monitoring and re-assessment triggers rather than treating sign-off as a one-time event.
 9. **Measure governance by its outcomes** - the time from idea to decision, uses approved, changed or stopped, and incidents found before harm - and not by counting meetings or documents.

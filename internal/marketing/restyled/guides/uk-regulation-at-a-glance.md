@@ -13,6 +13,8 @@ updated: 2026-11-18
 
 ---
 
+> **Legal content.** This chapter summarises law and guidance as at December 2026, for general information. It is not legal advice and it does not decide whether a law applies to your organisation. Check the primary sources and take legal advice before you rely on it (see the notice at the front of the book).
+
 **Where to start.** New to AI? Start with the quick-reference table, then read Section 5, Practical steps.
 
 ## The short answer
@@ -63,7 +65,7 @@ A UK organisation that uses or builds AI is already subject to existing law, wit
 
 ## 2. What applies only if you have an EU connection
 
-Because the EU AI Act can apply outside the EU's borders, being based in the UK does not by itself put a system outside it. To see whether the Act is likely to apply to a system, ask three questions of each:
+Because the EU AI Act can apply outside the EU's borders, being based in the UK does not by itself put a system outside it. The three questions below are a first screen only. They suggest whether the Act may apply to a system, and a legal adviser should confirm the answer. Ask them of each system:
 
 1. Do you **place the system on the EU market**, for example by selling or supplying it to customers in the EU?
 2. Does the system's **output affect people in the EU**, or is it **used in the EU**?
@@ -108,7 +110,7 @@ Much of this guide is written with EU law in view, so a UK-only organisation sho
 Putting this together, a UK organisation can work through six steps.
 
 1. Record, for each AI system, whether it has an EU connection (Section 2).
-2. Complete a DPIA wherever processing personal data is likely to result in a high risk to people, which is often the case with AI. This applies to every UK organisation.
+2. Complete a DPIA wherever processing personal data is likely to result in a high risk to people, which is often the case with AI. Whether a DPIA is needed depends on the processing, so screen each use; the duty applies to any UK organisation whose processing meets the test.
 3. Check your sector regulator's and professional body's current guidance.
 4. Review AI-assisted decisions about people for discrimination risk.
 5. Adopt the EU tiers and Article 4 as benchmarks if you do not have an EU connection, so you are ready if that changes.

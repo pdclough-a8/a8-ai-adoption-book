@@ -127,7 +127,7 @@ Internal audit (9.2) need not mean a separate function either: an annual check b
 4. Agree 3-5 AI principles with whoever leads the organisation, and actually use them as a check before launch.
 5. Name one accountable owner - a real person, not "the team." (See *Governance on a page* for how the roles combine in a small organisation.)
 6. Run every new AI use case through the EU AI Act's four risk tiers, in writing, even informally. If you are UK-only with no EU connection this is a benchmark, not a legal duty (see *Regulation at a glance for UK organisations*).
-7. Carry out a DPIA for any use of personal data that is likely to result in a high risk to people, as AI uses often are - this is a legal obligation, not a nice-to-have, regardless of organisation size.
+7. Screen each use of personal data for high risk to people, as AI uses often are. Where the processing is likely to result in a high risk, a DPIA is a legal obligation whatever the size of the organisation.
 8. Pilot small, check in at two weeks then monthly, and keep the risk log current.
 9. Revisit Section 6 each time you consider a new AI use case - you usually reach the trigger to scale up without noticing it.
 
@@ -192,7 +192,7 @@ The approach is easiest to see in practice. The four examples below are fictiona
 **Form of AI:** Enable, a chatbot feature from its existing customer system, with a plan to review whether a bespoke build is ever justified.
 
 **First 90 days:**
-1. Complete the risk-tier check and the DPIA, because tenants' personal data is involved.
+1. Complete the risk-tier check and screen for a DPIA. The assistant handles tenants' personal data and may meet vulnerable people in urgent situations, so a DPIA is likely to be needed, and this use deserves stronger controls than a simple route suggests.
 2. Write principles that include a clear route to a person at any point.
 3. Test with staff from the contact centre, then with a small group of tenants.
 4. Set the two-week and monthly checks, tracking complaints and hand-offs.
