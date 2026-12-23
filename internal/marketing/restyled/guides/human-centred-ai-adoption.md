@@ -117,7 +117,6 @@ Taken together, the studies suggest four practical steps. Consult the people who
 
 ## Checklist
 
-This checklist prompts judgement and improves the chances of successful adoption, but does not guarantee it.
 
 - Have we watched people do the work, not only asked them about it?
 - Have we spoken to users, recipients, maintainers and the people who are affected but do not use it?

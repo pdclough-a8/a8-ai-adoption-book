@@ -71,7 +71,7 @@ This book adds a practical method for connecting those concerns to strategy, use
 
 Each chapter stands alone, so readers can start wherever their question lies, and the "Find your route" page at the front suggests where. Readers new to AI may prefer to begin with *AI Foundations*, the next chapter, which sets out the vocabulary the rest of the guide uses. Readers who already run AI systems can go straight to the row for their situation in the table above or on the "Find your route" page, because *AI Foundations* is useful but not a prerequisite.
 
-Wherever you start, treat the checklists, blueprint and templates as prompts for judgement rather than a scorecard: working through them improves the chances of successful AI adoption but does not guarantee it. For a single list of actions, Appendix B, the *Blueprint*, sets out what to consider for the organisation and for a project. A shorter companion book, *A Practitioner's Guide to AI Adoption*, summarises the whole framework in one standalone text with its own checklist.
+Wherever you start, treat the checklists, assessments and templates in this handbook as support for informed judgement. Adapt them to your circumstances, the risks involved and any obligations that apply. Completing a checklist is not evidence of successful adoption or of legal compliance, and this note is not repeated in each chapter. For a single list of actions, Appendix B, the *Blueprint*, sets out what to consider for the organisation and for a project. A shorter companion book, *A Practitioner's Guide to AI Adoption*, summarises the whole framework in one standalone text with its own checklist.
 
 ---
 

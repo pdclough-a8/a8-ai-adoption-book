@@ -33,7 +33,7 @@ Five principles run through every stage:
 
 ## Typical volumes and timeline
 
-The number of ideas falls sharply as they are merged, screened and scored, as Figure 3 shows. There are 60 to 150 raw ideas, then 40 to 80 after merging duplicates, 20 to 30 after screening and a shortlist of 8 to 12 from scoring.
+The number of ideas falls sharply as they are merged, screened and scored, as Figure {{FIG:use-case-process-flow}} shows. There are 60 to 150 raw ideas, then 40 to 80 after merging duplicates, 20 to 30 after screening and a shortlist of 8 to 12 from scoring.
 
 The process takes about three weeks, scaled to the size of the organisation. Week 1 covers framing, launching the intake form and starting interviews and document review. Workshops run in week 2, while the form closes, and week 3 is for consolidating, screening and handing over to prioritisation.
 
@@ -124,7 +124,7 @@ Two further sources add to these. The first is **embedded AI**: reviewing contra
 
 Output: raw ideas, each with its source.
 
-### Suggested workshop agenda (about 2.5 hours)
+### Suggested workshop agenda (about 2 hours 40 minutes)
 
 This agenda suits one function, and it puts silent idea writing before discussion so that the loudest voices do not set the list.
 

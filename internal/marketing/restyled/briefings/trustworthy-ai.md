@@ -149,7 +149,6 @@ Trustworthiness is maintained, not achieved once. The Operate & Monitor activiti
 
 ## 7. Practical checklist
 
-This checklist improves your chances of building systems that people can reasonably rely on, but it does not guarantee that outcome; each item prompts judgement.
 
 1. **Treat trustworthiness as a system property** - assess it system by system through the project lifecycle, rather than assuming that organisational maturity guarantees it.
 2. **Choose and name your characteristics** - use NIST's seven as the base, and add human oversight and societal and environmental well-being if you work from them alone.

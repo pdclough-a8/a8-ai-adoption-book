@@ -99,7 +99,8 @@ The Act does not apply all at once but in phases, and the timetable has already 
 |---|---|
 | 2 Feb 2025 | Prohibited-practice bans; mandatory AI literacy obligations |
 | 2 Aug 2025 | General-purpose AI (GPAI) model obligations; governance bodies established |
-| **2 Aug 2026** | General application of the Act, including Article 50 transparency duties within their defined scope and exceptions; each Member State must establish at least one AI regulatory sandbox |
+| **2 Aug 2026** | General application of the Act, including Article 50 transparency duties within their defined scope and exceptions |
+| **2 Aug 2027** (deferred from 2 Aug 2026) | Each Member State must have at least one national AI regulatory sandbox operational |
 | **2 Dec 2026** | Article 50(2) marking deadline for systems placed on the market before 2 Aug 2026; additional prohibition concerning AI-generated non-consensual intimate content and child sexual abuse material takes effect |
 | **2 Dec 2027** (deferred from 2 Aug 2026) | High-risk obligations for stand-alone, use-based systems under Annex III (covering hiring, credit scoring, education, and critical infrastructure) become applicable |
 | **2 Aug 2028** (deferred from 2 Aug 2027) | High-risk AI embedded in already-regulated products under Annex I (e.g. medical devices, machinery, toys) becomes applicable |
@@ -228,7 +229,7 @@ Underlying professional obligations (confidentiality, competence, duty to the co
 
 ## 8. Practical compliance checklist
 
-The chapter's main points come together in seven actions. This checklist prompts judgement and improves the chances of successful adoption but does not guarantee compliance.
+The chapter's main points come together in seven actions.
 
 1. **Inventory and classify** every AI system you develop, procure or deploy, including embedded AI in third-party software, against the EU AI Act tiers, with the rationale in writing (see the *AI Compliance* chapter checklist). A UK-only organisation should classify too if it has any EU market exposure or EU user impact.
 2. **Map to data protection**: identify personal-data processing and significant automated decisions. Screen for a DPIA, complete or refresh it where required, and distinguish UK Articles 22A-22D from EU Article 22.

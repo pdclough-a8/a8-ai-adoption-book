@@ -84,7 +84,7 @@ Three cautions apply. First, one model can be governed differently on each surfa
 
 ## Questions to ask vendors
 
-Because so much depends on the tier, the model and the configuration, the answers have to come from the vendor, in terms specific enough to rely on. The questions below prompt judgement and improve the chances of successful adoption, but do not guarantee it.
+Because so much depends on the tier, the model and the configuration, the answers have to come from the vendor, in terms specific enough to rely on.
 
 - Which tier is being bought, and which terms apply to that tier?
 - Does residency cover storage, processing or both, and for which services and models?

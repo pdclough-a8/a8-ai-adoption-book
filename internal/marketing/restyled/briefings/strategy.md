@@ -132,7 +132,6 @@ Time savings need particular care because they are often self-reported, and self
 
 ## 4. Practical checklist
 
-Each item prompts judgement and improves the chances of successful adoption but does not guarantee it.
 
 1. **Link to existing strategy** - write the AI strategy as an extension of, not a replacement for, the organisation's existing mission/business strategy.
 2. **Build a prioritised use-case portfolio** - score candidate use cases on both value and feasibility using the matrix in Section 3.1a, and be explicit about what is deliberately excluded for now.

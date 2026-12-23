@@ -128,7 +128,7 @@ Three cautions apply to all of them. First, several of the scores are produced b
 
 ## An example evaluation plan
 
-The outline below brings the guide together into a single record for each system, which can sit in its evidence pack. It prompts judgement and improves the chances of successful adoption, but does not guarantee it.
+The outline below brings the guide together into a single record for each system, which can sit in its evidence pack.
 
 | Item | Record |
 |---|---|

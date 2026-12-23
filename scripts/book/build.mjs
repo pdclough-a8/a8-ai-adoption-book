@@ -172,6 +172,9 @@ let figN = 0, frameworkFig = 0, FIGS = {}, SECS = [];
 const TIGHT = new Set();
 // Chapters that discuss the framework box by box repeat the diagram so the reader need not turn back.
 const REPEAT_FIG = new Set();
+const FIGKEY = {};
+const figureK = (m, svg, title) => { const k = (m.match(/\/images\/([\w-]+)\./) || [])[1]; const h = figure(svg, title); if (k) FIGKEY[k] = figN; return h; };
+const resolveFigKeys = (html) => html.replace(/\{\{FIG(PAGE)?:([a-z][\w-]*)\}\}/g, (_, pg, k) => { if (!FIGKEY[k]) throw new Error('Unknown figure key: ' + k); return pg ? `{{FIGPAGE:${FIGKEY[k]}}}` : String(FIGKEY[k]); });
 const figure = (svg, title) => { figN++; return `<figure class="fig" id="fig${figN}">${svg}<figcaption><b>Figure ${figN}.</b> ${title}</figcaption></figure>`; };
 function loadMd(rel) {
   const raw = STYLED ? read(`internal/marketing/restyled/${rel}.md`) : read(`content/${rel}.md`);
@@ -196,13 +199,13 @@ function loadMd(rel) {
       const f = figure(REF ? `<div style="width:82%;margin:0 auto">${frameworkSvgRef(FREFS)}</div>` : frameworkSvgRef(null), 'The AI Adoption Framework'); frameworkFig = figN; return f;
     })
     .replace(/<p>\s*<img[^>]*framework-levels\.png[^>]*>\s*<\/p>/g, () => figure(levelsSvg(), 'Three levels of responsibility'))
-    .replace(/<p>\s*<img src="\/images\/use-case-process-flow\.png" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figure(useCaseFlowSvg(), alt))
-    .replace(/<p>\s*<img src="\/images\/modern-ai\.svg" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figure(modernAiSvg(), alt))
-    .replace(/<p>\s*<img src="\/images\/ai-data-hierarchy\.svg" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figure(aiDataHierarchySvg(), alt))
-    .replace(/<p>\s*<img src="\/images\/uk-rules-decision-tree\.png" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figure(ukRulesTreeSvg(), alt))
-    .replace(/<p>\s*<img src="\/images\/(readiness-assessment-process\.svg)" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, f, alt) => figure(`<img class="tall" src="${GIMG(f)}" alt="">`, alt))
-    .replace(/<p>\s*<img src="\/images\/(delivery-[a-z-]+\.svg)" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, f, alt) => figure(`<img${/loop|scorecard|short|operating-model/.test(f) && !/journey/.test(f) ? '' : ' class="tall"'}${/journey-new/.test(f) ? ' style="width:76%"' : /operating-model/.test(f) ? ' style="width:80%"' : ''} src="${IMG(f)}" alt="${DELIVERY_ALT[f]}">`, alt))
-    .replace(/<p>\s*<img src="\/images\/(strategy-[a-z-]+\.png)" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, f, alt) => figure(`<img src="${GIMG(f)}" alt="">`, alt))
+    .replace(/<p>\s*<img src="\/images\/use-case-process-flow\.png" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figureK(_, useCaseFlowSvg(), alt))
+    .replace(/<p>\s*<img src="\/images\/modern-ai\.svg" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figureK(_, modernAiSvg(), alt))
+    .replace(/<p>\s*<img src="\/images\/ai-data-hierarchy\.svg" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figureK(_, aiDataHierarchySvg(), alt))
+    .replace(/<p>\s*<img src="\/images\/uk-rules-decision-tree\.png" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, alt) => figureK(_, ukRulesTreeSvg(), alt))
+    .replace(/<p>\s*<img src="\/images\/(readiness-assessment-process\.svg)" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, f, alt) => figureK(_, `<img class="tall" src="${GIMG(f)}" alt="">`, alt))
+    .replace(/<p>\s*<img src="\/images\/(delivery-[a-z-]+\.svg)" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, f, alt) => figureK(_, `<img${/loop|scorecard|short|operating-model/.test(f) && !/journey/.test(f) ? '' : ' class="tall"'}${/journey-new/.test(f) ? ' style="width:76%"' : /operating-model/.test(f) ? ' style="width:80%"' : ''} src="${IMG(f)}" alt="${DELIVERY_ALT[f]}">`, alt))
+    .replace(/<p>\s*<img src="\/images\/(strategy-[a-z-]+\.png)" alt="([^"]*)"[^>]*>\s*<\/p>/g, (_, f, alt) => figureK(_, `<img src="${GIMG(f)}" alt="">`, alt))
     .replace(/<a href="(?!https?:|mailto:)[^"]*">([\s\S]*?)<\/a>/g, '$1')
     .replace(/<li>([\s\S]*?)<\/li>/g, (li) => {
       const urls = [...li.matchAll(/<a href="(https?:\/\/[^"]+)">/g)].map((m) => m[1]).filter((u, i, all) => all.indexOf(u) === i);
@@ -308,7 +311,7 @@ ${guideDivider(PARTS_G[0])}
 <section class="chapter"><div class="prose">${callouts(body)}</div></section>
 ${routeMapPages()}
 ${guideBack()}</body></html>`;
-  return html.replace(/Figure (\d+) \(page \{\{FIGPAGE:\d+\}\}\)/g, '<a class="xr" href="#fig$1">Figure $1</a>').replace(/\{\{FIGPAGE:(\d+)\}\}/g, (_, n) => FIGS[n] || '');
+  return resolveFigKeys(html).replace(/Figure (\d+) \(page \{\{FIGPAGE:\d+\}\}\)/g, '<a class="xr" href="#fig$1">Figure $1</a>').replace(/\{\{FIGPAGE:(\d+)\}\}/g, (_, n) => FIGS[n] || '');
 }
 
 function build(pages, state) {
@@ -410,7 +413,7 @@ ${coverDark()}
   <p>${FRONT.aboutBody2}</p>
   <div class="note plain"><b>Guidance only, not legal advice.</b> This guide is an informational overview and does not offer legal advice. Anything relating to regulation, including how a law applies to your organisation or system, is guidance that must be confirmed and approved by a legal expert before you rely on it. Regulation, standards, products and adoption data change quickly, so treat the content as a snapshot as of 2026 and check primary sources before relying on anything time-sensitive.</div>
   <p class="small"><b>Use of AI.</b> AI tools assisted with design, drafting, editing and build. This editorial revision is a draft awaiting the author's approval; source checks do not replace author or specialist review.</p>
-  <p class="small">Published by Analytics8. Edition: October 2026. Some chapters are still being reviewed and may change.</p>
+  <p class="small">Published by Analytics8. Edition: ${EDITION}. Some chapters are still being reviewed and may change.</p>
   <p class="small license"><a href="https://creativecommons.org/licenses/by-nd/4.0/"><img src="${CCBY}" alt="Creative Commons Attribution-NoDerivatives 4.0 International License" style="height:8mm;vertical-align:middle;margin-right:2.5mm"></a> Licensed under <a href="https://creativecommons.org/licenses/by-nd/4.0/" style="color:inherit">CC BY-ND 4.0</a>.</p></section>
 <section class="front" style="page:front"><h2>Foreword</h2><div class="prose">${foreword}</div></section>
 <section class="front toc" style="page:front"><h2>Contents</h2>${toc}</section>
@@ -431,7 +434,7 @@ ${indexSection}
   <p>Analytics8 helps organisations turn AI ambition into responsible, working capability. Six engagements, one for each part of the framework:</p>
   <ul><li>AI Readiness Assessment</li><li>AI Strategy and Roadmap</li><li>AI Literacy Programme</li><li>AI Adoption and Change Management</li><li>Responsible AI: Governance, Compliance and Ethics</li><li>AI Project Delivery: Trustworthy AI by Design</li></ul>
   <div class="cta">analytics8.co.uk</div></section></body></html>`;
-  return html.replace(/Figure (\d+) \(page \{\{FIGPAGE:\d+\}\}\)/g, '<a class="xr" href="#fig$1">Figure $1</a>').replace(/\{\{FIGPAGE:(\d+)\}\}/g, (_, n) => FIGS[n] || '');
+  return resolveFigKeys(html).replace(/Figure (\d+) \(page \{\{FIGPAGE:\d+\}\}\)/g, '<a class="xr" href="#fig$1">Figure $1</a>').replace(/\{\{FIGPAGE:(\d+)\}\}/g, (_, n) => FIGS[n] || '');
 }
 
 // ---- covers -------------------------------------------------------------------------------

@@ -47,7 +47,7 @@ Which standard fits depends on what the organisation needs it for.
 | You are mature and global | Both: NIST AI RMF to structure risk thinking, ISO/IEC 42001 as the certifiable management system around it |
 | You are a smaller organisation starting out | Neither at first: use *AI Adoption for Smaller Organisations*, and revisit when clients or regulators ask |
 
-Whichever standard is chosen, the AI Readiness Assessment shows whether the prerequisites a management system needs (data, governance, people, process) are in place, and so informs the choice and the effort. It prompts judgement and improves the chances of successful adoption but does not guarantee it.
+Whichever standard is chosen, the AI Readiness Assessment shows whether the prerequisites a management system needs (data, governance, people, process) are in place, and so informs the choice and the effort.
 
 ## Using the framework to implement ISO/IEC 42001
 

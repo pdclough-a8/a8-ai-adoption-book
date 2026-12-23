@@ -107,7 +107,7 @@ In the readiness assessment itself, this perspective corresponds to the Governan
 
 ## 7. Practical checklist
 
-The checklist below is a set of prompts for judgement. Working through it improves the chances of a successful Responsible AI programme but does not guarantee one.
+The checklist below is a set of prompts for judgement.
 
 1. **Adopt an explicit three-pillar structure** (ethics / compliance / governance) rather than treating "Responsible AI" as a vague aspiration - assign clear ownership to each pillar.
 2. **Turn principles into requirements** - use the checklist in the *AI Ethics* chapter for principles, the ethics review process and transparency documents, then break each principle into goals and requirements as Microsoft and Google do (Section 4).

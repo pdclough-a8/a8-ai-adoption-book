@@ -20,7 +20,7 @@ updated: 2026-11-20
 
 AI changes faster than a book can. Any list of tools or model names in this guide would be out of date within months, so the chapters avoid relying on them. This appendix does two things instead. It sets out the trends that matter for adoption as of 2026, in terms of what each one means for an organisation. It also gives a way to stay in touch with those trends after this edition has dated.
 
-The trends are a reading of the public sources listed at the end, not a forecast. Where a row rests on a published finding, the source column says so. Where it reflects the author's judgement, it says that too. Treat the table as a prompt for judgement. Working through it improves the chances of spotting a change early, but it does not guarantee that you will.
+The trends are a reading of the public sources listed at the end, not a forecast. Where a row rests on a published finding, the source column says so. Where it reflects the author's judgement, it says that too. Treat the table as a prompt for judgement.
 
 ## Trends to watch as of 2026
 

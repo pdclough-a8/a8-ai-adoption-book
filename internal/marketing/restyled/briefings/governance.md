@@ -210,7 +210,7 @@ Beyond ISO/IEC 42001 and the NIST AI Risk Management Framework (AI RMF), both co
 
 ## 6. Practical checklist
 
-This checklist prompts judgement; it improves the chances of successful AI adoption but does not guarantee it. Adapt each item to the organisation's size, sector and structures.
+Adapt each item to the organisation's size, sector and structures.
 
 1. **Establish accountable ownership** - a named executive and a cross-functional AI working group, not an informal or purely technical arrangement.
 2. **Build (or extend) a risk taxonomy** covering performance, bias, safety, security, privacy, explainability, third-party, reputational, and legal risk - not just technical performance.

@@ -183,7 +183,7 @@ Harmonised standards matter because, once published and cited in the Official Jo
 
 ## 7. Building an internal AI compliance programme
 
-Standards and conformity routes describe what has to be shown; an internal programme is what produces it. Whichever framework an organisation bases its programme on, a working programme generally needs the components below. They prompt judgement: building them improves the chances of successful adoption but does not guarantee it.
+Standards and conformity routes describe what has to be shown; an internal programme is what produces it. Whichever framework an organisation bases its programme on, a working programme generally needs the components below.
 
 ### 7.1 Governance structure
 The structure is the one the *AI Governance* chapter (Section 3.2) sets out: a **named accountable owner** for AI risk, as ISO 42001's ownership requirements and sector regulators both expect. It also needs a cross-functional **AI working group** (sometimes called a steering or governance committee), because AI risk does not sit neatly in one existing function. Finally, it needs clear **escalation paths** to senior management or the board for high-risk systems.
@@ -275,7 +275,7 @@ The AIGP sits alongside the IAPP's privacy credentials (CIPP/E, CIPM, etc.). Giv
 
 ## 10. Practical compliance checklist
 
-This checklist prompts judgement; it improves the chances of successful adoption but does not guarantee it. Adapt each item to the organisation's context.
+Adapt each item to the organisation's context.
 
 1. **Inventory** all AI systems (built, procured, embedded) and assign an accountable owner for each.
 2. **Classify risk** against the EU AI Act's four tiers, in writing, even for UK-only or non-EU systems - it is the most detailed public benchmark available.

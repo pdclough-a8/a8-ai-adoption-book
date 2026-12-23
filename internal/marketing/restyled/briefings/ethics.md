@@ -177,7 +177,7 @@ These principles map closely onto the taxonomy in Section 3.3. Autonomy, transpa
 
 ## 6. Practical checklist
 
-The checklist below is a set of prompts for judgement. Working through it improves the chances of ethical AI adoption but does not guarantee it.
+The checklist below is a set of prompts for judgement.
 
 1. **Separate ethics from compliance and governance formally** - give ethics its own review process asking "is this right," not merely folding it into a legal sign-off (Section 4.1).
 2. **Adopt an explicit five-or-more-principle framework** - the Floridi/Cowls synthesis is a well-evidenced, broadly convergent starting point if you don't already have one. Its principles are beneficence (do good), non-maleficence (avoid harm), autonomy (respect choice), justice (fair sharing of benefits and burdens) and explicability (explainable and accountable).

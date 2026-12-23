@@ -19,7 +19,7 @@ updated: 2026-11-18
 
 The *AI Readiness* chapter explains what the Analytics8 AI Readiness Assessment measures: eight pillars on a five-level scale, plus a risk view across twelve failure modes (common ways that AI initiatives go wrong). This guide covers how to run it, alone or with a facilitator, from the first conversation with a sponsor to a plan whose progress can be tracked.
 
-An assessment improves your chances of adopting AI well but does not guarantee it, because the scores prompt judgement rather than deliver verdicts. The value lies in the conversation that the scores start and in what you then do about it.
+The scores prompt judgement rather than deliver verdicts. The value lies in the conversation that the scores start and in what you then do about it.
 
 ## Where the assessment sits
 
@@ -37,7 +37,7 @@ The cycle exists because readiness and strategy depend on each other. A gap can 
 
 ## Seven stages of a run
 
-A run itself moves through seven stages, from agreeing the context with a sponsor to tracking the actions that follow. Figure 13 shows what goes into and comes out of each stage, and the three loops back for refinement.
+A run itself moves through seven stages, from agreeing the context with a sponsor to tracking the actions that follow. Figure {{FIG:readiness-assessment-process}} shows what goes into and comes out of each stage, and the three loops back for refinement.
 
 ![The assessment process: seven stages from framing to repeating, with the inputs and outputs of each, and three loops back for refinement.](/images/readiness-assessment-process.svg)
 

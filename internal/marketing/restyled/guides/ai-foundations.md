@@ -181,10 +181,10 @@ Each step up asks more of the layers beneath. An assistant that summarises a rep
 
 ## 7. Common misconceptions
 
-There are many [popular misconceptions](https://bipartisanpolicy.org/explainer/ai-facts-and-myths/) about AI that can cause poor decisions. Here are some ways that AI is misunderstod:
+There are many [popular misconceptions](https://bipartisanpolicy.org/explainer/ai-facts-and-myths/) about AI that can cause poor decisions. Here are some ways that AI is misunderstood:
 
 
-- **#1 AI is a new phenomenon** - AI has a long history dating back to the 1950s with underlying technologies going back even further. AI is not new, but modern AI is an advancement unlike no other.  
+- **#1 AI is a new phenomenon** - AI has a long history dating back to the 1950s with underlying technologies going back even further. AI is not new, but modern AI is an advancement unlike any before it.  
 
 - **#2 AI is clearly defined and understood** - AI has gone through various stages of evolution and can be viewed from different perspectives. Subjectiveness, AI Washing and the AI Effect also make defining AI challenging. The notion of AI is contested. 
 
@@ -204,7 +204,7 @@ There are many [popular misconceptions](https://bipartisanpolicy.org/explainer/a
 
 - **#10 AI always saves people time** - although AI can automate many tasks and save time, people need to be taught how to use the tools effectively. Often checking the output of AI for personal productivity can require a lot of effort and impact on time savings. Personal productivity gain does not equal enterprise productivity gain. 
 
-- **#11 AI excels at all tasks** - although modern models are highly capable and can be used for a range of tasks, selecting the right model for the right problem is an art. Also, not all problems require an AI solution. Don’t use a sledgehammer to crack a nut!  
+- **#11 AI excels at all tasks** - although modern models are highly capable and can be used for a range of tasks, selecting the right model for the right problem takes judgement. Also, not all problems require an AI solution, and a simpler method is often the better choice.  
 
 
 ## 8. The A8 AI Navigator

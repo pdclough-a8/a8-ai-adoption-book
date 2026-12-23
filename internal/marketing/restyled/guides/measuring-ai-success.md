@@ -228,7 +228,7 @@ The model gives teams a common structure, links technical quality to business re
 - Self-reported benefits tend to be too high. Confirm them against a baseline, a control group or measured task times. In the UK government's Copilot trials, staff reported saving 26 minutes a day on average, and HM Revenue & Customs adjusted its own figure down by about 20% for survey bias (Government Digital Service, 2025; HM Revenue & Customs, 2026).
 - Generative output varies between runs. Use fixed test sets, repeat the runs and report ranges and not single scores.
 - Decide in advance where each measure is scored. For RAG, score retrieval and answer quality under information quality, and speed, availability and the interface under system quality, and record the decision to avoid disputes later.
-- The model organises the evidence and does not replace the evals. Completing it improves the chances of a sound decision but does not guarantee one.
+- The model organises the evidence and does not replace the evals.
 
 ## References
 

@@ -157,7 +157,6 @@ The table summarises the challenges that recur, with a practical step for each.
 
 ## 6. Practical checklist
 
-Each item prompts judgement and improves the chances of successful adoption but does not guarantee it.
 
 1. **Confirm your Article 4 exposure** - if you provide or deploy AI systems with any EU nexus, this is a binding obligation, not a voluntary best practice (see the *AI Regulation: EU & UK Focus* chapter, Section 4.2).
 2. **Divide your training into tiers by role** - general/baseline, role-specific, deep technical, and affected-person literacy are different programmes, not one course delivered to everyone.

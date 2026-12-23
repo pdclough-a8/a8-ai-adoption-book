@@ -139,7 +139,6 @@ An assessment can also be a sensitive subject. People may feel that a low score 
 
 ## 7. Practical checklist
 
-Each item prompts judgement and improves the chances of successful adoption but does not guarantee it.
 
 1. **Assess before committing** - run a readiness assessment before finalising an AI strategy's roadmap and sequencing, rather than after pilots have already stalled.
 2. **Cover all the pillars** - not just the technical ones. Strategy, data, technology, people, governance, process and portfolio all determine whether AI reaches production.

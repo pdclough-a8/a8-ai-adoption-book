@@ -155,7 +155,7 @@ const CH = { 1: '1', 5: '5', 6: '10', 7: '12', 8: '13', 9: '17', 10: '18', 11: '
 const chLink = (v) => v.split('-').map((n) => `<a href="#c${n}">${n}</a>`).join('-');
 const forHandbook = (svg) => svg
   .replace(/\((\d+(?:, \d+)*)\)/g, (_, l) => `(Ch ${l.split(', ').map((n) => CH[n]).map(chLink).join(', ')})`)
-  .replace('Section 13)', 'Chapter 15)').replace('are guide sections', 'are Handbook chapters').replace('Numbers in brackets are guide<', 'Numbers in brackets are Handbook<').replace('>sections. Not every<', '>chapters. Not every<').replace('Section 12 covers every stop', 'Chapters 25 to 30 cover every stop');
+  .replace('Section 13)', 'Chapter 34)').replace('are guide sections', 'are Handbook chapters').replace('Numbers in brackets are guide<', 'Numbers in brackets are Handbook<').replace('>sections. Not every<', '>chapters. Not every<').replace('Section 12 covers every stop', 'Chapters 25 to 30 cover every stop');
 writeFileSync(resolve(dir, 'route-map-handbook-1.svg'), forHandbook(p1));
 writeFileSync(resolve(dir, 'route-map-handbook-2.svg'), forHandbook(p2));
 const html = `<!doctype html><meta charset="utf-8"><style>@page{size:210mm 297mm;margin:0}html,body{margin:0}.pg{width:210mm;height:297mm;break-after:page;overflow:hidden}.pg svg{width:210mm;height:297mm;display:block}</style><div class="pg">${p1}</div><div class="pg">${p2}</div>`;

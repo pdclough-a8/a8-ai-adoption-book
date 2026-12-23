@@ -121,7 +121,7 @@ The rule from the start of this chapter still holds: one named owner and one app
 
 ## 7. Putting it into practice
 
-A page of roles helps only if it stays accurate as people and systems change. These steps prompt judgement and improve the chances of good governance but do not guarantee it.
+A page of roles helps only if it stays accurate as people and systems change.
 
 - Write the owner and approver on every document (see the document control block in *Templates: draft AI management documents*).
 - Publish the roles and the escalation route where people will see them.

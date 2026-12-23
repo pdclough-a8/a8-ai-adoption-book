@@ -74,7 +74,7 @@ Behind this vocabulary sit four taxonomies that list AI threats. They overlap an
 
 The OWASP Top 10 for LLM Applications 2025 lists ten risks, numbered LLM01 to LLM10 (this is an OWASP risk list): LLM01 prompt injection, LLM02 sensitive information disclosure, LLM03 supply chain, LLM04 data and model poisoning, LLM05 improper output handling, LLM06 excessive agency, LLM07 system prompt leakage, LLM08 vector and embedding weaknesses, LLM09 misinformation and LLM10 unbounded consumption. Every term in the language table above maps to one of these or to the older machine learning attacks in the NIST taxonomy.
 
-Agents act across systems rather than only answering, and they have a list of their own. The OWASP GenAI Security Project published a Top 10 for Agentic Applications (version 2026, December 2025) with identifiers ASI01 to ASI10 (a second OWASP risk list, for agents). Secondary summaries list agent goal hijack, tool misuse, identity and privilege abuse, agentic supply chain, unexpected code execution, memory and context poisoning, insecure inter-agent communication, cascading failures, human-agent trust exploitation and rogue agents. The exact titles should be checked in the primary document. The list extends the LLM Top 10 and, like it, is voluntary.
+Agents act across systems rather than only answering, and they have a list of their own. The OWASP GenAI Security Project published a Top 10 for Agentic Applications (version 2026, December 2025) with identifiers ASI01 to ASI10 (a second OWASP risk list, for agents). The ten risks are summarised as agent goal hijack, tool misuse, identity and privilege abuse, agentic supply chain, unexpected code execution, memory and context poisoning, insecure inter-agent communication, cascading failures, human-agent trust exploitation and rogue agents. The wording of the titles is paraphrased here, so use the published OWASP document for the exact names. The list extends the LLM Top 10 and, like it, is voluntary.
 
 ## Guidance and standards
 
@@ -88,7 +88,7 @@ Whether any of these apply to a given organisation is a legal and contractual qu
 
 ## The checks
 
-Knowing the threats and the sources is only useful if someone checks the system against them, at the right moment. Each check below suits a particular stage and owner. The list prompts judgement and improves the chances of successful adoption, but it does not guarantee it.
+Knowing the threats and the sources is only useful if someone checks the system against them, at the right moment. Each check below suits a particular stage and owner.
 
 | Check | What it is | Who | When |
 |---|---|---|---|
@@ -145,7 +145,7 @@ The higher the level of autonomy that an agent has, as set out in *AI Foundation
 
 ## A short checklist
 
-The questions below draw the guide together for anyone reviewing an AI system before or after release. The checklist prompts judgement and improves the chances of successful adoption; it does not guarantee it.
+The questions below draw the guide together for anyone reviewing an AI system before or after release.
 
 - Is there a threat model that covers inputs, data, tools and agents?
 - Has someone mapped the system to the OWASP LLM Top 10 and recorded the result?

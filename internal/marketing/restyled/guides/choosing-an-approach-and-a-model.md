@@ -70,7 +70,7 @@ Cultural popularity and the publisher are not criteria: Microsoft (2026) says th
 
 ## A shortlist process
 
-The gates and criteria say what to look for; a shortlist process puts them in order so that the choice is based on evidence. The process has four steps, which prompt judgement and improve the chances of a sound choice but do not guarantee one. Appendix G (card 6) explains how to compare two options fairly on the same tasks.
+The gates and criteria say what to look for; a shortlist process puts them in order so that the choice is based on evidence. The process has four steps. Appendix G (card 6) explains how to compare two options fairly on the same tasks.
 
 1. **Apply the gates.** Remove every model that fails one. Record why, so the decision can be defended later.
 2. **Create a manageable shortlist.** Two or three candidates may be enough initially; broaden it if none meets the requirements or if important options are missing.
@@ -121,7 +121,6 @@ Choosing a model is not a one-time decision. Models are updated and retired, and
 
 ## A short checklist
 
-These prompts help judgement and improve the chances of a sound choice, but they do not guarantee one.
 
 - Have you tried a rule, a process change or classic machine learning before reaching for a generative model?
 - Is the problem one of knowledge (retrieval), behaviour (fine-tuning), or neither (prompting)?

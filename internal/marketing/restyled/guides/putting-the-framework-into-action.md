@@ -27,7 +27,7 @@ Three points shape how to read it. The route is an example and not a rule, becau
 
 ### Setting the foundations (steps 1 to 6)
 
-The route starts with accountability, because every later step needs someone who can decide. **Step 1** is to name an accountable executive and set up an AI working group with a short written remit (see *AI Governance* and *Governance on a page*). The executive does not need to understand the technology. They need the authority to say yes, no or not yet.
+The route starts with accountability, because every later step needs someone who can decide. **Step 1** is to name an accountable executive and set up an AI working group with a short written remit (see *AI Governance* and *Governance on a page*). The executive does not need to be a technical specialist, but must understand the capabilities, limitations and material risks of a proposed use well enough to make informed decisions, and must have the authority to say yes, no or not yet.
 
 **Step 2** is to find out what AI is already in use and to set the rules for it. This comes early because staff often use AI tools before any strategy exists, so the risk is present from the start. The outputs are an AI inventory, which lists the systems in use or planned, including AI features in software the organisation already owns; an acceptable-use policy; and a short set of principles (see *AI Compliance*, *Responsible AI* and *Templates: draft AI management documents*).
 
@@ -124,4 +124,4 @@ At checkpoint 1 the working group finds no record of the data protection screeni
 11. Review the portfolio at least quarterly, and hold checkpoint 3 (step 8).
 12. Re-assess readiness every 6 to 12 months, and review the direction at least annually.
 
-Treat the list as a prompt for judgement and not as a scorecard. Working through it improves the chances of adopting AI well, but does not guarantee success.
+Treat the list as a prompt for judgement and not as a scorecard.

@@ -121,7 +121,7 @@ What does this look like when it is done well? McCarthy Holdings' 2026 rollout o
 
 ## 6. Practical checklist
 
-The checklist below is a set of prompts for judgement. Working through it improves the chances of successful adoption but does not guarantee it.
+The checklist below is a set of prompts for judgement.
 
 1. **Choose a structure for AI delivery deliberately** (centre of excellence, embedded, or hub-and-spoke) and document why - don't let it default to wherever the first AI hire happened to sit.
 2. **Name an owner for the handoff to the business** - the step from a working AI system to changed business behaviour - separately from whoever owns the technical build.

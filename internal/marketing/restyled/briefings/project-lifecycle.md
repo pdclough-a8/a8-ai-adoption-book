@@ -77,7 +77,7 @@ The mix differs by system, and three shapes are common:
 - **A pilot built by a technical team and then turned into a product.** A pilot is evidence that something can work and not a product: it commonly lacks the security work, testing, monitoring and support that a live service needs. Treat the move to production as a decision with its own gate. Plan who will rebuild or harden what, since this usually involves teams that took no part in the pilot (see *Scaling AI: operating model, portfolio and cost*, on what pilots leave behind).
 - **A system that is bought, embedded or assembled from a hosted model.** There may be no training at all. What is released is prompts, retrieval data and configuration, and the supplier's own release cycle sits outside the organisation's control. The organisation's part is configuration, evaluation, integration and operation.
 
-Figure 16 (page {{FIGPAGE:16}}) in *Scaling AI: operating model, portfolio and cost* relates these working lifecycles, the groups that own them, the gates and the hand-offs to the five stages.
+Figure {{FIG:delivery-lifecycle-full}} (page {{FIGPAGE:delivery-lifecycle-full}}) in *Scaling AI: operating model, portfolio and cost* relates these working lifecycles, the groups that own them, the gates and the hand-offs to the five stages.
 
 ### 2.5 Types of AI project and aligning the lifecycles
 
@@ -98,7 +98,7 @@ This matters for responsible AI. A pilot is a lighter piece of work, but it is n
 
 **Responsible AI work, by stage of production**
 
-The exploratory pilot column is the minimum. The next two columns add to it and do not replace it. The items come from the activities in Section 3 and from the fast path in Section 3.8, scaled to the stage. They are a starting point to be scaled to the risk tier, and they are not legal advice. Completing them improves the chances of a responsible outcome but does not guarantee one.
+The exploratory pilot column is the minimum. The next two columns add to it and do not replace it. The items come from the activities in Section 3 and from the fast path in Section 3.8, scaled to the stage. They are a starting point to be scaled to the risk tier, and they are not legal advice.
 
 | Area | Exploratory pilot (minimum) | Added for a pilot with users | Added for a production service |
 |---|---|---|---|
@@ -233,13 +233,13 @@ The hand-offs are where the table is most useful, so it helps to name them and t
 | Model update in operation | The new version, re-run evaluations, a note on what changed | Re-approval in proportion to the change |
 | Retirement | A plan that treats the model and the system separately | The model is marked retired in the registry and the system is shut down and archived |
 
-Six of the seven hand-offs in Table 3 are marked on Figure 16 (page {{FIGPAGE:16}}), in the same order. Pilot to product is a decision at the production gate and has no lane of its own in Figure 16.
+Six of the seven hand-offs in Table 3 are marked on Figure {{FIG:delivery-lifecycle-full}} (page {{FIGPAGE:delivery-lifecycle-full}}), in the same order. Pilot to product is a decision at the production gate and has no lane of its own in Figure 16.
 
 **Who runs the model in production?** This is a choice, and the right answer differs by organisation. Three arrangements are common. In the first, a machine learning engineering team, with the infrastructure provided by IT operations, owns models in production, including monitoring, retraining and rollback. In the second, the IT operations or service team runs the model like any other service and escalates to data science when its behaviour is wrong, which needs model-aware runbooks and skills. In the third, the team that built the system also runs it, which suits a small organisation. Where a model registry is in use, a change of a model version's status (for example from staging to production, or to archived) is a practical hand-off point. It is a recorded event that can carry the approvals as evidence. Whichever arrangement is chosen, three things need a named owner: the model's behaviour (quality and drift), the application, and the infrastructure. The incident route should also say who can roll a model back.
 
 **Building the matrix with the teams.** Table 2 is a starting point and not a substitute for asking the people involved. A practical method is a working session built around the lifecycle. Set out the stages. Ask each team to add the tasks it normally carries out and the documents it produces at each one, and to note what it needs from other teams. Three things then become visible: overlaps (two teams doing the same task), gaps (a task nobody owns) and sequencing problems (a team that needs an input before another team produces it). Give each hand-off that emerges a named owner on both sides. Teams with an established process, such as a software team with its standard way of building and releasing, can record that process against the stages and leave it unchanged.
 
-These tables improve the chance that nothing falls between teams but do not guarantee it. They are prompts for deciding and recording who does what, and the record should be reviewed when the team or the system changes.
+They are prompts for deciding and recording who does what, and the record should be reviewed when the team or the system changes.
 
 ### 3.8 A fast path for early pilots
 
@@ -300,7 +300,7 @@ Across well-run AI delivery, decision rights at each gate tend to follow a **bro
 
 The final gate widens again, but to an *operational* cluster (security, assurance, change management, delivery) rather than a strategic one, since going live is a multi-disciplinary readiness question. Designing gates this way, rather than applying uniform committee sign-off, tends to avoid both over-wide technical gates early and a single-owner gate right before go-live.
 
-The gates in Figure 16 (page {{FIGPAGE:16}}) follow this pattern. G1, confirm scope and risk tier, is decided by a broad group. G2, accept the model and design, is decided by one accountable technical owner. G3, approve release, is decided by an operational cluster. G4 is the periodic review that decides whether to continue, change or stop. *Scaling AI: operating model, portfolio and cost* assigns that review to a steering group. G1, G3 and G4 match the three accountability gates in Figure 8 (page {{FIGPAGE:8}}) of *Writing the AI strategy document*: confirm scope and risk tier, approve release, and review periodically. G2 is the mid-project acceptance gate described in this section.
+The gates in Figure {{FIG:delivery-lifecycle-full}} (page {{FIGPAGE:delivery-lifecycle-full}}) follow this pattern. G1, confirm scope and risk tier, is decided by a broad group. G2, accept the model and design, is decided by one accountable technical owner. G3, approve release, is decided by an operational cluster. G4 is the periodic review that decides whether to continue, change or stop. *Scaling AI: operating model, portfolio and cost* assigns that review to a steering group. G1, G3 and G4 match the three accountability gates in Figure {{FIG:strategy-use-case-lifecycle}} (page {{FIGPAGE:strategy-use-case-lifecycle}}) of *Writing the AI strategy document*: confirm scope and risk tier, approve release, and review periodically. G2 is the mid-project acceptance gate described in this section.
 
 ---
 
@@ -337,7 +337,6 @@ The activities and gates above need people to carry them out and sign them off. 
 
 ## 7. Practical checklist
 
-Working through this checklist improves the chances of successful adoption but does not guarantee it; each item is a prompt for judgement rather than a box to tick.
 
 1. **Map your existing delivery lifecycle before designing anything new** - identify where each activity in Section 3 already has a natural home, rather than inventing new stages.
 2. **Extend existing review bodies to cover AI**, rather than creating AI-specific equivalents - this applies to algorithmic/model review, security review, and architecture review alike.

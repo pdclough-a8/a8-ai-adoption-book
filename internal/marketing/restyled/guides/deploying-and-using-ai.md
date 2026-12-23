@@ -93,7 +93,6 @@ Buying AI does not end the work at go-live. Once live, bought AI needs the same 
 
 ## Checklist for deployers
 
-This checklist improves the chances of successful adoption but does not guarantee it; each item prompts judgement.
 
 1. Record your role for each system (provider, deployer, importer, distributor, user) and recheck it if you modify or rebrand.
 2. Define the use case, and test whether AI is the right tool.

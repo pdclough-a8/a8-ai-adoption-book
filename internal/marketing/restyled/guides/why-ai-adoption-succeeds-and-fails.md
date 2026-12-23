@@ -21,7 +21,7 @@ Stanford's reports give a wider view that points the same way. The 2026 AI Index
 
 ## Eight practices linked to success, twelve patterns of failure
 
-> **A guide, not a final answer.** Wide use of AI has not brought wide value, as the 2026 survey data in this chapter show. This chapter asks why, drawing on two reviews of the published research and practitioner reports: one on what is linked to lasting value from AI, one on why initiatives stall. Most of the evidence is observational, so read the practices as prompts for your own judgement, not a scorecard. Working through them improves the chances of successful adoption but does not guarantee it.
+> **A guide, not a final answer.** Wide use of AI has not brought wide value, as the 2026 survey data in this chapter show. This chapter asks why, drawing on two reviews of the published research and practitioner reports: one on what is linked to lasting value from AI, one on why initiatives stall. Most of the evidence is observational, so read the practices as prompts for your own judgement, not a scorecard.
 
 ---
 

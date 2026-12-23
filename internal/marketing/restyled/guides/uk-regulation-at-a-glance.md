@@ -105,7 +105,7 @@ Much of this guide is written with EU law in view, so a UK-only organisation sho
 
 ## 5. Practical steps
 
-Putting this together, a UK organisation can work through six steps. They prompt judgement and improve the chances of successful adoption but do not guarantee compliance.
+Putting this together, a UK organisation can work through six steps.
 
 1. Record, for each AI system, whether it has an EU connection (Section 2).
 2. Complete a DPIA wherever processing personal data is likely to result in a high risk to people, which is often the case with AI. This applies to every UK organisation.
