@@ -80,7 +80,7 @@ None of this transfers accountability to the vendor. "Buy" does not exempt you f
 
 That accountability is set out in law where the EU AI Act applies. Under Article 26, deployers of high-risk AI systems must follow the provider's instructions and assign human oversight to people with the competence, training and authority for it. They must also ensure that input data is relevant to the intended purpose, and monitor operation and report risks and serious incidents. In addition, they must keep the system's logs for an appropriate period and inform workers and their representatives before using the system at work. Some must also carry out a **fundamental rights impact assessment** (Article 27).
 
-Other duties reach beyond high-risk systems, so a deployer of lower-risk AI is not free of obligations. **Transparency duties** (Article 50) apply to systems that interact with people or generate synthetic content, among others, and **AI literacy** (Article 4) applies to everyone using AI in an organisation. A data protection impact assessment (DPIA) is likely to be needed where personal data is processed. Scope and timing change, so check them in the *AI Regulation: EU & UK Focus* chapter and primary sources.
+Lower-risk AI can still attract duties. Article 50 has distinct provider and deployer transparency requirements, with exceptions; it does not require disclosure of every AI-assisted output. Amended Article 4 requires providers and deployers to support literacy development among staff and others acting on their behalf. Screen personal-data processing for a DPIA and complete one where it is likely to result in high risk. *AI Regulation: EU & UK Focus* and the primary sources explain scope and timing.
 
 ## 6. Govern use once live
 
@@ -93,7 +93,6 @@ Buying AI does not end the work at go-live. Once live, bought AI needs the same 
 
 ## Checklist for deployers
 
-This checklist improves the chances of successful adoption but does not guarantee it; each item prompts judgement.
 
 1. Record your role for each system (provider, deployer, importer, distributor, user) and recheck it if you modify or rebrand.
 2. Define the use case, and test whether AI is the right tool.

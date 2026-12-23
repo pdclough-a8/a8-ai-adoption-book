@@ -50,7 +50,7 @@ The **Asilomar AI Principles (2017)** are 23 principles agreed by more than 100 
 
 **AI4People / Floridi and Cowls' "Unified Framework of Five Principles" (2018-2019)** is an influential academic synthesis of the leading sets of AI ethics principles then in circulation, which between them had already produced 47 distinct principles across six major sets. Section 3.2 sets out the five principles into which it distilled them.
 
-**IEEE Ethically Aligned Design (First Edition, 2019)** is a foundational vision document from the IEEE Global Initiative on Ethics of Autonomous and Intelligent Systems. It set out general principles for embedding human well-being, transparency and accountability into system design, which were later codified into the certifiable **IEEE 7000 series** of engineering standards (see Section 4.2).
+**IEEE Ethically Aligned Design (First Edition, 2019)** is a vision document from the IEEE Global Initiative on Ethics of Autonomous and Intelligent Systems. It sets out principles for human well-being, transparency and accountability. Related **IEEE 7000-series** standards address specific engineering practices (Section 4.2); do not assume that the entire series forms a single certifiable management system.
 
 **The EU HLEG's Ethics Guidelines for Trustworthy AI (2019)**, covered in depth in the *AI Compliance* chapter, are the framework with the most direct legal consequence, since they fed into the EU AI Act's Recital 27. They explicitly drew on the AI4People synthesis above.
 
@@ -68,7 +68,7 @@ The issues below recur across these frameworks, and each works as a question to 
 
 **Bias and fairness** is not a single concept but a family of competing technical definitions, such as demographic parity, equalised odds and individual fairness, which can be mutually incompatible. Demographic parity asks for equal rates of favourable outcomes across groups, equalised odds for equal error rates across groups, and individual fairness for similar people to be treated similarly. An ethical review therefore has to make an explicit, justified choice about which fairness definition matters most for a given use case, rather than assuming that "unbiased" is a single achievable state. Two concrete practices come directly from regulatory guidance on data protection, the ICO's AI and Data Protection Risk Toolkit. The first is to assess and document deliberately *which* protected-characteristic data will be collected specifically for bias analysis, since testing for bias usually requires knowing the characteristic being tested for. The second is to maintain a documented, regularly updated index of data sources or features that should never be used to make decisions about individuals because of the risk of direct or indirect discrimination, reviewed periodically rather than set once and forgotten.
 
-**Overfitting** is a technical failure mode, but it belongs in an ethics review too. A model trained on too narrow or unrepresentative a dataset learns patterns specific to that data rather than to the general population, and so produces systematically worse outcomes for anyone not well represented in training. This is a direct, measurable route to unfair outcomes for underrepresented groups, and it shows why "the model performs well on average" is not the same claim as "the model is fair."
+**Overfitting and unrepresentative data** are distinct risks. Overfitting occurs when a model fits details or noise in its training data that do not generalise to new cases. Separately, underrepresentation or differences between training and deployment populations can produce unequal performance even without overfitting. Test generalisation on held-out data and examine relevant groups separately: good average performance does not establish fairness.
 
 **Transparency and explicability** ask whether the system's behaviour can be explained, and who answers for it (Section 3.2). **Autonomy and human dignity** concern whether AI systems support rather than undermine people's capacity for informed, self-directed decision-making.
 
@@ -76,7 +76,7 @@ The issues below recur across these frameworks, and each works as a question to 
 
 **Sustainability and environmental impact** is material given the energy and resource intensity of large-scale AI training and inference. The Montreal Declaration was early in treating it as core rather than peripheral, and UNESCO's Recommendation elevated it to one of four core values.
 
-**Labour and economic disruption** is addressed explicitly in the WHO's health-specific guidance (Section 5) and in UNESCO's Recommendation, and it is a recurring theme in the adoption data discussed in the *AI Maturity and Adoption* chapter. *Human-centred AI adoption* sets out the evidence on how AI changes the quality of work. Finally, **dual use and misuse potential** asks whether a system built for a beneficial purpose can be readily repurposed for harm, and what obligations that creates for developers.
+**Labour and economic disruption** is addressed explicitly in the WHO's health-specific guidance (Section 5) and in UNESCO's Recommendation, and it is a recurring theme in the adoption data discussed in *Why AI adoption succeeds and fails*. *Human-centred AI adoption* sets out the evidence on how AI changes the quality of work. Finally, **dual use and misuse potential** asks whether a system built for a beneficial purpose can be readily repurposed for harm, and what obligations that creates for developers.
 
 ### 3.4 Ethical issues at three levels
 
@@ -177,7 +177,7 @@ These principles map closely onto the taxonomy in Section 3.3. Autonomy, transpa
 
 ## 6. Practical checklist
 
-The checklist below is a set of prompts for judgement. Working through it improves the chances of ethical AI adoption but does not guarantee it.
+The checklist below is a set of prompts for judgement.
 
 1. **Separate ethics from compliance and governance formally** - give ethics its own review process asking "is this right," not merely folding it into a legal sign-off (Section 4.1).
 2. **Adopt an explicit five-or-more-principle framework** - the Floridi/Cowls synthesis is a well-evidenced, broadly convergent starting point if you don't already have one. Its principles are beneficence (do good), non-maleficence (avoid harm), autonomy (respect choice), justice (fair sharing of benefits and burdens) and explicability (explainable and accountable).

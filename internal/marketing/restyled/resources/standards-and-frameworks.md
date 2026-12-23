@@ -82,8 +82,8 @@ Two Stanford reports give a public reference point on the state of the field. Th
 
 | Source | Issued by | What it is | In this guide |
 |---|---|---|---|
-| [AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report) | Stanford HAI | A yearly report of data on research, performance, investment, adoption, policy and responsible AI | *AI Maturity and Adoption*; *Keeping up with AI* |
-| [AI100](https://ai100.stanford.edu/reports/2026-report) | Stanford University | A five-yearly expert review, with reports in 2016, 2021 and 2026. The 2026 report is licensed under Creative Commons Attribution-NoDerivatives 4.0, so cite it and do not rework it | *AI Maturity and Adoption*; *Keeping up with AI* |
+| [AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report) | Stanford HAI | A yearly report of data on research, performance, investment, adoption, policy and responsible AI | *Why AI adoption succeeds and fails*; *Keeping up with AI* |
+| [AI100](https://ai100.stanford.edu/reports/2026-report) | Stanford University | A five-yearly expert review, with reports in 2016, 2021 and 2026. The 2026 report is licensed under Creative Commons Attribution-NoDerivatives 4.0, so cite it and do not rework it | *Why AI adoption succeeds and fails*; *Keeping up with AI* |
 
 ## Staying current
 

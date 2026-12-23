@@ -32,11 +32,11 @@ AI literacy has a precise, binding legal definition. **Article 3(56) of the EU A
 
 > "skills, knowledge and understanding that allow providers, deployers and affected persons, taking into account their respective rights and obligations in the context of this Regulation, to make an informed deployment of AI systems, as well as to gain awareness about the opportunities and risks of AI and possible harm it can cause."
 
-**Article 4** imposes the operative obligation. Providers (who build AI systems or place them on the market) and deployers (who use them in a professional capacity) must take measures to ensure, to their best extent, a sufficient level of AI literacy among their staff and other persons operating and using AI systems on their behalf. They must take into account those people's technical knowledge, experience, education and training, the context of use, and the persons or groups that the system is used on. It has applied since **2 February 2025** (see the *AI Regulation: EU & UK Focus* chapter, Section 4.2).
+**Article 4** imposes the operative obligation. As amended by Regulation (EU) 2026/1744, providers and deployers must take measures to **support the development of AI literacy** among their staff and other persons operating and using AI on their behalf. They must consider those people's knowledge, experience, education and training, the context of use, and the people affected. The original duty applied from **2 February 2025**; the amendment entered into force on **27 July 2026** (see *AI Regulation: EU & UK Focus*, Section 4.2).
 
 ### 2.2 What the obligation does *not* require
 
-A binding obligation can tempt organisations to over-engineer, so it matters what Article 4 leaves out. The European Commission has been explicit, through its AI literacy FAQ and a February 2025 webinar, that Article 4 does **not** require any specific level of literacy to be guaranteed for any individual. This is because it is a best-efforts obligation, proportionate to role and context. Nor does it mandate a specific training format, external certification or test, or require organisations to designate a formal "AI Officer" role. What counts as "sufficient" literacy depends on the type of AI system and the existing skills of the staff concerned.
+A binding obligation can tempt organisations to over-engineer. The amended Article 4 expressly says that providers and deployers do **not** have to guarantee a specific level of literacy for any individual. It does not prescribe a training format, external certification, test or formal "AI Officer". Choose measures proportionate to the roles, systems and context, and retain evidence of what the organisation has done.
 
 ---
 
@@ -46,7 +46,7 @@ A binding obligation can tempt organisations to over-engineer, so it matters wha
 
 A small or new programme can start with one baseline briefing and an acceptable-use policy, and add tiers as use grows. One training programme cannot serve everyone, so most organisations work in four tiers. **General or baseline literacy** is for all staff, and covers what AI is, common risks such as hallucination, bias and data leakage, and acceptable use of public generative AI chatbots. **Role-specific literacy** is for people who build, procure or approve AI systems, and covers risk classification, documentation obligations and vendor due diligence (see the *AI Compliance* chapter, Section 7). **Deep technical literacy** gives data scientists and engineers the technical knowledge to build, test and monitor AI systems responsibly.
 
-The fourth tier, **affected-person literacy**, is easily overlooked, yet the EU AI Act's definition explicitly includes it. It helps people *subject to* AI-driven decisions exercise their rights, for example by knowing that they are interacting with an AI system, or that they can contest an automated decision (the *AI Regulation: EU & UK Focus* chapter, Section 6, covers the Article 22 rights).
+The fourth tier, **affected-person literacy**, helps people subject to AI-driven decisions understand their rights and routes to challenge a decision. The Act's definition includes affected persons, but Article 4's organisational duty concerns staff and others acting on the organisation's behalf; it is not a blanket duty to train everyone affected. Disclosure and rights to challenge may arise under separate provisions (see *AI Regulation: EU & UK Focus*, Section 6).
 
 Whatever the tier, the baseline message is personal accountability: anyone working with AI answers for what they build, approve, send or act on, and must verify outputs and decide what goes into a prompt (see the *Responsible AI* chapter, Section 5.1).
 
@@ -138,7 +138,7 @@ Many frameworks now exist. A rapid review for the Royal Society (Hillman et al.)
 
 Meeting the legal minimum is not the same as building a capable workforce. Drawing on the legal definition, Commission guidance and UNESCO frameworks, a useful programme typically covers five areas. The first is **what AI is and isn't**: a realistic understanding of what AI can and cannot do, which avoids both over-trust, treating outputs as infallible, and under-trust, dismissing useful tools. The second is the **common failure modes**, such as hallucination or confabulation, bias, data leakage and prompt injection (an attack that hides instructions in text the system reads), pitched to the audience's role. For affected persons, **rights and recourse** means knowing when AI is used on them and how to contest a decision. **Ethical context** adds the values context set out in the *AI Ethics* chapter, beyond technical competence, and **organisational policy** covers approved tools, permitted data, and who to escalate concerns to.
 
-Beyond these five areas, three more are worth covering. **Judging AI output** means knowing that results are probabilities, not facts, and that a system makes both false positives (flagging something that is not there) and false negatives (missing something that is). People need to know enough to ask how often a tool is wrong and to watch for their own habits, such as accepting a suggestion because it is there or looking only for evidence that agrees with it. **Data and privacy awareness** covers what personal data is collected and how it is used to train and personalise AI. The **human dimension** covers what AI means for fairness, jobs, the environment and society, which research finds is the dimension most often left out (see Section 4.5).
+Beyond these five areas, three more are worth covering. **Judging AI output** means knowing that a fluent answer is not evidence of factual correctness. Classifiers can make false positives (flagging something that is not there) and false negatives (missing something that is). People need to ask how often a tool is wrong and to recognise habits such as accepting a suggestion simply because it is there. **Data and privacy awareness** covers how personal data is collected and used for training and personalisation. The **human dimension** covers fairness, jobs, the environment and society, which research finds is often left out (Section 4.5).
 
 **Measuring whether it works.** Completing a course is not the same as being competent. Evidence that literacy training changes behaviour is thin, so it is better to measure what people do (for example, how often unapproved tools are used, what is reported, and what incidents occur) and not only course completion. Keep a record of who was trained in what and when: ISO/IEC 42001 (clause 7.2, competence) treats such records as evidence.
 
@@ -157,7 +157,6 @@ The table summarises the challenges that recur, with a practical step for each.
 
 ## 6. Practical checklist
 
-Each item prompts judgement and improves the chances of successful adoption but does not guarantee it.
 
 1. **Confirm your Article 4 exposure** - if you provide or deploy AI systems with any EU nexus, this is a binding obligation, not a voluntary best practice (see the *AI Regulation: EU & UK Focus* chapter, Section 4.2).
 2. **Divide your training into tiers by role** - general/baseline, role-specific, deep technical, and affected-person literacy are different programmes, not one course delivered to everyone.
@@ -179,7 +178,7 @@ Hillman, V., Holmes, W., Duarte, T., et al. (n.d.). *A rapid review of AI litera
 
 European Commission. (n.d.). *AI literacy (Article 4) - official FAQ*. https://ai-act-service-desk.ec.europa.eu/en/taxonomy/term/75
 
-European Union. (n.d.). *Article 4: AI literacy - full text*. https://artificialintelligenceact.eu/article/4/
+European Union. (2026). *Regulation (EU) 2026/1744, Article 1(5): replacement of Article 4 on AI literacy*. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601744
 
 Future of Life Institute. (n.d.). *AI literacy programs in Europe*. https://artificialintelligenceact.eu/ai-literacy-programs/
 

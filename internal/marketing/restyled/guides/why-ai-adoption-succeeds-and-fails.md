@@ -9,9 +9,19 @@ updated: 2026-11-18
 ---
 
 # Why AI adoption succeeds and fails
-### Eight practices linked to success, twelve patterns of failure
+### Where organisations stand in 2026
 
-> **A guide, not a final answer.** Wide use of AI has not brought wide value, as the 2026 survey data in the *AI Maturity and Adoption* chapter show. This chapter asks why, drawing on two reviews of the published research and practitioner reports: one on what is linked to lasting value from AI, one on why initiatives stall. Most of the evidence is observational, so read the practices as prompts for your own judgement, not a scorecard. Working through them improves the chances of successful adoption but does not guarantee it.
+If adoption and maturity grew together, wide use of AI would bring wide value. The 2026 survey data shows that, for most organisations, it has not. McKinsey's 2026 State of AI survey (1,719 respondents across 97 countries, fielded May to June 2026) found that 88% of organisations use AI in at least one business function. Only 37% of respondents attribute any impact on earnings before interest and taxes (EBIT) to AI, and just 6% qualify as "AI high performers", attributing 5% or more of EBIT to AI with significant impact. Both figures are unchanged from the year before, despite continued growth in spending.
+
+Size also makes a difference. Larger organisations, with over $1 billion in revenue, are pulling ahead on scaling: 54% report scaling AI across the enterprise, against a third of smaller organisations. The gap is wider still for agentic AI, where Gartner's 2026 survey of chief information officers puts production deployment at 17% of organisations, although over 60% plan to deploy within two years.
+
+Stanford's reports give a wider view that points the same way. The 2026 AI Index reports organisational adoption of 88% and a rise in documented AI incidents to 362 from 233 the year before, and finds that responsible AI practice is not keeping pace with capability (Stanford HAI, 2026). The AI100 2026 report adds that the economic impact of AI is not yet visible in aggregate economic data or in company returns (Wooldridge et al., 2026). Appendix H explains how to use both reports as reference points and how to keep up with what changes.
+
+**This is a gap between reported use and reported financial value, not a direct measure of maturity.** McKinsey's 6% high-performer group is defined by self-reported outcomes, not by this book's readiness scores. The findings support examining strategy, workflow redesign, leadership and governance, but they do not prove that this framework separates successful organisations from others. The rest of this chapter weighs the evidence on why, and its limits.
+
+## Eight practices linked to success, twelve patterns of failure
+
+> **A guide, not a final answer.** Wide use of AI has not brought wide value, as the 2026 survey data in this chapter show. This chapter asks why, drawing on two reviews of the published research and practitioner reports: one on what is linked to lasting value from AI, one on why initiatives stall. Most of the evidence is observational, so read the practices as prompts for your own judgement, not a scorecard.
 
 ---
 
@@ -230,3 +240,8 @@ Ryseff, J., De Bruhl, B. F., & Newberry, S. J. (2024). *The root causes of failu
 
 Sendak, M. P., Ratliff, W., Sarro, D., Alderton, E., Futoma, J., Gao, M., Nichols, M., Revoir, M., Yashar, F., Miller, C., Kester, K., Sandhu, S., Corey, K., Brajer, N., Tan, C., Lin, A., Brown, T., Engelbosch, S., Anstrom, K., ... O'Brien, C. (2020). Real-world integration of a sepsis deep learning technology into routine clinical care: Implementation study. *JMIR Medical Informatics, 8*(7), Article e15182. https://doi.org/10.2196/15182
 
+Gartner. (2026). *2026 hype cycle for agentic AI*. https://www.gartner.com/en/articles/hype-cycle-for-agentic-ai
+
+Stanford Institute for Human-Centered Artificial Intelligence. (2026). *The 2026 AI Index report*. https://hai.stanford.edu/ai-index/2026-ai-index-report
+
+Wooldridge, M., Asaro, P., Flek, L., Gurevych, I., Hooker, S., Neff, G., Norvig, P., Perrault, R., Rahwan, I., Shorey, S., Walsh, T., & Zettlemoyer, L. (2026). *AI goes mainstream: The scaling era and the rise of generative AI. The One Hundred Year Study on Artificial Intelligence (AI100) 2026 study panel report*. Stanford University. https://ai100.stanford.edu/reports/2026-report

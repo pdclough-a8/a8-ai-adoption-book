@@ -88,7 +88,7 @@ Other evidence points the same way, with a caution. Trade-press coverage reports
 
 ## Assessing a tool: a reusable checklist
 
-The questions raised by Copilot apply to any AI tool, so the case study ends with them in a form that can be reused. They map loosely to the Govern, Map, Measure and Manage functions of the NIST AI Risk Management Framework (National Institute of Standards and Technology, 2023). They prompt judgement and improve the chances of successful adoption, but do not guarantee it.
+The questions raised by Copilot apply to any AI tool, so the case study ends with them in a form that can be reused. They map loosely to the Govern, Map, Measure and Manage functions of the NIST AI Risk Management Framework (National Institute of Standards and Technology, 2023).
 
 | Area | Questions to answer |
 |---|---|

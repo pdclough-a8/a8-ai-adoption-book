@@ -172,7 +172,7 @@ export function bookMapSvg(num, link = false) {
   };
   let s = `<svg viewBox="0 0 640 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of the book: the big picture, enterprise capability, Responsible AI, delivering one system, and working material, with chapter numbers">`;
   s += `<rect x="20" y="6" width="600" height="30" fill="${SOFT}" stroke="${INK}" stroke-width="1"/>` + t(34, 25, 'THE BIG PICTURE', 9.5, `font-weight="700" letter-spacing="1.4" fill="${MUTE}"`)
-    + `<text x="150" y="25" font-size="10.5" ${F}><tspan font-weight="700" fill="${ORANGE}">${chs(['guides/overview', 'guides/ai-foundations', 'briefings/maturity-and-adoption', 'guides/why-ai-adoption-succeeds-and-fails'])}</tspan><tspan>: the framework, foundations, maturity and what the evidence says</tspan></text>`;
+    + `<text x="150" y="25" font-size="10.5" ${F}><tspan font-weight="700" fill="${ORANGE}">${chs(['guides/overview', 'guides/ai-foundations', 'guides/why-ai-adoption-succeeds-and-fails'])}</tspan><tspan>: the framework, foundations and what the evidence says</tspan></text>`;
   s += label(20, 56, 'What the organisation needs: standing activities');
   const top = [
     ['Strategy', 'Vision, use cases, roles', ['briefings/strategy', 'guides/finding-and-shortlisting-ai-use-cases', 'guides/ai-by-function-and-role', 'guides/writing-an-ai-strategy-document', 'guides/assessing-an-ai-strategy']],
@@ -338,4 +338,26 @@ export function aiDataHierarchySvg() {
     help.forEach((l, j) => { s += t(470, y + 25 + j * 14, l, 10); });
   });
   return s + t(320, 452, 'The weakest layer limits what the AI above it can do reliably.', 10.5, `text-anchor="middle" font-style="italic" fill="${MUTE}"`) + '</svg>';
+}
+
+// The current era of AI: predictive and generative AI, the foundation models that now serve both, and what is built on them.
+export function modernAiSvg() {
+  const box = (x, y, w, h, f, dash = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" stroke="${INK}" stroke-width="1.3"${dash}/>`;
+  const mid = (x, y, a, b, c) => t(x, y, a, 13, 'font-weight="700" text-anchor="middle"') + t(x, y + 17, b, 10, 'text-anchor="middle"') + (c ? t(x, y + 31, c, 10, `text-anchor="middle" fill="${MUTE}"`) : '');
+  let s = `<svg viewBox="0 0 640 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The current era of AI"><rect width="640" height="372" fill="#fff"/>`;
+  s += box(10, 8, 620, 46, '#fff') + t(320, 29, 'AI: the goal', 14, 'font-weight="700" text-anchor="middle"') + t(320, 45, 'Machines that can mimic human intelligence', 10.5, 'text-anchor="middle"');
+  s += arrow(160, 54, 78) + arrow(480, 54, 78);
+  s += box(10, 78, 300, 92, '#e9ebed') + mid(160, 100, 'Predictive AI', 'Predictions, decisions, classification, vision', 'Classical: regression, decision trees, random forests');
+  s += t(160, 150, 'Deep learning: convolutional and recurrent networks', 10, `text-anchor="middle" fill="${MUTE}"`);
+  s += box(330, 78, 300, 92, '#e9ebed') + mid(480, 100, 'Generative AI', 'Text, images, audio, video, code', 'Classical: Markov chains, n-gram models');
+  s += t(480, 150, 'Deep learning: GANs, diffusion models', 10, `text-anchor="middle" fill="${MUTE}"`);
+  s += arrow(160, 170, 196) + arrow(480, 170, 196);
+  s += box(10, 196, 620, 84, '#dcdfe1');
+  s += label(24, 214, 'The major shift in modern AI') + t(320, 238, 'Foundation models', 15, 'font-weight="700" text-anchor="middle"');
+  s += t(320, 256, 'One model performs both predictive and generative tasks from a single architecture', 10.5, 'text-anchor="middle"');
+  s += t(320, 271, 'Large language models and multimodal models, built on the transformer architecture and scale', 10, `text-anchor="middle" fill="${MUTE}"`);
+  s += arrow(160, 280, 304) + arrow(480, 280, 304);
+  s += box(10, 304, 300, 50, '#fff') + t(160, 325, 'AI systems', 13, 'font-weight="700" text-anchor="middle"') + t(160, 342, 'Models deployed for specific applications', 10, 'text-anchor="middle"');
+  s += box(330, 304, 300, 50, '#fff') + t(480, 325, 'AI agents', 13, 'font-weight="700" text-anchor="middle"') + t(480, 342, 'AI systems that act on their own: autonomy, not a new technology', 10, 'text-anchor="middle"');
+  return s + '</svg>';
 }

@@ -23,7 +23,7 @@ The *AI Regulation: EU & UK Focus* chapter sets out the law, and this guide turn
 |---|---|---|
 | **Regulation** | A boundary the organisation does not design | EU AI Act, UK GDPR, sector regulators |
 | **Standards** | Auditable requirements and controls you select, implement and can be certified or assessed against | ISO/IEC 42001, NIST AI RMF, ISO/IEC 23894 (AI risk management), ISO/IEC 38507 (governance of AI) |
-| **This framework** | The whole picture of what to put in place and why, including the capability and people work that standards assume already exists, and a route to select and use a standard well | Strategy, readiness, literacy, adoption, Responsible AI at enterprise, project and individual level |
+| **This framework** | A practical way to connect management and risk requirements to capability-building, people and delivery | Strategy, readiness, literacy, adoption, Responsible AI at enterprise, project and individual level |
 
 **Standards set out what a well-run AI management system must contain. The framework helps you choose a standard, get the organisation ready to implement it, and make it work in practice, from the board to the individual user.** Implementing ISO/IEC 42001 is one thing it supports, not the whole of it.
 
@@ -33,7 +33,7 @@ The two standards are often mentioned together, but they do different jobs. **IS
 
 The **NIST AI RMF**, by contrast, is a voluntary, non-certifiable risk-management methodology organised around four functions: Govern, Map, Measure and Manage.
 
-**What neither does.** Both assume that an AI-capable organisation already exists. They say what to manage, not how to build the data, technology, skills and culture to manage it, and neither addresses adoption and change, which is the area that this framework's readiness, literacy and adoption parts fill. Nor does either replace legal advice or give a presumption of conformity with the EU AI Act.
+**Their limits.** Both address organisational capability as well as controls. ISO/IEC 42001 includes resources, competence, awareness and communication; NIST's GOVERN function includes training and organisational culture. Neither is a complete implementation manual for the strategy, use-case and change work described here. Nor does either replace legal advice or, by itself, give a presumption of conformity with the EU AI Act.
 
 ## Choosing a standard
 
@@ -47,7 +47,7 @@ Which standard fits depends on what the organisation needs it for.
 | You are mature and global | Both: NIST AI RMF to structure risk thinking, ISO/IEC 42001 as the certifiable management system around it |
 | You are a smaller organisation starting out | Neither at first: use *AI Adoption for Smaller Organisations*, and revisit when clients or regulators ask |
 
-Whichever standard is chosen, the AI Readiness Assessment shows whether the prerequisites a management system needs (data, governance, people, process) are in place, and so informs the choice and the effort. It prompts judgement and improves the chances of successful adoption but does not guarantee it.
+Whichever standard is chosen, the AI Readiness Assessment shows whether the prerequisites a management system needs (data, governance, people, process) are in place, and so informs the choice and the effort.
 
 ## Using the framework to implement ISO/IEC 42001
 
@@ -67,13 +67,13 @@ Once an organisation has chosen ISO/IEC 42001, the question becomes how the rest
 
 ## How far does following this guide get you towards ISO/IEC 42001?
 
-Following this guide goes a long way towards preparation, but not all the way. Most of what the standard expects will exist in some form, and what remains is mostly writing it down and showing that it works. This is only a rough indication, not a certification-readiness assessment, and it guarantees nothing.
+This guide helps an organisation prepare, but reading or following it does not establish conformity. The remaining work may include substantive changes to responsibilities, controls, resources and operation, not merely documentation. Only a scoped gap assessment against the applicable standard can establish what is missing.
 
-**What the guide covers.** The crosswalks below show every clause group (4 to 10) and Annex A control area (A.2 to A.10) addressed at least in outline. Checked theme by theme, the guide covers all 21 themes of ISO/IEC 42001: 15 strongly and 6 partially, with no gaps.
+**What the guide covers.** The crosswalks below identify related material for clause groups 4 to 10 and Annex A control areas A.2 to A.10. They are the author's thematic mapping, not an independent assessment of completeness. A chapter reference does not show that every requirement has been explained or implemented.
 
 **Where coverage is thinner.** Interested parties (clause 4.2) is only partly covered. Security and robustness, expected within the AI system life cycle (A.6), was the other area with less coverage. *Securing AI systems: the language and the checks* covers AI-specific threats and the checks for them.
 
-**What is left to do.** The remaining work falls into six steps, most of them about writing things down and showing that they work:
+**What is left to do.** Use the following six steps to identify and address the remaining work:
 
 1. **Select and justify your controls.** Work through Annex A against your own risk assessment and record which controls apply and why, in a Statement of Applicability.
 2. **Write things down to the standard's expectations.** Scope, AI policy, risk and impact assessment results, objectives, competence, monitoring, audit and review records should all be under document control. The draft templates help.
@@ -124,9 +124,9 @@ The two crosswalks give the detail behind that assessment, first for the clauses
 
 ## Where the framework goes beyond the standards
 
-The crosswalks show how much of the standards the framework covers. The reverse question matters too, because the framework adds five things that neither standard addresses, or addresses only in part.
+The framework provides additional practical methods in five areas. These complement the standards; they are not evidence that the underlying topics are absent from them.
 
-The first is **capability assessment**. The AI Readiness Assessment measures whether data, technology, people, process and portfolio are ready, and ranks the failure modes that the gaps create, whereas the standards assume that they are ready. The second is **adoption and change**. Whether people change how they work lies outside both standards, yet it is where most AI value is realised or lost. The third is **literacy as capability**: the standards require competence and awareness, while the framework treats literacy as a tiered programme that includes people affected by AI.
+The first is **capability assessment**: the AI Readiness Assessment organises discussion of data, technology, people, process and portfolio, with heuristic ratings of failure risks. The second is **adoption and change**: this book gives practical methods for changing workflows and supporting users. The third is **literacy as capability**, presented as a tiered programme that includes people affected by AI.
 
 The fourth is **three levels of responsibility**, enterprise, project and individual, with personal accountability at the individual level. ISO/IEC 42001 touches this in A.9 but offers no model for individuals. The fifth is **project-level readiness**, where the AI Project Readiness Assessment scores a single project against its gate evidence.
 
@@ -147,4 +147,4 @@ For organisations that use the NIST AI RMF instead of, or as well as, ISO/IEC 42
 
 ## Notes on sources
 
-This guide cites ISO/IEC 42001:2023 by clause number and title only; obtain the standard from ISO or your national standards body. NIST publishes crosswalks between the AI RMF and other frameworks, including ISO/IEC 42001, on its AI Resource Center.
+This guide cites ISO/IEC 42001:2023 by clause number and title only; obtain the standard from ISO or your national standards body. The editorial check used ISO's public description, not the full licensed normative text, so the detailed clause and control mappings require specialist confirmation before reliance. NIST publishes crosswalks between the AI RMF and other frameworks, including ISO/IEC 42001, on its AI Resource Center.

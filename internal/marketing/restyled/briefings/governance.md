@@ -102,7 +102,7 @@ To divide these responsibilities, many organisations adapt to AI the classic "th
 2. **Second line**: a central AI governance or risk function setting policy and standards, and providing oversight and challenge.
 3. **Third line**: internal audit, providing independent assurance that the first two lines work.
 
-The three lines map onto the "risk → controls → assurance" cycle of the Responsible AI model (see the *Responsible AI* chapter). The approach follows Schuett (2023, GovAI), who applies the financial sector's three lines of defence (3LoD) model directly to AI risk and maps AI-relevant functions (red teams, who deliberately try to make systems fail; model reviewers; internal audit) onto each line.
+The three lines divide responsibilities; they are not successive stages of the "risk → controls → assurance" cycle. First-line teams assess risks and operate controls, second-line functions support and challenge them, and internal audit independently assesses both. Schuett (2023, GovAI) applies this model to AI and discusses where functions such as red teams (teams that deliberately try to make systems fail) and model review belong.
 
 ### 3.4 Extend existing structures rather than building a parallel AI governance function
 
@@ -112,7 +112,7 @@ The three lines map onto the "risk → controls → assurance" cycle of the Resp
 
 "Human oversight" is among the most-cited but least-defined governance mechanisms: easy to assert, hard to verify. The ICO's AI and Data Protection Risk Toolkit gives a testable, three-part definition worth adopting wholesale. A human review is only *meaningful* if (1) the reviewer **actively checks** the recommendation rather than routinely applying it, (2) the reviewer has the **actual authority and competence to go against** it, not a nominal ability, and (3) the reviewer **weighs up and interprets** the output alongside other relevant factors, rather than simply receiving it.
 
-A reviewer who "signs off" every AI decision without meeting all three tests exercises no meaningful oversight. The toolkit calls this "tokenistic human review". It can turn a human-in-the-loop process into prohibited solely-automated decision-making under Article 22 of the UK GDPR (see the *AI Regulation: EU & UK Focus* chapter, Section 6).
+A reviewer who routinely accepts AI decisions without these checks provides only tokenistic review. The process may still count as solely automated. In the UK, Articles 22A-22D apply from 5 February 2026, with safeguards for significant automated decisions and further restrictions for special category data; EU GDPR Article 22 has a different test. Sampling outputs for quality assurance does not provide meaningful human involvement in every unchecked decision. See *AI Regulation: EU & UK Focus*, Section 6.
 
 Two implications follow. First, reviewers need training on how to challenge and interpret AI outputs, not just access to override them (see the role-specific tier in the *AI Literacy* chapter, Section 3.1). Second, the process needs periodic *integrity testing*, which checks whether a reviewer would catch and correct a deliberately poor recommendation, because a process never tested against a bad output is an assumption, not a control.
 
@@ -210,7 +210,7 @@ Beyond ISO/IEC 42001 and the NIST AI Risk Management Framework (AI RMF), both co
 
 ## 6. Practical checklist
 
-This checklist prompts judgement; it improves the chances of successful AI adoption but does not guarantee it. Adapt each item to the organisation's size, sector and structures.
+Adapt each item to the organisation's size, sector and structures.
 
 1. **Establish accountable ownership** - a named executive and a cross-functional AI working group, not an informal or purely technical arrangement.
 2. **Build (or extend) a risk taxonomy** covering performance, bias, safety, security, privacy, explainability, third-party, reputational, and legal risk - not just technical performance.

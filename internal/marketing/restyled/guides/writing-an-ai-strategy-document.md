@@ -55,7 +55,7 @@ Beyond the structure of each section, six principles separate a credible strateg
 - **Make ownership visible.** Every priority and commitment has a named owner and a date.
 - **Reuse existing structures.** Show where AI fits into current governance before proposing anything new.
 
-Figure 4 shows how the sections connect, and a version of it works well in the executive summary or on the page after it.
+Figure {{FIG:strategy-on-a-page}} shows how the sections connect, and a version of it works well in the executive summary or on the page after it.
 
 ![Strategy on a page: how the sections connect](/images/strategy-on-a-page.png)
 
@@ -250,7 +250,7 @@ Two points follow from the check. A strategy that sets principles and risk appet
 
 ## Before you issue the draft
 
-These prompts test a draft before it goes for approval. They prompt judgement and improve the chances of a strategy that is adopted, but do not guarantee it: a strategy that reads well on these points still depends on how it is put into practice. For a fuller review of a finished strategy, use *Assessing an AI strategy*.
+These prompts test a draft before it goes for approval. A strategy that reads well on these points still depends on how it is put into practice. For a fuller review of a finished strategy, use *Assessing an AI strategy*.
 
 - Could the executive summary be read on its own and still support a decision?
 - Does every priority trace back to a business goal in section 2?

@@ -12,12 +12,16 @@
 ## Rebuild
 1. Close the PDF in your viewer (Windows will not overwrite an open file; the build then saves `...-NEW.pdf` instead).
 2. In VS Code press Ctrl+Shift+B (task "Build book PDFs"), or run `npm run book` in a terminal at the repo root.
-   - `npm run book -- --quick` builds only the main author-style book.
-3. Outputs are in `internal/marketing/`: `AI-Adoption-Handbook.pdf` and `AI-Adoption-Concise-Guide.pdf` (both author style). The build finishes with a layout check (dark bars, white lines, missing header logos).
+   - `npm run book -- --quick` is a legacy alias for the same handbook build.
+3. The output is `internal/marketing/AI-Adoption-Handbook.pdf` (author style). The build finishes with a layout check (dark bars, white lines, missing header logos), and exits unsuccessfully if the check fails. The separate concise guide is not rebuilt by this command.
 4. Do not close Microsoft Edge to "unstick" a build: the build uses a headless Edge in the background and a stuck run just needs re-running.
 
 ## Needs
 Node (already used by the site), Microsoft Edge, and Python with `pypdf` and `pypdfium2` (`pip install pypdf pypdfium2`).
 
 ## Checks on the text
+`node scripts/book/check-editorial.mjs` checks chapter links and editorial regression cases in the handbook sources. Italic chapter references must use an exact chapter title; the PDF links the title and adds a page number at its first mention in each chapter.
+
+After the build finishes, run `node scripts/book/check-editorial.mjs --rendered` to check internal targets and selected generated page references. Intermediate build passes do not yet have final page numbers.
+
 `python scripts/book/check-restyle.py <chapter>` compares an edited chapter with its website original (headings, URLs, numbers); differences in chapters whose references or headings were changed on purpose are expected.

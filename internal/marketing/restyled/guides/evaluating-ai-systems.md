@@ -19,14 +19,14 @@ The *AI Project Lifecycle* chapter asks for evidence at every gate, but where do
 
 ## Why classic validation is not enough
 
-Classic model validation assumes a fixed task, labelled data and a single number such as accuracy on a held-out test set (data kept back from training and used only for testing). A credit-scoring model fits that pattern. Generative and agentic systems do not, for four reasons:
+Established model validation already considers more than accuracy: calibration, subgroup performance, robustness, data leakage and business consequences can all matter. Generative and agentic systems extend that work to open-ended outputs and model-directed actions. Four features need particular attention:
 
 - The output is open text, an image or an action, so there is rarely one correct answer to compare against.
 - The same input can produce different outputs on different runs.
 - Behaviour depends on the prompt, the retrieved documents, the tools and the model version, any of which can change without the organisation touching the model.
 - Users meet the system in ways that the builders did not predict.
 
-Evals therefore test the whole system, on tasks drawn from real use, with several metrics, and by repeating the tests every time something changes. The evidence behind the practice is thin, though: *Why AI adoption succeeds and fails* rates the related failure mode (FM6, unreliable outputs and weak evaluation) as emerging. The practice is widely recommended but the research has not settled it, which is an argument for starting light and improving rather than for waiting.
+Evals therefore need to test the whole system on real tasks, using several metrics and repeated runs where behaviour varies. Evaluation itself is well established; what remains less settled is how particular evaluation practices affect organisational adoption outcomes. *Why AI adoption succeeds and fails* rates that specific evidence as emerging. Begin with proportionate tests, then expand coverage as the system's scope and risk increase.
 
 ## The language of evals
 
@@ -64,6 +64,8 @@ If benchmarks cannot make the decision, the organisation needs an eval set of it
 
 A few dozen well-chosen items are a better start than none, and the set can grow from live failures. Domain testing matters most in sensitive areas, where some errors may only be visible to someone who knows the subject. A UK council, for example, reported that Microsoft 365 Copilot initially produced fabricated information in adult social care use cases and needed bespoke work on its prompts to fix (Local Government Association, n.d.).
 
+A small set is for discovery, not assurance about rare failures. If a failure occurs independently on 1% of representative cases, 30 tests have about a 74% chance of missing it entirely (0.99 to the power of 30). Record denominators and uncertainty, test important groups separately, and distinguish representative sampling from deliberate stress tests. Repeated runs of the same case do not replace coverage of different cases. Size the release evaluation for the failure rate and confidence required, with statistical advice for consequential uses.
+
 ## Release thresholds and sign-off
 
 Results become a release decision only when someone has said in advance what counts as good enough. Set the pass marks before testing, so that the results cannot change the pass marks. Match them to the risk tier: a drafting aid for internal notes can pass at a lower threshold than a system that influences decisions about people. For each use case, record the threshold for each metric, the minimum for each critical item type, and who decides. A single wrong answer on a safety-critical item may block release whatever the average.
@@ -97,7 +99,9 @@ How much evaluation a system needs, and who carries it out, depends on how the o
 | Built solution (Build) | Full eval set; for RAG (retrieval-augmented generation, where answers draw on looked-up passages), retrieval and answer separately; safety and security; cost and latency | Delivery team, domain experts, risk | Every gate; every change to model, prompt, data or tools |
 | Agent | Task success across steps; tool-use correctness; approval points; cost per task; behaviour under attack | Delivery team, risk, security | Before autonomy widens; continuously in live use |
 
-For RAG, score the retrieval (did the right passages come back?) and the answer (is it correct, and grounded in those passages?) separately, because a good answer from poor retrieval is a chance result. The Ragas method (Es et al., 2023), also available as an open-source library, defines reference-free metrics (scores that need no model answer to compare against) for this. Examples are whether the answer is faithful to the retrieved passages and whether the retrieved passages were relevant (see Table 1). For agents, score the outcome (was the task done?), the path (right tools, right arguments, no extra actions) and the cost, and test whether the agent stops at its approval points. The cross-government Copilot trial noted that agents could not identify which source documents they had drawn on from a OneDrive folder, so test traceability wherever provenance matters.
+For RAG, score retrieval (did the right passages come back?) separately from the answer (is it correct and supported by those passages?). A model may answer from prior knowledge despite poor retrieval; that does not demonstrate reliable use of the organisation's sources. The Ragas method (Es et al., 2023) offers reference-free metrics, including faithfulness and context relevance, but these still need human calibration (see Table 1).
+
+For agents, score the outcome, the path taken, the permissions used and the cost. Test refusals, approval points, recovery after a failed tool call and repeated actions after partial completion. The cross-government Copilot trial reported difficulty identifying source documents used by agents, so test traceability wherever provenance matters.
 
 ## Public guidance
 
@@ -124,7 +128,7 @@ Three cautions apply to all of them. First, several of the scores are produced b
 
 ## An example evaluation plan
 
-The outline below brings the guide together into a single record for each system, which can sit in its evidence pack. It prompts judgement and improves the chances of successful adoption, but does not guarantee it.
+The outline below brings the guide together into a single record for each system, which can sit in its evidence pack.
 
 | Item | Record |
 |---|---|

@@ -23,7 +23,7 @@ Much of the confusion about AI comes from mixing up three questions: what a syst
 
 ## 1. What is AI?
 
-In this guide, AI means software that learns patterns from data to produce outputs such as predictions, content, recommendations or decisions. The formal definitions that follow are the ones regulators use.
+In this guide, AI means machine-based systems that infer how to produce predictions, content, recommendations or decisions from inputs. Many learn patterns from data; others use logic and knowledge-based methods. Learning is therefore not a requirement for every AI system. The formal definitions below establish the scope used in the rest of the book.
 
 There is no single agreed definition of AI, partly because people mean different things by it. AI can be viewed as a **field** (what researchers study and build), a **technology** (the methods it encompasses), a **system** (a kind of artefact) or a **capability** (what it can do relative to humans). Each view answers a different question. This guide takes the **system** view, which is the one regulators use. A system is a tangible artefact, and it stays recognisable as the techniques behind AI advance.
 
@@ -31,9 +31,9 @@ For the definition itself, the guide uses that of the Organisation for Economic 
 
 > A machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.
 
-[Article 3(1)](https://artificialintelligenceact.eu/article/3/) of the EU AI Act (Regulation (EU) 2024/1689) uses near-identical wording:
+[Article 3(1)](https://artificialintelligenceact.eu/article/3/) of the EU AI Act (Regulation (EU) 2024/1689) uses near-identical wording, with the addition that a system "may exhibit adaptiveness after deployment".
 
-> A machine-based system designed to operate with varying levels of autonomy and that may exhibit adaptiveness after deployment, and that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments.
+For a short definition to start from, [New Scientist](https://www.newscientist.com/article/2206076-artificial-intelligence-ai/) offers a capability view: "Computer software that mimics aspects of human intelligence." The key idea is that the software mimics, or simulates, human abilities such as learning from experience, processing language, images and speech, solving problems and making inferences, without necessarily being intelligent in the way people are. Large language models show this: they appear intelligent, yet can fail at very simple tasks or produce plausible but false output, known as hallucination. This is a useful starting point for explaining AI to others, but it is too loose to decide whether a particular product counts, which is the purpose of the system test in section 2.
 
 The same definition aligns closely with UK Government guidance, including the AI Playbook. Its strength is that it can be applied: it lists properties that can be observed and tested, and it avoids any mention of human intelligence or cognition, which are hard to define. That is the right emphasis for governance, because whether a system resembles human thought makes no difference to whether it can deny someone a loan or recommend content to them.
 
@@ -55,13 +55,13 @@ A definition is only useful if it can settle real cases. Broken into its feature
 | Output types | Predictions, content, recommendations or decisions | Yes |
 | Influence on environment | Outputs can affect physical or virtual environments | Yes |
 
-No single feature decides the question; the combination does. What makes something an AI output is not its form but **how it was derived**: through inference by a model that has derived its own mapping from data or knowledge, rather than through rules fully specified in advance. Consider a rule-based system for credit scoring. It produces decisions with real-world impact, but people wrote every rule beforehand, so it is not AI on this test.
+No single feature decides the question; the combination does. What matters is not the output's form but **how it was derived**. Inference can use a learned model or a logic and knowledge-based model constructed by people. A simple credit scorecard that executes fixed calculations is not automatically AI, but neither is a system excluded merely because people wrote its rules. Borderline cases need to be assessed against the applicable definition and guidance.
 
 The line is not always clear cut. The Commission's guidelines place some mathematical optimisation and basic data processing outside the definition, for example, yet optimisation underlies most machine learning. Grey areas like this are why the Commission issued [guidelines on the definition](https://ai-act-service-desk.ec.europa.eu/sites/default/files/2025-08/commission_guidelines_on_the_definition_of_an_artificial_intelligence_system_established_by_regulation_eu_20241689_ai_actenglish_nf2skcqfrtjdfggjavcodopcwz4_112455.PDF) (C(2025) 5053, July 2025), and why the OECD published an [explanatory memorandum](https://www.oecd.org/publications/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system-623da898-en.htm) on its updated definition (2024). It is better to treat whether something is AI as a spectrum with a regulatory decision point on it than as a switch. In practice most systems fall clearly on one side, with a band of borderline cases between:
 
 | Typically not AI | Borderline | Typically AI |
 |---|---|---|
-| Calculators, SQL queries, scripted chatbots, route planners (A\*), linear programming | Credit scorecards (logistic regression, a statistical method for estimating probabilities), learning thermostats | Spam filters, image classifiers, recommenders, forecasting with learned models, LLM chatbots, self-driving systems |
+| Calculators, routine SQL queries, chatbots that only follow fixed scripts | Credit scorecards, route planners, mathematical optimisation and learning thermostats: classification depends on implementation and context | Spam filters, image classifiers, recommenders, forecasting with learned models, LLM chatbots, knowledge-based expert systems |
 
 ## 3. The AI stack: model, system, application
 
@@ -88,6 +88,10 @@ Many products are marketed as "AI-powered", and the three layers give a way to t
 
 Once a system counts as AI, the next question is what kind, because the type shapes both the risks and the controls. AI can be classified in several complementary ways.
 
+The diagram below shows how the main types relate as of 2026. Predictive and generative AI are the two long-standing families, and each has classical and deep learning methods. Foundation models are the recent shift, because one model can now serve both. AI systems and agents are built on top of them.
+
+![The current era of AI: the goal of AI sits above predictive AI and generative AI, which both feed foundation models, on which AI systems and AI agents are built](/images/modern-ai.svg)
+
 **By approach.** *Predictive* (analytical) AI makes predictions, classifications and decisions; *generative* AI creates text, images, audio, video or code; and *agentic* AI takes sequences of actions, uses tools and pursues goals over several steps. All three coexist, and all have long histories. Agentic AI is best understood as a level of **autonomy** rather than a separate technology, since it is almost always driven by a generative model, and it makes oversight, security and accountability more important.
 
 **By breadth.** Most systems as of 2026 are *narrow* AI, built for a specific task. *General-purpose* AI, or foundation models, can perform many tasks through prompting or fine-tuning (further training on a smaller, specific data set) without being rebuilt. *Artificial general intelligence* would match human ability across tasks, and as of 2026 no system is generally agreed to do so. *Artificial super intelligence*, a system that would surpass human intelligence in every respect, is hypothetical, and many argue it is unreachable.
@@ -98,7 +102,7 @@ Once a system counts as AI, the next question is what kind, because the type sha
 
 **AI, machine learning and data science.** Machine learning is a subset of AI. Data science overlaps with AI but is not a subset of it, although data scientists often build AI. AI has also always been multi-disciplinary: it began in computer science but has drawn throughout on fields such as computational linguistics, economics, social science, ethics and law.
 
-**AI is not automation.** Automation follows predefined rules, so it is deterministic and driven by a set workflow. AI, by contrast, infers its behaviour from data or knowledge, is often probabilistic and may adapt over time.
+**AI and automation overlap.** Automation means carrying out work with reduced human intervention; it may use fixed rules, AI or both. An AI model can operate inside a predefined workflow, and some AI systems produce deterministic outputs. Neither automation nor non-determinism alone determines whether a system is AI.
 
 ### Forms of AI in use
 
@@ -130,7 +134,7 @@ Oversight is often described in three matching terms. With a **human in the loop
 
 A short test shows how agentic a system is. Does it pursue a goal over several steps, and does it choose its own steps? Does it use tools, and does it act on external systems? Does it keep memory between steps or sessions? And how much human approval is there along the way? The more the answers lean towards yes, and the less approval there is, the more oversight, security and accountability the system needs.
 
-Just as products are sometimes falsely labelled as AI, they can be falsely labelled as agents: a chatbot or a fixed workflow relabelled as an agent. A scripted flow whose steps a builder fixed in advance is automation with a language interface, and a single-turn assistant is not an agent either. Check who authors the plan, not what the label says. The controls that agents need are covered in *Securing AI systems: the language and the checks* and the *AI Governance* chapter.
+Just as products are sometimes falsely labelled as AI, they can be falsely labelled as agents. A fixed workflow that calls a language model still uses AI, but it is not an agent under this chapter's definition if the model cannot choose the steps. A single-turn assistant is not necessarily an agent either. Check who determines the plan, not what the label says. The controls that agents need are covered in *Securing AI systems: the language and the checks* and the *AI Governance* chapter.
 
 ## 5. What makes AI hard to govern
 
@@ -159,7 +163,7 @@ Organisations often ask whether AI needs a separate strategy and separate govern
 
 Authoritative sources support both halves. The NIST AI Risk Management Framework says that the risks of AI systems are "in many ways unique" and "not comprehensively addressed by current risk frameworks". The same document says that it can be used alongside frameworks for "broader enterprise risks", because many AI risks, such as privacy, security and environmental impact, overlap with those of other software. ISO/IEC 42001 is built on the same harmonised structure as ISO 27001 and ISO 9001, so it can share their document control, audit and management review. In the UK, the government chose not to create an AI regulator or a single AI statute. It asked existing regulators to apply common principles in their own sectors (check the current position, as it is moving).
 
-For most organisations the answer is a specialised extension, not a separate discipline: **one governance chain with the same accountable owners, plus AI-specific controls, roles and lifecycle checkpoints.** The disagreement is mostly about how much new structure is justified. Strategy follows the same logic: keep **one strategy and one data foundation**, with AI as a distinct chapter or a short companion roadmap, so that AI work stays connected to the data it depends on. See the *AI Governance* chapter (which advises extending existing structures) and *Writing an AI strategy document*.
+For most organisations the answer is a specialised extension, not a separate discipline: **one governance chain with the same accountable owners, plus AI-specific controls, roles and lifecycle checkpoints.** The disagreement is mostly about how much new structure is justified. Strategy follows the same logic: keep **one strategy and one data foundation**, with AI as a distinct chapter or a short companion roadmap, so that AI work stays connected to the data it depends on. See the *AI Governance* chapter (which advises extending existing structures) and *Writing the AI strategy document*.
 
 ## 6. What AI needs
 
@@ -177,9 +181,31 @@ Each step up asks more of the layers beneath. An assistant that summarises a rep
 
 ## 7. Common misconceptions
 
-Several beliefs about AI still cause poor decisions, and each of them is wrong. AI is not new, since the field dates from 1956, and nor is it all hype. It is not neutral either: systems can reproduce and amplify the bias in their data. More training data does not always improve outputs, and AI does not excel at every task, so the choice of model matters and not every problem needs AI.
+There are many [popular misconceptions](https://bipartisanpolicy.org/explainer/ai-facts-and-myths/) about AI that can cause poor decisions. Here are some ways that AI is misunderstood:
 
-AI also carries real risk, including security vulnerabilities and wider societal and environmental impacts. It does not always save time, because checking outputs takes effort, and gains for individuals are not the same as gains for the organisation. Finally, access to AI is unequal, and AI will redefine work rather than simply remove it.
+
+- **#1 AI is a new phenomenon** - AI has a long history dating back to the 1950s with underlying technologies going back even further. AI is not new, but modern AI is an advancement unlike any before it.  
+
+- **#2 AI is clearly defined and understood** - AI has gone through various stages of evolution and can be viewed from different perspectives. Subjectiveness, AI Washing and the AI Effect also make defining AI challenging. The notion of AI is contested. 
+
+- **#3 AI revolves around Gen AI** - although ChatGPT was arguably a pivotal moment in AI history, there is more to AI than generative AI. Many other AI techniques exist, and many systems use a combination of generative AI and other methods. 
+
+- **#4 AI is neutral and unbiased** - AI systems can perpetuate (and even amplify) biases and views from the training data to the outputs. As the saying goes, Rubbish In Rubbish Out. AI systems are not objective and do not perform some kind of magic on input data. 
+
+- **#5 More training data, better outputs** - although there may be some truth in this, in the case of LLMs they seem to be finding scaling limits. In many instances, better outputs are coming from smaller amounts of higher quality data and fine-tuning.   
+
+- **#6 AI is all hype and will go away** - claims of AGI are often overstated, but there are some real tangible use cases where the AI we have now is delivering real value. AI is here to stay and is constantly evolving; it’s important to cut through the hype.  
+
+- **#7 AI offers equal access to all users** - there is a digital divide and users from certain countries do not all have the same experience. Also, people with access to different models will also have different experiences, especially as cost becomes a barrier.  
+
+- **#8 AI poses little risk** - there are numerous security vulnerabilities exposed in AI systems that are not found in other technologies. The dual-use dilemma also highlights that systems created for one purpose can be used for another with unintended consequences. AI systems can have serious societal and environmental impacts.  
+
+- **#9 AI will take all our jobs** - looking over history at other General Purpose Technologies then AI will certainly redefine people’s jobs. Yes, AI can automate certain tasks, and some jobs may go; but history has also taught us that new technologies can generate new types of jobs. 
+
+- **#10 AI always saves people time** - although AI can automate many tasks and save time, people need to be taught how to use the tools effectively. Often checking the output of AI for personal productivity can require a lot of effort and impact on time savings. Personal productivity gain does not equal enterprise productivity gain. 
+
+- **#11 AI excels at all tasks** - although modern models are highly capable and can be used for a range of tasks, selecting the right model for the right problem takes judgement. Also, not all problems require an AI solution, and a simpler method is often the better choice.  
+
 
 ## 8. The A8 AI Navigator
 
@@ -218,6 +244,17 @@ Where layers describe a system, **lenses** are perspectives for evaluating it, e
 Open the Navigator: [A8 AI Navigator](https://pdclough-a8.github.io/ai-navigator/).
 
 To see how the models behind most generative AI tools work, from tokens to next-word prediction, try A8's interactive [How a transformer works](https://pdclough-a8.github.io/interactive-transformer-explainer/).
+
+### Four ways of looking at AI
+
+This chapter has used four separate tools. They are not a hierarchy, none is built from another, and each answers a different question, so any one can be used on its own.
+
+| Tool | The question it answers |
+|---|---|
+| Perspectives (section 1) | Why definitions of AI differ |
+| The AI stack (section 3) | What a system is made of: model, system or product |
+| The technical layers (this section) | How to describe one system, from what it does down to how it is built |
+| The lenses (this section) | How to evaluate a system, and for whom |
 
 ## 9. Key takeaways
 

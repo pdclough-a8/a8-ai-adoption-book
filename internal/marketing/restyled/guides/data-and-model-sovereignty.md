@@ -35,13 +35,13 @@ Model upgrades can also change a compliance position without any change by you. 
 
 ## The UK legal framework
 
-Whichever tool is chosen, sending personal data outside the UK is a "restricted transfer" under the UK GDPR and needs a lawful route. As of September 2026 there are two main routes.
+A restricted transfer generally arises when UK GDPR applies to the processing and an organisation initiates disclosure or makes personal data accessible to a separate legal entity outside the UK. Remote access can count; the location of storage or network traffic alone does not settle the test. The ICO's guidance sets out three tests. Where a transfer is restricted, adequacy and appropriate safeguards are the main routes, with limited exceptions that require separate justification.
 
 The first is **adequacy regulations** (UK government decisions that a country gives equivalent protection). The UK-US data bridge (the "UK Extension" to the EU-US Data Privacy Framework) covers transfers to US recipients that are active on the Data Privacy Framework list, so check the recipient's listing. Where the recipient is not covered, the second route is **the IDTA or the UK Addendum**: the International Data Transfer Agreement (the UK's standard contract for restricted transfers) or the UK Addendum (an add-on that makes the EU standard contractual clauses work under UK law) to the EU standard contractual clauses. It is used with a transfer risk assessment (a check that the destination's laws will not weaken the protection), which the ICO's guidance calls a "data protection test".
 
-Either way, the transfer needs **records and assessments** behind it. Record AI subprocessors (other companies the vendor uses to process your data) in the record of processing activities (ROPA, your list of what personal data you process and why), and complete a data protection impact assessment (DPIA) where the processing is likely to result in high risk.
+Keep **records proportionate to the applicable duties**. Document recipients, relevant AI subprocessors (companies the vendor uses to process data), the transfer route and the processing purposes. Complete a DPIA where processing is likely to result in high risk. Adequacy does not itself require an IDTA or transfer risk assessment, although the organisation's other data protection duties remain.
 
-The ICO refreshed its international transfers guidance on 15 January 2026 to reflect the Data (Use and Access) Act 2025, but the legal position under these routes is not entirely settled. Some commentators consider the basis for adequacy contested following a June 2026 US Supreme Court ruling on the independence of the Federal Trade Commission (FTC). For that reason, keep the IDTA or the Addendum as a fallback rather than relying on the bridge alone.
+The ICO refreshed its international transfers guidance on 15 January 2026 to reflect the Data (Use and Access) Act 2025. Check the recipient's eligibility and the continuing validity of the chosen route before transfer and when circumstances change. An IDTA or Addendum is not an automatic fallback: where needed, it must be supported by the required assessment and effective safeguards.
 
 ## Match the tool to the data
 
@@ -50,8 +50,8 @@ With a lawful route in place, classify the data, then decide which tools may han
 | Tier | Example uses | Conditions |
 |---|---|---|
 | Green: public or low-risk | Drafting, research on public information, summarising internal documents with no personal data, code without secrets | Organisational account only; human review of outputs; AI use declared under the organisation's policy |
-| Amber: internal confidential | Summarising emails or documents containing personal data, themes from anonymised survey results, assistants on code repositories without secrets, connectors for a restricted pilot group | DPIA completed; contracts checked; transfer mechanism recorded; data minimised or pseudonymised; retention set deliberately |
-| Red: regulated or personal | Personal or special category data with residency requirements, identifiable HR records, credentials and secrets, data barred by contract from third-party AI, automated decisions about individuals | Do not use tools that lack a residency commitment. Use deployments pinned to a region you accept, or models you host |
+| Amber: internal confidential | Summarising emails or documents containing personal data, themes from anonymised survey results, assistants on code repositories without secrets, connectors for a restricted pilot group | DPIA screening and assessment where required; contracts and any restricted-transfer route checked; data minimised or pseudonymised; retention set deliberately |
+| Red: regulated or personal | Special category data, identifiable HR records, credentials and secrets, contract-restricted data, significant automated decisions | Require specific approval, a lawful purpose, access controls and any required assessments. Residency is only one condition; region pinning or self-hosting alone does not make the use acceptable |
 
 The data tier is only half of the match. Tools also differ by tier of account, whichever model is behind them, and the account tier affects training on your data, admin controls and retention.
 
@@ -67,7 +67,7 @@ Personal accounts fall under consumer terms, which is why they should not be use
 
 ## How common tools differ
 
-The same model can be processed in a different place depending on how it is bought. The table shows the position for a UK organisation as of September 2026, drawn from vendor documentation and secondary commentary. Re-check it quarterly and confirm the setting for your own tenant, because defaults and availability have changed several times in 2026. The comparison is an example, and the questions in the next section apply to any tool.
+The same model can be processed in a different place depending on how it is bought. The table is a **working comparison for author verification**, recording claims reported as of September 2026. Row-specific primary sources and contract terms have not yet been confirmed in this review. Do not treat its suitability labels as approvals or use it for procurement until each row has a dated source, the applicable service tier and confirmation for the organisation's tenant. The questions in the next section remain the basis for that check.
 
 | Tool or tier | Residency position (as of September 2026) | Suitability |
 |---|---|---|
@@ -84,7 +84,7 @@ Three cautions apply. First, one model can be governed differently on each surfa
 
 ## Questions to ask vendors
 
-Because so much depends on the tier, the model and the configuration, the answers have to come from the vendor, in terms specific enough to rely on. The questions below prompt judgement and improve the chances of successful adoption, but do not guarantee it.
+Because so much depends on the tier, the model and the configuration, the answers have to come from the vendor, in terms specific enough to rely on.
 
 - Which tier is being bought, and which terms apply to that tier?
 - Does residency cover storage, processing or both, and for which services and models?

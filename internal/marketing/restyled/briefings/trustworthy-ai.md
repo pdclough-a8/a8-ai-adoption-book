@@ -38,7 +38,7 @@ The two are correlated but not identical, and the difference works in both direc
 
 If trust has to rest on evidence, the next question is evidence of what. The book draws on three complementary framings of the answer, running from the organisational to the technical.
 
-The broadest is **the EU HLEG's "lawful, ethical, robust"** (2019). It is the organisational-structure view, and the direct source of the three-pillar model of Responsible AI described in the *AI Compliance* chapter, Section 2.2. The HLEG then translated that view into **seven key requirements**, properties a system should show, which the table in Section 3.1 lists. To make them usable, it also published the **Assessment List for Trustworthy AI (ALTAI)** as a practical self-assessment against them.
+The broadest is **the EU HLEG's "lawful, ethical, robust"** (2019), which informs this book's adapted three-pillar model (*AI Compliance*, Section 2.2). The HLEG also sets out **seven key requirements**, listed in Section 3.1, and published the **Assessment List for Trustworthy AI (ALTAI)** to support self-assessment.
 
 The most technical framing is **NIST's seven characteristics** (AI 100-1). They are the closest to a technical specification and the most widely cited, which is why Section 3 uses them as its starting point.
 
@@ -72,7 +72,7 @@ A team working to more than one framework soon finds that they use different wor
 | (not a separate NIST characteristic) | Human agency and oversight | Human oversight (Art. 14) | Human rights, democratic values and fairness |
 | (not a separate NIST characteristic) | Societal and environmental well-being | - | Inclusive growth, sustainable development and well-being |
 
-Three points follow from the comparison. First, **human oversight** and **societal and environmental well-being** are explicit in the HLEG list but are not separate NIST characteristics, so a team working only from NIST should add them deliberately. Second, **ISO/IEC 42001** asks the organisation to set AI objectives and manage them through its management system. Its Annex C lists example objectives (accountability, fairness, privacy, robustness, safety, security, and transparency and explainability) that line up closely with the characteristics above. Third, the frameworks differ in force: EU AI Act obligations bind high-risk systems in scope, while the others are voluntary. The *AI Regulation: EU & UK Focus* chapter and *AI Compliance* cover scope and timing.
+Three points follow. First, human oversight and societal and environmental effects are not separate labels in NIST's seven characteristics, but they are addressed elsewhere in the AI RMF. Do not treat this table as the full framework. Second, ISO/IEC 42001 asks organisations to set and manage AI objectives; its Annex C gives examples related to these characteristics. Third, the instruments differ in legal force. *AI Regulation: EU & UK Focus* and *AI Compliance* explain applicability and timing.
 
 ---
 
@@ -86,7 +86,7 @@ It would be convenient if every characteristic could be pushed to its maximum, b
 - **Transparency and security**: detailed disclosure of how a system works can help an attacker.
 - **Safety and usefulness**: tighter safeguards can cause a system to refuse legitimate requests.
 
-Nor can a strong score on one dimension make up for a weak one: a secure but unfair system, or an accurate but uninterpretable one, is not trustworthy. Because the balance has to be struck somewhere, trade-offs must be **made deliberately, by someone with the authority to make them, and recorded**, rather than arising by default from whatever the build team optimised. In practice that takes four steps:
+A strong score cannot offset a breach of law or an unacceptable risk on another dimension. However, the required level of interpretability, for example, depends on the use and who needs an explanation. Trade-offs must therefore be **made deliberately, by an authorised owner, and recorded**, within legal and ethical limits. In practice that takes four steps:
 
 1. Identify which characteristics matter most for this use case and the people affected, using the risk tier from the *AI Governance* chapter.
 2. Set a target or threshold for each important characteristic, before build, so that testing has something to be checked against.
@@ -126,7 +126,7 @@ Building trustworthiness in is only half the task; the organisation also has to 
 - Human oversight arrangements, including how the organisation stops meaningful review from becoming a formality (see the *AI Governance* chapter)
 - The monitoring plan, alert thresholds and the deactivation trigger (the condition that switches the system off)
 
-The pack is what lets an organisation pass the test set in the *AI Maturity and Adoption* chapter. Asked to prove that a system is reliable, explicable and fair, could the organisation produce the evidence, or would it have to assemble it under pressure?
+The pack is what lets an organisation pass a simple test. Asked to prove that a system is reliable, explicable and fair, could the organisation produce the evidence, or would it have to assemble it under pressure?
 
 The DeLone and McLean model described in *Measuring the success of an AI system* is one way to organise the validation and monitoring evidence that goes into the pack.
 
@@ -149,7 +149,6 @@ Trustworthiness is maintained, not achieved once. The Operate & Monitor activiti
 
 ## 7. Practical checklist
 
-This checklist improves your chances of building systems that people can reasonably rely on, but it does not guarantee that outcome; each item prompts judgement.
 
 1. **Treat trustworthiness as a system property** - assess it system by system through the project lifecycle, rather than assuming that organisational maturity guarantees it.
 2. **Choose and name your characteristics** - use NIST's seven as the base, and add human oversight and societal and environmental well-being if you work from them alone.

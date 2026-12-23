@@ -1,4 +1,6 @@
 [
+ {"t": "Essential route", "m": ["essential route"]},
+ {"t": "Checkpoints (organisation decision points)", "m": ["checkpoint 1", "checkpoint 2", "checkpoint 3", "decision points"]},
  {"t": "DeLone and McLean model", "m": ["delone and mclean", "delone & mclean"]},
  {"t": "Acceptable use policy", "m": ["acceptable use", "acceptable-use"]},
  {"t": "Accountability", "m": ["accountability", "accountable"]},

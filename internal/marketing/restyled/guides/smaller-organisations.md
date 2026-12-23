@@ -65,7 +65,7 @@ With the documents in place, a small pilot needs three stages rather than the fi
 
 **Use and monitor** starts by going live with a small group if you can. Check in after two weeks, then monthly, asking whether it does what you expected, whether anyone has raised a concern and whether the risk log needs updating. A decommissioning plan can wait, but record what data the tool can access, so that switching it off later brings no surprises.
 
-Figure 16 (page {{FIGPAGE:16}}) in *Scaling AI: operating model, portfolio and cost* sets out the functions involved in delivering an AI system, and describes how a small team, or squad, can build and prove a pilot and then hand it over. In a small organisation one person may hold several of those functions.
+Figure {{FIG:delivery-lifecycle-full}} (page {{FIGPAGE:delivery-lifecycle-full}}) in *Scaling AI: operating model, portfolio and cost* sets out the functions involved in delivering an AI system, and describes how a small team, or squad, can build and prove a pilot and then hand it over. In a small organisation one person may hold several of those functions.
 
 ---
 
@@ -120,7 +120,6 @@ Internal audit (9.2) need not mean a separate function either: an annual check b
 
 ## 7. Practical checklist
 
-This checklist prompts judgement and improves the chances of successful adoption but does not guarantee it.
 
 1. Write the one-page AI vision note before starting anything.
 2. Publish the acceptable-use policy before anyone uses a public AI tool with company data.

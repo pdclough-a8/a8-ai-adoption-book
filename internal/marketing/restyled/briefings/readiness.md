@@ -77,12 +77,14 @@ Other models label a similar progression differently. PwC's AI Capability Maturi
 
 ### 3.3 How scoring handles the binding constraint
 
-A simple average is a poor guide to readiness, since a strong pillar can make it hard to see the one that is stopping progress. The assessment therefore does not average the pillars:
+A single overall score can obscure a capability that is stopping progress. The assessment therefore combines an average with explicit gates and a separate pillar profile:
 
-- The overall score is a **weighted geometric mean** (an average that penalises weak pillars), which moves the result towards the weakest pillars, so that strong areas cannot mask them.
+- The overall score is a **weighted geometric mean**, an average that allows less compensation between strong and weak pillars than an arithmetic mean of the same positive scores and weights. Strong scores can still offset weak ones; the gates provide the separate limits.
 - **Data Foundation** and **Governance, Risk & Responsible AI** act as gates: a very low score in either caps the overall level at Emerging, however well the other pillars score.
 - Questions that do not apply, for example build questions for an organisation that only uses AI tools, are marked not applicable and left out, not scored as zero.
 - An optional **evidence mode** asks users to provide supporting evidence for high scores. An unconfirmed high score is counted at a lower level in a second, evidence-adjusted result.
+
+These are the assessment's stated scoring rules. Before relying on an implementation, check its weights, gate thresholds, handling of missing answers and evidence adjustments against worked examples. Neither the ordinal scores nor the failure-mode ratings are validated probabilities of project success or failure.
 
 ### 3.4 Reading the results
 
@@ -137,7 +139,6 @@ An assessment can also be a sensitive subject. People may feel that a low score 
 
 ## 7. Practical checklist
 
-Each item prompts judgement and improves the chances of successful adoption but does not guarantee it.
 
 1. **Assess before committing** - run a readiness assessment before finalising an AI strategy's roadmap and sequencing, rather than after pilots have already stalled.
 2. **Cover all the pillars** - not just the technical ones. Strategy, data, technology, people, governance, process and portfolio all determine whether AI reaches production.

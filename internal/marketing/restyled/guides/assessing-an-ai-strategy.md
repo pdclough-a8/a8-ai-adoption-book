@@ -128,7 +128,6 @@ This pattern, clear on process and silent on measurement, is typical. It does no
 
 ## 9. Practical checklist
 
-Each item prompts judgement and improves the chances of finding gaps early but does not guarantee that a strategy will succeed.
 
 1. **Record the document, version, date and author** before you start.
 2. **Decide the question** that the assessment must answer.

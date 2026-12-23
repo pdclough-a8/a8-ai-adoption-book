@@ -19,7 +19,7 @@ Once owners are named, they need records to own. The templates in this chapter g
 
 **Where to start.** If you already have a register or policy, compare it with the template and add only what is missing. You can ignore the ISO/IEC 42001 clause references unless you are working to the standard.
 
-Completed documents are not the goal in themselves. A policy nobody follows, or a register left to go stale, adds paperwork without reducing risk, so use the templates as prompts for real decisions and keep them up to date. Doing so improves your chances of successful AI adoption but does not guarantee it.
+Completed documents are not the goal in themselves. A policy nobody follows, or a register left to go stale, adds paperwork without reducing risk, so use the templates as prompts for real decisions and keep them up to date.
 
 Each template becomes a working document through the same four steps:
 

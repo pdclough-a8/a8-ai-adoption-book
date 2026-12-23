@@ -29,10 +29,10 @@ Following a card improves the chances of reaching a sound conclusion. It does no
 | Can we trust this survey, report or figure? | 1. Checking a claim before relying on it | *Why AI adoption succeeds and fails* |
 | Why do people use the tool, or not use it? | 2. Interviews and observation | *Human-centred AI adoption*; *Finding and shortlisting AI use cases* |
 | How many people feel this way, and is it changing? | 3. Surveys | *Human-centred AI adoption*; *AI Literacy* |
-| How much time or cost does it really save? | 4. Baseline and task timing | *Measuring the success of an AI system*; *Scaling AI* |
-| Have we tested it on enough cases? | 5. Choosing test cases | *Evaluating AI systems* |
+| How much time or cost does it really save? | 4. Baseline and task timing | *Measuring the success of an AI system*; *Scaling AI: operating model, portfolio and cost* |
+| Have we tested it on enough cases? | 5. Choosing test cases | *Evaluating AI systems: from tests to evals* |
 | Is option B better than option A? | 6. Comparing two options | *Choosing an approach and a model* |
-| Can we rely on an automated scorer? | 7. Checking that scorers agree | *Evaluating AI systems* |
+| Can we rely on an automated scorer? | 7. Checking that scorers agree | *Evaluating AI systems: from tests to evals* |
 | Did the pilot make the difference? | 8. A pilot with a comparison group | *Measuring the success of an AI system* |
 | Who should we include, and how many? | 9. Sampling and sample size | All of the above |
 

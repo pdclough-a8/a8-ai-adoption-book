@@ -37,13 +37,13 @@ Methods for understanding the context, deciding where AI should create value and
 | [Business Model Canvas](https://www.strategyzer.com/the-business-model-canvas-1) | A one-page view of how an organisation creates, delivers and captures value | Exploring how AI could create new value rather than only cut cost | Strategy; *Why AI adoption succeeds and fails* |
 | [Value Proposition Canvas](https://www.strategyzer.com/library/the-value-proposition-canvas) | A canvas matching what customers need with what a product offers | Testing whether an AI-enabled product or service meets a real need | Use cases |
 | [Futures and scenario planning](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts) | Structured ways to explore several plausible futures; the UK Government's Futures Toolkit sets out a range of them | Planning under regulatory and technological uncertainty | Strategy: risks and next steps |
-| [Three Horizons](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/enduring-ideas-the-three-horizons-of-growth) | A way of balancing today's business, emerging opportunities and longer-term options | Balancing quick wins against strategic bets in the AI portfolio | *Scaling AI*: portfolio |
+| [Three Horizons](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/enduring-ideas-the-three-horizons-of-growth) | A way of balancing today's business, emerging opportunities and longer-term options | Balancing quick wins against strategic bets in the AI portfolio | *Scaling AI: operating model, portfolio and cost*: portfolio |
 | [Cynefin framework](https://thecynefin.co/about-us/about-cynefin-framework/) | A sense-making framework that separates clear, complicated, complex and chaotic situations | Deciding whether a problem needs analysis or safe-to-fail experiments | Strategy; pilots |
 | Value and feasibility matrix | A two-by-two of strategic value against feasibility | Prioritising use cases into quick wins, strategic bets, defer and avoid | Explained in the *AI Strategy* chapter |
 | [RICE scoring](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/) | A score combining reach, impact, confidence and effort | Ranking a long list of ideas consistently | *Finding and shortlisting AI use cases* |
 | [MoSCoW prioritisation](https://www.agilebusiness.org/dsdm-project-framework/moscow-prioritisation.html) | Sorting requirements into must, should, could and won't have | Agreeing the scope of a pilot or release | Use cases; delivery |
 | [OKRs](https://www.whatmatters.com/faqs/okr-meaning-definition-example) | Objectives with a few measurable key results | Turning strategic priorities into measurable goals | Strategy: measures of success |
-| [Balanced scorecard](https://hbr.org/1992/01/the-balanced-scorecard-measures-that-drive-performance-2) | Measures across financial, customer, internal process and learning perspectives | Measuring AI's value beyond cost alone | Strategy; *Scaling AI* |
+| [Balanced scorecard](https://hbr.org/1992/01/the-balanced-scorecard-measures-that-drive-performance-2) | Measures across financial, customer, internal process and learning perspectives | Measuring AI's value beyond cost alone | Strategy; *Scaling AI: operating model, portfolio and cost* |
 
 ## Readiness and the organisation
 
@@ -63,7 +63,7 @@ Theories and methods for how people take up new technology, and how to support t
 |---|---|---|---|
 | [Technology Acceptance Model (TAM)](https://doi.org/10.2307/249008) | Davis's (1989) model in which perceived usefulness and perceived ease of use drive the intention to use a technology | Understanding why people do or do not use a tool, and measuring it | *Human-centred AI adoption*; failure pattern FM10 |
 | [UTAUT](https://doi.org/10.2307/30036540) | The Unified Theory of Acceptance and Use of Technology (Venkatesh et al., 2003): performance expectancy, effort expectancy, social influence and facilitating conditions | A fuller survey of the factors behind adoption, including support from the organisation | *Human-centred AI adoption* |
-| Diffusion of Innovation | Rogers's model of how a technology spreads through adopter groups along an S-curve | Planning how use will spread, from early adopters to the majority | Explained in the *AI Maturity and Adoption* chapter |
+| Diffusion of Innovation | Rogers's model of how a technology spreads through adopter groups along an S-curve | Planning how use will spread, from early adopters to the majority | Explained in *The AI Adoption Framework* |
 | [Kotter's 8-step process](https://www.kotterinc.com/methodology/8-steps/) | Eight steps for leading organisational change, from creating urgency to instituting change | Running an organisation-wide change programme | Explained in the *AI Adoption and Change Management* chapter |
 | [ADKAR model](https://www.prosci.com/methodology/adkar) | Awareness, desire, knowledge, ability and reinforcement | Diagnosing where a team or person is stuck in a change | Explained in the *AI Adoption and Change Management* chapter |
 | [Lewin's change model](https://www.cipd.org/uk/knowledge/factsheets/change-management-factsheet/) | Unfreeze, change and refreeze; the CIPD factsheet covers it alongside other change models | Explaining change as a process that needs preparation and consolidation | Change management |
@@ -73,7 +73,7 @@ Theories and methods for how people take up new technology, and how to support t
 
 ## Human-centred design
 
-Methods for understanding users and designing around them. They support *Human-centred AI adoption* and the testing parts of *Evaluating AI systems*.
+Methods for understanding users and designing around them. They support *Human-centred AI adoption* and the testing parts of *Evaluating AI systems: from tests to evals*.
 
 | Method | What it is | Use it for | Where it fits |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Tools for asking "is it right?" in a structured way. They support the *AI Ethics
 | Value Sensitive Design and IEEE 7000 | Methods for turning the values of stakeholders into requirements for a system | Building values into design rather than checking afterwards | Explained in the *AI Ethics* chapter |
 | [Algorithmic Transparency Recording Standard](https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub) | The UK Government's template for publishing information about algorithmic tools | Recording and publishing what a system does and how it is governed | *AI Compliance*; *Trustworthy AI* |
 | [Algorithmic Impact Assessment tool](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html) | The Government of Canada's questionnaire for scoring the impact of an automated decision system | A worked example of a structured impact assessment | *AI Ethics* |
-| [Fairlearn](https://fairlearn.org/) and [AI Fairness 360](https://aif360.res.ibm.com/) | Open-source toolkits for measuring and reducing unfairness in machine learning | Testing a model against the fairness definition the organisation has chosen | *AI Ethics*; *Evaluating AI systems* |
+| [Fairlearn](https://fairlearn.org/) and [AI Fairness 360](https://aif360.res.ibm.com/) | Open-source toolkits for measuring and reducing unfairness in machine learning | Testing a model against the fairness definition the organisation has chosen | *AI Ethics*; *Evaluating AI systems: from tests to evals* |
 | [InterpretML](https://interpret.ml/) | An open-source toolkit for explaining machine-learning models | Producing explanations of how a model behaves, and evidence for the evidence pack | *Trustworthy AI* |
 
 ## Risk, governance and compliance
@@ -127,7 +127,7 @@ Methods for finding and testing AI-specific threats. They support *Securing AI s
 
 ## Delivery, evaluation and value
 
-Methods for delivering AI systems and showing that they deliver value. They support the *AI Project Lifecycle* chapter, *Evaluating AI systems* and *Scaling AI: operating model, portfolio and cost*.
+Methods for delivering AI systems and showing that they deliver value. They support the *AI Project Lifecycle* chapter, *Evaluating AI systems: from tests to evals* and *Scaling AI: operating model, portfolio and cost*.
 
 | Method | What it is | Use it for | Where it fits |
 |---|---|---|---|
@@ -139,10 +139,10 @@ Methods for delivering AI systems and showing that they deliver value. They supp
 | [CRISP-DM](https://www.datascience-pm.com/crisp-dm-2/) | The cross-industry process for data mining: business understanding, data understanding, preparation, modelling, evaluation and deployment | Structuring the data and modelling work inside a project | *AI Project Lifecycle* |
 | [DeLone and McLean model](https://doi.org/10.1287/isre.3.1.60) | A model of information systems success (1992, updated 2003) in which system, information and service quality influence use and user satisfaction, which lead to net benefits | Bringing evidence from several teams into one view of success for an AI system | Explained in *Measuring the success of an AI system* |
 | [GDS agile delivery phases](https://www.gov.uk/service-manual/agile-delivery) | Discovery, alpha, beta and live, as used across UK government | A delivery lifecycle to attach AI checks to | *AI Project Lifecycle* |
-| [Lean Startup](https://theleanstartup.com/principles) | Build, measure and learn in short cycles, testing assumptions with a minimum viable product | Running pilots as experiments with clear success criteria | Pilots; *Scaling AI* |
-| [Theory of change](https://www.theoryofchange.org/what-is-theory-of-change/) | A map from activities through intermediate outcomes to long-term impact, with the assumptions made explicit | Setting out how an AI initiative is expected to create value | Strategy; *Scaling AI*: business case |
-| [Benefits management](https://www.gov.uk/government/publications/guide-for-effective-benefits-management-in-major-projects) | Identifying, owning, tracking and realising benefits, as set out in UK government guidance | Tracking whether AI delivers what the business case promised | *Scaling AI* |
-| [Five-case model](https://www.gov.uk/government/publications/business-case-guidance-for-projects-and-programmes) | HM Treasury's strategic, economic, commercial, financial and management cases | Structuring the business case for scaling | Explained in *Scaling AI* |
+| [Lean Startup](https://theleanstartup.com/principles) | Build, measure and learn in short cycles, testing assumptions with a minimum viable product | Running pilots as experiments with clear success criteria | Pilots; *Scaling AI: operating model, portfolio and cost* |
+| [Theory of change](https://www.theoryofchange.org/what-is-theory-of-change/) | A map from activities through intermediate outcomes to long-term impact, with the assumptions made explicit | Setting out how an AI initiative is expected to create value | Strategy; *Scaling AI: operating model, portfolio and cost*: business case |
+| [Benefits management](https://www.gov.uk/government/publications/guide-for-effective-benefits-management-in-major-projects) | Identifying, owning, tracking and realising benefits, as set out in UK government guidance | Tracking whether AI delivers what the business case promised | *Scaling AI: operating model, portfolio and cost* |
+| [Five-case model](https://www.gov.uk/government/publications/business-case-guidance-for-projects-and-programmes) | HM Treasury's strategic, economic, commercial, financial and management cases | Structuring the business case for scaling | Explained in *Scaling AI: operating model, portfolio and cost* |
 
 ## How to run ten of them
 
