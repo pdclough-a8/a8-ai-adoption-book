@@ -131,6 +131,14 @@ The third, **indirect prompt injection through email and documents**, needs only
 
 Checks for assistants are therefore mostly a matter of configuration and governance: a permissions clean-up, an approved connector list, logging, user guidance on untrusted content, and a vendor assurance review. The *Microsoft Copilot: what to consider for one specific tool* guide applies these to one product.
 
+## Retrieval, prompts and logging
+
+Systems that combine a language model with retrieved documents (retrieval-augmented generation, or RAG) or with written instructions (prompts) need three controls that conventional software does not. Each can run through the organisation's existing change and records processes.
+
+- **Governed retrieval content.** Treat the documents that the system retrieves from as a controlled dataset. Name an owner, approve what is added, remove outdated or superseded material, and apply the access rights of the original documents, so that the system cannot show a user content that they could not open directly. Record the sources in the data card (see *Templates: draft AI management documents*).
+- **Versioned prompts.** System prompts and prompt templates affect behaviour as much as code does. Keep them under version control, review each change, test it against the evaluation set (see *Evaluating AI systems: from tests to evals*), and record which version produced which output.
+- **A minimum logging standard.** Agree what every such system records: the date and time, the user or service, the prompt version, the model and its version, the sources retrieved, the output, any filter that fired and any human override. Logs may hold personal data, so set a retention period that balances investigation against data protection, and restrict who can read them.
+
 ## Agents
 
 Agents carry a higher level of risk. An agent acts as well as answers, so when it fails, the failure changes systems and records rather than just producing a wrong reply. Five controls limit the harm:

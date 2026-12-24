@@ -58,17 +58,19 @@ The actions in the earlier chapters produce a set of documents. Organisations th
 | **AI inventory** | Every built, bought and embedded AI system, with an owner, its data and its risk tier | Asset register and record of processing |
 | **Risk appetite statement and risk register** | How much risk the organisation accepts, and the risks for each system with owners | Enterprise risk appetite and risk register |
 | **Training and competence record** | Who has been trained in what, and when | Existing training records |
+| **Exception register** | Each approved departure from a policy or control, with the reason, the compensating control, the approver and an expiry date | Existing policy exception or risk acceptance process |
 | **Traceability matrix** | Each requirement linked to the evidence that satisfies it | Requirements traceability in delivery |
 | **Risk classification** | The system's risk tier, for example under the EU AI Act, with the reasons | Existing risk rating, with EU AI Act tiers added |
 | **Data protection impact assessment (DPIA)** | The risks to people from processing personal data, and how they are reduced | Existing DPIA process |
 | **AI impact assessment** | Wider harms to people, society and the environment, including harms with no legal trigger | DPIA and equality impact assessment |
 | **Supplier assessment** | Suppliers' answers on data use, security testing, notice of model changes and exit | Third-party risk review |
+| **Data card** | The source, owner, licence or lawful basis, sensitivity, known gaps and permitted uses of each dataset used to train, ground or evaluate a system | Data catalogue entry and record of processing |
 | **Model card** | Intended use, data, performance and known limitations | Largely new; sits beside the design document |
 | **Evaluation report** | Results against the eval set and the pass marks | Test report, with AI-specific methods |
 | **Security assessment** | The threat model, security testing and red-team findings, with fixes | Security testing and threat modelling |
 | **Go/no-go report** | The evidence against the agreed criteria, the decision, and who accepted the residual risk | Release approval |
 | **Monitoring and assurance reports** | Drift, bias, accuracy, incidents and the log of human overrides | Service monitoring and audit reports |
-| **Incident log and corrective actions** | What went wrong, who was told and what changed | IT and security incident log |
+| **Incident log and corrective actions** | What went wrong, how serious it was, who was told and what changed, with a post-incident review for serious incidents | IT and security incident log |
 | **Closure record** | Retirement of the system, deletion of data and lessons learned | Project closure and asset retirement |
 
 ---
@@ -202,6 +204,8 @@ The actions in the earlier chapters produce a set of documents. Organisations th
 | Accepted by | [name and date; required for anything not low] |
 | Review date and status | [date, open / closed] |
 
+**Exceptions.** Where a system cannot yet meet a policy or control, record the exception in the risk log or in a separate exception register. Note the requirement that is not met, the reason, the compensating control, the approver and an expiry date, usually no more than [six months] ahead. An exception does not renew automatically. At expiry it is either closed, because the control is now in place, or re-approved by a fresh decision. An expired exception that is still in use is treated as an incident (template 9).
+
 ---
 
 ## 6. AI impact note (about a page per system)
@@ -263,6 +267,16 @@ Have a legal expert review contract terms.
 | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
 Some incidents must be reported to a regulator or affected people within set times. [Confirm which apply to you with a legal expert.]
+
+**Severity scale (suggested).** A shared scale means that the response is proportionate and that different people rate the same incident in the same way. Adjust the wording and the times to your organisation.
+
+| Level | Meaning | Example | Suggested response |
+|---|---|---|---|
+| 1 (high) | Serious harm to people, a legal breach or wide exposure of data | An assistant discloses personal data; an automated decision harms a customer | Switch off or restrict the system at once. Tell the senior owner immediately. Decide within [24 hours] whether the regulator or affected people must be told |
+| 2 (medium) | Limited harm, or a control that failed but was contained | Wrong outputs reach some customers and are corrected | Contain within [one working day]. Identify the cause within [ten working days] |
+| 3 (low) | No harm, or a near miss | A guardrail blocked an unsafe output | Log it and review it at the next monthly check |
+
+**Post-incident review.** For levels 1 and 2, hold a short review within [ten working days]. The system owner, the people who responded and an independent reviewer attend. The review records the timeline, the cause, what worked and what did not, and corrective actions, each with an owner and a due date. The actions go into the corrective action log in template 10. The review examines the system and the process and does not assign blame, so that people report incidents early.
 
 ---
 
