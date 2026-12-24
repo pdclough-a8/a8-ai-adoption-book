@@ -161,11 +161,23 @@ Output: screened list and "not now" list with reasons.
 
 The sixth stage chooses the shortlist. It is step 4 of the strategy steps ("Detail and prioritise"), and it uses the value/feasibility matrix (*AI Strategy*, Section 3.1a).
 
-- Write a **one-page profile** for each screened idea: value, cost, dependencies, complexity, data, risk tier and owner.
+- Write a **one-page profile** for each screened idea, using the template below. The profile is also the paper that the approval body reviews at gate G1 (confirm scope and risk tier, in *Project lifecycle*), and its entries are carried into the use-case register.
 - **Score** each on value and feasibility, 1 to 5. Each person scores alone first, then the group discusses differences.
 - Place each idea on the matrix (quick wins, strategic bets, defer, avoid).
 - Apply the **build, buy or partner rule**.
 - Check the shortlist as a **portfolio**: a mix of quick wins and strategic bets, a spread across functions and categories, and shared platforms and data.
+
+| Section | What to record |
+|---|---|
+| Problem and owner | The problem or opportunity in one or two sentences, the business owner who will sponsor it and the people affected |
+| Type of AI and category | Generative, predictive or agentic, and Adopt, Enable or Build. Agentic uses need the closest look at oversight |
+| Data needed | Each dataset, who owns it, its sensitivity tier, whether it includes personal data and the lawful basis, and whether it exists and is accessible today |
+| Risks and risk tier | The main risks (for example inaccurate output, bias, privacy, security, supplier dependence), the proposed risk tier, any EU AI Act or sector classification, and the human oversight proposed |
+| Value | The measure that will show benefit (for example handling time, accuracy, throughput or risk reduced), its baseline, and an estimated range with the assumptions behind it. State what cannot yet be estimated |
+| Cost and effort | Build or licence cost, run cost, skills needed and the main dependencies |
+| Decision requested | What the approval body is asked to decide (for example proceed to a pilot), the conditions, and the date for review |
+
+The profile is a prompt for judgement. A completed template does not show that the idea is sound, and estimates made at this stage are usually uncertain, so state them as ranges.
 
 Feasibility means something different for each category. For Adopt and Enable ideas it is mainly a matter of rollout and adoption effort, licensing cost and change management. For a Build idea it turns on data readiness, skills, build and run cost, and ownership.
 
