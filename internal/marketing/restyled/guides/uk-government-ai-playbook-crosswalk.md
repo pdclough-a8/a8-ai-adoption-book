@@ -113,6 +113,7 @@ The Playbook also points readers to specific tools and references. The table not
 | [Introduction to AI assurance](https://www.gov.uk/government/publications/introduction-to-ai-assurance) | DSIT | Listed in Appendix E |
 | Service Standard, Technology Code of Practice | UK Government | The Service Standard is referenced as a delivery lifecycle in the *AI Project Lifecycle* chapter |
 | Secure by Design, Cyber Security Standard, National Cyber Security Centre (NCSC) guidance | UK Government, NCSC | NCSC's AI security guidelines in *Securing AI systems: the language and the checks*; Secure by Design and the Cyber Security Standard not covered |
+| AQuA Book (analytical quality assurance) | HM Treasury, now maintained by the Government Analysis Function | Not named in the Playbook, but widely used by government analysts. It sets out roles and checks for assuring analysis across its lifecycle, which applies to evaluating AI outputs and models: see *Evaluating AI systems: from tests to evals* and Appendix E |
 | Green Book, Sourcing Playbook, Procurement Act 2023 | UK Government | Public-sector spend and procurement: not covered, by design |
 
 ## Where the guide goes further
@@ -124,6 +125,10 @@ The differences between the two run in both directions. The guide goes beyond th
 In the other direction, the Playbook goes further on **AI security**, where it covers secure-by-design practice; *Securing AI systems: the language and the checks* covers the AI-specific threats, such as prompt injection and data poisoning. The Playbook also says more about **use cases to avoid** and gives more detail on generative AI limitations. The rest is specific to government. It includes **public-sector procurement mechanics**, namely the Green Book, thresholds for spend control, framework agreements and the Procurement Act. It also includes **mandatory transparency recording** for central government (ATRS), **civil service learning** and a cross-government **community of practice**.
 
 Anyone working in or for a government department should take these from the Playbook itself and follow them alongside this framework.
+
+## Why a crosswalk matters
+
+In government, decision-makers tend to give weight to work that shows how it relates to the documents they are required to follow. An adoption approach that does not reference the Playbook, or the quality assurance expected under the AQuA Book, may be set aside even if its content is sound. The same applies in other regulated sectors. A crosswalk that maps the framework to the sector's own guidance is a way to gain acceptance, and the scan in step 2 of the route is the point at which to identify which documents to map against.
 
 ## Notes on this comparison
 

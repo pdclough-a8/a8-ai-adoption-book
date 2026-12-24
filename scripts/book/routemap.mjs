@@ -31,7 +31,7 @@ function page1() {
   const X = 62, LX = 96, LW = 362;
   const stops = [
     ['1  Name an accountable executive', 'and set up the AI working group with a written remit (11)', 'S'],
-    ['2  Scan and set rules', 'What AI is in use, with an owner for each, and which laws, regulators and sector guidance apply; an acceptable-use policy and principles (11, 10, 7, 9)', 'S'],
+    ['2  Scan and set rules', 'What AI is in use, with an owner for each; which laws, regulators and sector standards apply; the risk, governance and data governance already in place; an acceptable-use policy and principles (11, 10, 7, 9)', 'S'],
     ['3  Develop the AI strategy', 'Start with a one-page direction (why AI, first problems, what is out of scope), then build it into an approved strategy and roadmap as use cases and readiness results come in (5)', 'S'],
     ['4  Assess readiness', 'Eight pillars, including a check of the data and systems already in place; fix the binding constraint first (6)', 'S'],
     ['5  Prepare the people', 'Brief everyone, nominate a champion, name a change lead for each pilot; coach line managers (7, 8)', 'S'],
@@ -78,7 +78,7 @@ function page1() {
   s += `<rect x="${px}" y="${py + 470}" width="${pw}" height="112" rx="8" fill="#fff" stroke="${INK}" stroke-width="1.8" stroke-dasharray="5 4"/>`;
   s += T(px + 14, py + 496, 'Pilots that stop', 13.5, { bold: true }) + para(px + 14, py + 516, wrap('Stopping or parking a pilot is a normal outcome, not a failure (13). Record why, and keep what was learned.', pw - 28, 11.5), 11.5, { fill: '#3d4246' });
   s += `<rect x="${px}" y="${py + 590}" width="${pw}" height="232" rx="8" fill="${PAPER}" stroke="#b4b9be" stroke-width="1"/>`;
-  s += T(px + 14, py + 616, 'About this route', 13.5, { bold: true }) + para(px + 14, py + 636, wrap('These are the key stops, not every activity, and the order is flexible: stops can overlap and one already done can be passed over. Accountability comes first, and checkpoint 1 comes before the first pilot starts. Appendix B lists other activities, such as a risk register and an incident log. A smaller organisation uses the S stops (steps 1 to 6). Approval at each gate depends on the risk level (11).', pw - 28, 10.5, 0.5), 10.5, { fill: '#3d4246' });
+  s += T(px + 14, py + 616, 'About this route', 13.5, { bold: true }) + para(px + 14, py + 636, wrap('These are the main stops, not every activity, and the order is flexible: stops can overlap and one already done can be skipped. Accountability comes first, and checkpoint 1 comes before the first pilot starts. Appendix B lists other activities, such as a risk register and an incident log. A smaller organisation uses the S stops (steps 1 to 6). Approval at each gate depends on the risk level (11).', pw - 28, 10.5, 0.5), 10.5, { fill: '#3d4246' });
   s += footer(1) + '</svg>';
   return s;
 }

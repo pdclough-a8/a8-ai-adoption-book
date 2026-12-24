@@ -207,16 +207,16 @@ export function bookMapSvg(num, link = false) {
 }
 
 // The adoption journey: how adoption tends to unfold, in three overlapping phases. `refs(rels)` formats the chapter or section references for a cell.
-const JOURNEY_PHASES = [['Phase 1: Foundations', 'typically 0 to 6 months'], ['Phase 2: Scale', 'typically 6 to 18 months'], ['Phase 3: Embed', 'typically 18 to 36 months']];
+const JOURNEY_PHASES = [['Phase 1: Foundations', 'Steps 1-6'], ['Phase 2: Scale', 'Step 7'], ['Phase 3: Embed', 'Step 8']];
 const R = (n) => (n.includes('/') ? n : `guides/${n}`);
 const SC = 'scaling-ai-operating-model-portfolio-and-cost';
 const JOURNEY_ROWS = [
-  [['Direction and', 'use cases'], [
-    ['Agree why AI is used and what is out of scope; gather and screen use cases', ['briefings/strategy', 'finding-and-shortlisting-ai-use-cases']],
-    ['Choose a first wave; decide build, buy or partner; plan the path to production', ['finding-and-shortlisting-ai-use-cases', 'choosing-an-approach-and-a-model', SC]],
+  [['Strategy and', 'use cases'], [
+    ['One-page direction: why AI, first problems, what is out of scope; gather and screen use cases', ['briefings/strategy', 'finding-and-shortlisting-ai-use-cases']],
+    ['Approved strategy and roadmap built from the use cases; choose a first wave; build, buy or partner', ['finding-and-shortlisting-ai-use-cases', 'choosing-an-approach-and-a-model', SC]],
     ['Refresh the portfolio; scale, change or retire each use case on evidence', [SC, 'measuring-ai-success']]]],
   [['Readiness and', 'foundations'], [
-    ['Baseline readiness; start an inventory of the AI in use; check data for the first cases', ['briefings/readiness', 'using-the-readiness-assessment']],
+    ['Baseline readiness, including a data check; review the AI tools and systems already in place', ['briefings/readiness', 'using-the-readiness-assessment']],
     ['Fix the pillar that holds the rest back; shared tools for evaluation and monitoring', ['using-the-readiness-assessment', 'evaluating-ai-systems']],
     ['Re-assess every 6 to 12 months; extend the platform; agents once foundations hold', ['using-the-readiness-assessment', 'securing-ai-systems']]]],
   [['People and', 'change'], [
@@ -224,7 +224,7 @@ const JOURNEY_ROWS = [
     ['Role-based training; peer champions; a change lead for each project; trials with real users', ['briefings/adoption-change-management', 'human-centred-ai-adoption']],
     ['Skills built into role profiles; measure sustained use, not only launch', ['briefings/literacy', 'briefings/adoption-change-management']]]],
   [['Responsible AI', 'and security'], [
-    ['Accountable executive and committee; principles; risk tiers; DPIA check for personal data', ['briefings/responsible-ai', 'briefings/governance', 'governance-on-a-page']],
+    ['Inventory; review existing risk, governance and data governance; scan regulators and standards; set policy and risk tiers', ['briefings/responsible-ai', 'briefings/governance', 'briefings/regulation']],
     ['Risk-tiered checks in delivery; supplier checks; security testing before release', ['briefings/project-lifecycle', 'securing-ai-systems', 'deploying-and-using-ai']],
     ['Internal audit; ISO/IEC 42001 path if needed; evidence for regulatory dates', ['briefings/governance', 'briefings/compliance', 'briefings/regulation']]]],
   [['Delivery and', 'evidence'], [
@@ -233,9 +233,9 @@ const JOURNEY_ROWS = [
     ['Quarterly portfolio review; cost per outcome; retire with a plan', [SC, 'briefings/trustworthy-ai']]]],
 ];
 const JOURNEY_GATES = [
-  ['Ready to pilot:', 'owner named, policy in place, risk tier set, baseline recorded', ['briefings/project-lifecycle']],
-  ['Ready to scale:', 'benefit owner, cost forecast and controls shown to work', [SC, 'measuring-ai-success']],
-  ['Continue, change or stop:', 'a periodic review, then the next plan', [SC]],
+  ['Checkpoint 1', 'Ready to pilot: owner named, policy in place, risk tier set, baseline recorded', ['briefings/project-lifecycle']],
+  ['Checkpoint 2', 'Ready to scale: benefit owner, cost forecast and controls shown to work', [SC, 'measuring-ai-success']],
+  ['Checkpoint 3', 'Continue, change or stop: a periodic review, then the next plan', [SC]],
 ];
 // `o` is optional: { W, CH, GH } give a narrower viewBox with taller cells, so the text is larger when the figure is scaled to the page width.
 export function journeySvg(refs, o = {}) {
@@ -247,7 +247,7 @@ export function journeySvg(refs, o = {}) {
   let y = 8, s = '';
   JOURNEY_PHASES.forEach(([a, b], i) => { s += r(X0[i], y, COL, 38, '#555', INK, 1.2) + lines(X0[i] + COL / 2, y + 13, [a], 12, 'font-weight="700" fill="#fff"') + lines(X0[i] + COL / 2, y + 28, [b], 10, 'fill="#eee"'); });
   y += 48;
-  s += `<path d="M${X0[0]} ${y}H${W - 18}" stroke="${INK}" stroke-width="1.2" fill="none"/><path d="M${W - 19} ${y - 4.5}L${W - 12} ${y}L${W - 19} ${y + 4.5}Z" fill="${INK}"/>` + t(8, y + 3.5, 'Time', 10, `fill="${MUTE}"`);
+  s += `<path d="M${X0[0]} ${y}H${W - 18}" stroke="${INK}" stroke-width="1.2" fill="none"/><path d="M${W - 19} ${y - 4.5}L${W - 12} ${y}L${W - 19} ${y + 4.5}Z" fill="${INK}"/>` + t(8, y + 3.5, 'Stages', 10, `fill="${MUTE}"`);
   y += 10;
   for (const [lab, cells] of JOURNEY_ROWS) {
     s += r(8, y, LAB, CH, '#fff', INK, 1.2) + lines(8 + LAB / 2, y + CH / 2, lab, 10.5, 'font-weight="700"');
@@ -260,13 +260,13 @@ export function journeySvg(refs, o = {}) {
     y += CH + 6;
   }
   const GH = o.GH || 60;
-  s += r(8, y, LAB, GH, INK, INK) + lines(8 + LAB / 2, y + GH / 2, ['Gate at the', 'end of each phase'], 10, 'font-weight="700" fill="#fff"');
+  s += r(8, y, LAB, GH, INK, INK) + lines(8 + LAB / 2, y + GH / 2, ['Checkpoint at the', 'end of each phase'], 10, 'font-weight="700" fill="#fff"');
   JOURNEY_GATES.forEach(([h, rest, rels], i) => {
-    s += r(X0[i], y, COL, GH, '#fff', INK, 1.4);
-    s += lines(X0[i] + COL / 2, y + 12, [h], 10, `font-weight="700" fill="${INK}"`);
+    s += r(X0[i], y, COL, GH, INK, INK, 1.4);
+    s += lines(X0[i] + COL / 2, y + 13, [h], 13, `font-weight="700" fill="#fff"`);
     const ls = wrap(rest, chars + 4);
-    s += lines(X0[i] + COL / 2, y + 26 + (ls.length - 1) * 6, ls, 10, `fill="${INK}"`, 12);
-    s += t(X0[i] + COL / 2, y + GH - 8, refs(rels.map(R)), 9.5, `text-anchor="middle" font-weight="700" fill="${ORANGE}"`);
+    s += lines(X0[i] + COL / 2, y + 30 + (ls.length - 1) * 6, ls, 10, `fill="#fff"`, 12);
+    s += t(X0[i] + COL / 2, y + GH - 8, refs(rels.map(R)), 9.5, `text-anchor="middle" font-weight="700" fill="#f4a58d"`);
   });
   y += GH + 10;
   s += r(8, y, W - 16, 30, '#fff', '#555', 1, '4 3') + lines(W / 2, y + 15, wrap('Repeat: re-assess readiness every 6 to 12 months and review the strategy at least annually. What is found reshapes the plan.', Math.floor((W - 40) / 4.9)), 10.5, `fill="${INK}"`);

@@ -643,13 +643,13 @@ Organisations of any size can start with the same foundations. For smaller organ
 |---|---|---|
 | **Strategy** | A one-page direction first, developed into an approved AI strategy and roadmap as use cases are identified | 5 |
 | **Accountability** | A named AI lead with decision-making authority | 11 |
-| **Visibility** | An inventory of AI systems and tools, and a note of the laws, regulators and sector guidance that apply | 10, 11 |
+| **Visibility** | An inventory of AI systems and tools, a note of the laws, regulators and sector guidance that apply, and a review of the risk, governance and data governance arrangements already in place | 10, 11 |
 | **Rules** | An AI policy and a small set of AI principles | 7, 11 |
 | **People** | Basic AI training and a nominated champion | 7, 8 |
 | **Opportunities** | Prioritised use cases with owners and baselines | 5 |
 | **Delivery** | A simple process for assessing, testing and monitoring AI use | 12 |
 
-These are the key steps and not every activity, and the order can vary: steps can overlap, and one that is already done can be checked and passed over. The checklist in Section 14 lists the others.
+These are the main steps and not every activity, and the order can vary: steps can overlap, and one that is already done can be checked and skipped. The checklist in Section 14 lists the others.
 
 ### The AI operating model
 

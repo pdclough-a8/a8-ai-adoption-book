@@ -56,6 +56,7 @@ The next group covers binding law and regulator guidance in the UK and EU, toget
 | [Algorithmic Transparency Recording Standard (ATRS)](https://www.gov.uk/government/collections/algorithmic-transparency-recording-standard-hub) | UK Government | A standard way for public bodies to record and publish information about the algorithmic tools they use | *Crosswalk: AI Playbook for the UK Government* |
 | [Data Ethics Framework](https://www.gov.uk/government/publications/data-ethics-framework) | UK Government | Principles and a process for the ethical use of data, used alongside the AI Playbook | *Crosswalk: AI Playbook for the UK Government* |
 | [Introduction to AI assurance](https://www.gov.uk/government/publications/introduction-to-ai-assurance) | DSIT | An accessible introduction to assuring AI systems and the techniques available | AI Foundations |
+| [The AQuA Book](https://www.gov.uk/guidance/the-aqua-book) | HM Treasury; maintained by the Government Analysis Function | UK government guidance on producing and assuring quality analysis, with roles, checks and sign-off across the analytical lifecycle | *Crosswalk: AI Playbook for the UK Government* |
 | [GOV.UK Service Standard](https://www.gov.uk/service-manual/service-standard) | UK Government | A widely used public-sector delivery lifecycle (Discovery, Alpha, Beta, Live) | AI Project Lifecycle |
 
 ## Legislation trackers
