@@ -61,6 +61,7 @@ The actions in the earlier chapters produce a set of documents. Organisations th
 | **Exception register** | Each approved departure from a policy or control, with the reason, the compensating control, the approver and an expiry date | Existing policy exception or risk acceptance process | Any gate; checked at G2, G3 and G4 |
 | **Traceability matrix** | Each requirement linked to the evidence that satisfies it | Requirements traceability in delivery | G2 |
 | **Risk classification** | The system's risk tier, for example under the EU AI Act, with the reasons | Existing risk rating, with EU AI Act tiers added | G1 |
+| **Record of processing activities (RoPA)** | For each processing activity that involves personal data: the purposes, data categories, recipients, transfers, retention and security measures (UK GDPR Article 30). A new or changed AI system adds or updates an entry, supplied by the AI team and kept by the data protection officer | Existing RoPA | G1 adds the entry; G3 updates it |
 | **Data protection impact assessment (DPIA)** | The risks to people from processing personal data, and how they are reduced | Existing DPIA process | G1, updated at G3 |
 | **AI impact assessment** | Wider harms to people, society and the environment, including harms with no legal trigger | DPIA and equality impact assessment | G1, updated at G2 and G3 |
 | **Supplier assessment** | Suppliers' answers on data use, security testing, notice of model changes and exit | Third-party risk review | G1 for bought AI, and when terms change |

@@ -287,7 +287,7 @@ A gate is meaningful only if it requires a **named evidence document**, not just
 
 | Gate | Typical evidence |
 |---|---|
-| Data access and use | Lawful basis, DPIA screening and assessment where required, plus other applicable impact assessments |
+| Data access and use | Lawful basis, DPIA screening and assessment where required, record of processing (RoPA) entry added or updated, plus other applicable impact assessments |
 | Algorithmic/model assurance | Model validation report, independent review minutes |
 | Security | Security impact assessment, accreditation record |
 | Architecture/infrastructure | Design review record, architecture board minutes |
