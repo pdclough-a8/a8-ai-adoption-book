@@ -16,6 +16,10 @@ const STYLED = process.env.BOOK_STYLE === 'author';
 const ASSET = (f) => pathToFileURL(resolve(ROOT, 'scripts', 'book', 'assets', f)).href;
 // BOOK=reference builds the shorter standalone Consolidated Reference with the same cover, style and back page.
 const REF = process.env.BOOK === 'reference';
+// BOOK_ONLY=2,B builds a preview of chapter 2 and Appendix B only (see build-chapter.mjs). Numbers and links stay as in the full book; page numbers, the index and the front and back matter are left out.
+const ONLY = (process.env.BOOK_ONLY || '').split(',').map((s) => s.trim()).filter(Boolean);
+// A quick build is one pass: no page numbers, index or layout settling. Building named chapters is always quick.
+const QUICK = ONLY.length > 0 || process.env.BOOK_QUICK === '1';
 const TITLE = REF ? 'AI Adoption' : 'AI Adoption and Delivery';
 const SUB = REF ? 'A practical guide' : 'The handbook';
 const STRAP = REF ? 'What adopting AI means, and how strategy, readiness, people, governance and delivery fit together, with a checklist to act on.' : 'How to plan, govern and deliver AI in your organisation.';
@@ -419,7 +423,7 @@ function build(pages, state) {
 
   // The foreword is its own page after "About"; the text is in restyled/foreword.md.
   const foreword = marked.parse(read('internal/marketing/restyled/foreword.md'));
-  const html = `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>AI Adoption and Delivery: The handbook</title><style>${BRAND}${COVER_CSS}${BOOK_CSS}${css}</style></head><body>
+  let html = `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>AI Adoption and Delivery: The handbook</title><style>${BRAND}${COVER_CSS}${BOOK_CSS}${css}</style></head><body>
 ${coverDark()}
 <section class="front" style="page:front"><h2>About</h2>
   <div class="author-box"><div class="ab-h">Meet the author</div><img src="${ASSET('paul-clough.jpg')}" alt="Paul Clough"><div><p><b>Paul Clough</b> is Lead Data Science and AI Consultant at Analytics8 and Emeritus Professor at the University of Sheffield.</p><p class="ab-links"><a href="https://www.linkedin.com/in/paul-clough-b974a84/"><svg viewBox="0 0 16 16" width="4mm" height="4mm"><rect width="16" height="16" rx="2.5" fill="#1d2125"/><text x="8" y="12.4" text-anchor="middle" font-family="Arial" font-weight="700" font-size="10.5" fill="#fff">in</text></svg>LinkedIn profile</a><a href="https://scholar.google.co.uk/citations?hl=en&amp;user=YF03sCUAAAAJ&amp;view_op=list_works&amp;sortby=pubdate"><svg viewBox="0 0 16 16" width="4mm" height="4mm"><rect width="16" height="16" rx="2.5" fill="#1d2125"/><path d="M8 2.8 14 6.4 8 10 2 6.4Z" fill="#fff"/><path d="M4.3 8.9V11c0 1.6 7.4 1.6 7.4 0V8.9L8 11.1Z" fill="#fff"/></svg>Google Scholar</a></p></div></div>
@@ -445,6 +449,21 @@ ${indexSection}
   <p>Analytics8 helps organisations turn AI ambition into responsible, working capability. Six engagements, one for each part of the framework:</p>
   <ul><li>AI Readiness Assessment</li><li>AI Strategy and Roadmap</li><li>AI Literacy Programme</li><li>AI Adoption and Change Management</li><li>Responsible AI: Governance, Compliance and Ethics</li><li>AI Project Delivery: Trustworthy AI by Design</li></ul>
   <div class="cta">analytics8.co.uk</div></section></body></html>`;
+  if (ONLY.length) {
+    const ids = new Set(ONLY.map((k) => {
+      k = k.replace(/\\/g, '/').replace(/^.*restyled\//, '').replace(/\.md$/, ''); // accept a file name, with or without folder and .md
+      if (/^\d+$/.test(k)) return `c${k}`;
+      if (/^[A-Z]$/i.test(k)) return `ap${k.toUpperCase().charCodeAt(0) - 65}`;
+      const rel = Object.keys(anchorOf).find((r) => r.includes(k)) || APPENDICES.find((a) => (a.rel || a.key).includes(k))?.key;
+      const id = anchorOf[rel] || apIdx[rel];
+      if (!id) throw new Error(`BOOK_ONLY: nothing matches "${k}". Use a chapter number, an appendix letter or a file name.`);
+      return id;
+    }));
+    const picked = [...html.matchAll(/<section class="chapter[^>]*id="(c\d+|ap\d+)"[\s\S]*?<\/section>(?:\s*<section class="routemap bleed">[\s\S]*?<\/section>)*/g)].filter((m) => ids.has(m[1])).map((m) => m[0]);
+    if (!picked.length) throw new Error('BOOK_ONLY: no chapter found for ' + ONLY.join(', '));
+    console.log('Building only: ' + [...ids].map((id) => { const rel = Object.keys(anchorOf).find((r) => anchorOf[r] === id) || Object.keys(apIdx).find((r) => apIdx[r] === id); return `${id} (${rel})`; }).join(', '));
+    html = html.slice(0, html.indexOf('<body>') + 6) + picked.join('\n') + '</body></html>';
+  }
   return resolveFigKeys(html).replace(/Figure (\d+) \(page \{\{FIGPAGE:\d+\}\}\)/g, '<a class="xr" href="#fig$1">Figure $1</a>').replace(/\{\{FIGPAGE:(\d+)\}\}/g, (_, n) => FIGS[n] || '');
 }
 
@@ -605,14 +624,15 @@ for (const p of PARTS) for (const rel of p.items) state.md[rel] = loadMd(rel);
 for (const a of APPENDICES) if (a.rel) state.md[a.rel] = loadMd(a.rel);
 
 const htmlPath = resolve(OUT, '_work', REF ? (STYLED ? 'ref-author.html' : 'ref.html') : (STYLED ? 'book-author.html' : 'book.html'));
-const pdfPath = resolve(OUT, (REF ? 'AI-Adoption-Concise-Guide' : 'AI-Adoption-Handbook') + (STYLED ? '' : '-original-voice') + '.pdf');
+const pdfPath = resolve(OUT, (REF ? 'AI-Adoption-Concise-Guide' : 'AI-Adoption-Handbook') + (STYLED ? '' : '-original-voice') + (QUICK ? '-preview' : '') + '.pdf');
 const finder = resolve(ROOT, 'scripts', 'book', 'pages.py');
 const INDEX_TERMS = resolve(ROOT, 'scripts', 'book', 'index-terms.json');
 
 let pages = null, prev = '', res = { pages: 0 };
-for (let pass = 0; pass < 6; pass++) {
+for (let pass = 0; pass < (QUICK ? 1 : 6); pass++) {
   writeFileSync(htmlPath, build(pages, state));
   toPdf(htmlPath, null); // intermediate passes have no page numbers or index, so only the final one is published
+  if (QUICK) { publishPdf(pdfPath); console.log('quick preview written: ' + pdfPath); process.exit(0); }
   writeFileSync(resolve(OUT, '_work', 'sections.json'), JSON.stringify(SECS));
   res = JSON.parse(execFileSync('python', [finder, resolve(OUT, '_work', 'print.tmp.pdf'), resolve(OUT, '_work', 'sections.json'), INDEX_TERMS]).toString());
   pages = REF ? { sec: res.sec || {}, rm: res.pages - 2 } : { ...res.ch, __idx: res.idx || {}, __idxpage: res.idxpage || 0 }; FIGS = res.figs || {};
