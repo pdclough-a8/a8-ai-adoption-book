@@ -303,6 +303,22 @@ The final gate widens again, but to an *operational* cluster (security, assuranc
 
 The gates in Figure {{FIG:delivery-lifecycle-full}} (page {{FIGPAGE:delivery-lifecycle-full}}) follow this pattern. G1, confirm scope and risk tier, is decided by a broad group. The input to G1 is the one-page profile for the use case (*Finding and shortlisting AI use cases*, Stage 6). G2, accept the model and design, is decided by one accountable technical owner. G3, approve release, is decided by an operational cluster. G4 is the periodic review that decides whether to continue, change or stop. *Scaling AI: operating model, portfolio and cost* assigns that review to a steering group. G1, G3 and G4 are the three accountability gates that a strategy sets for each use case (section 6 of *Writing the AI strategy document*): confirm scope and risk tier, approve release, and review periodically. G2 is the mid-project acceptance gate described in this section.
 
+
+### 4.3 Promotion through environments
+
+For a system that the organisation builds, the gates also mark the move from one environment to the next. The table shows a full path. It sets out, for each environment, what data and access are allowed, what evidence is needed to move up, who submits and approves it, and what blocks the move. Evals (*Evaluating AI systems: from tests to evals*) supply much of the evidence, and the pass marks are set before testing, in line with that chapter.
+
+| Environment | Decision to enter or leave | Data and access allowed | Evidence needed to move up | Submitted by; approved by | Blocks promotion if |
+|---|---|---|---|---|---|
+| Sandbox or development | G1, confirm scope and risk tier | Synthetic, masked or approved non-sensitive data; approved tools only; no production credentials | One-page profile, risk tier, named owner, data card started, supplier terms checked | Product owner; the broad group | The owner is not named, the data is not approved for the use, or the supplier terms are unchecked |
+| Test | G2, accept the model and design | Representative data under approved access; no real users | Offline eval results against pass marks, independent validation, fairness and security testing, model card and data card, traceability matrix | Delivery team; the technical owner, with an independent reviewer | A critical eval item fails, a high risk is open, or an exception has expired |
+| Pre-production or limited release | G3, approve release | A production-like set-up; live data only as permitted; a small group of real users, or shadow mode (the system runs alongside the current process and its outputs are not acted on) | Eval run on the release candidate (final model, prompt, retrieval data and settings), load and security tests, readiness assessment, updated impact assessments, monitoring and rollback in place, go/no-go evidence pack | Delivery team; the operational cluster, with the business owner accepting residual risk | The release candidate was not the version evaluated, monitoring or rollback is missing, or the evidence pack is incomplete |
+| Production | G4, periodic review | Live use within the approved scope | Monitoring results, eval re-runs, incident log, log of human overrides, benefits tracking | System owner; the steering group | Drift beyond the alert thresholds, an open severity 1 or 2 incident, or an overdue review |
+
+The path scales with the risk tier. A low-risk internal assistant may use two environments, one approver and a short evidence list. A system that influences decisions about people uses the full path, with independent validation.
+
+A change to the model, prompt, retrieval data, tools or permissions goes back through the path from the test environment, with an eval re-run that is proportionate to the risk. An urgent fix may go live first if the system owner approves it and the full evidence is submitted within [five working days]. Record each such case, so that it is visible in the next review.
+
 ---
 
 ## 5. Scoring a project: the AI Project Readiness Assessment

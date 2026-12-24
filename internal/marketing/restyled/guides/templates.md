@@ -49,29 +49,29 @@ The table below lists the twelve templates with their ISO/IEC 42001 references a
 
 ## Typical documents and what they extend
 
-The actions in the earlier chapters produce a set of documents. Organisations that run AI at scale usually keep them to show how AI is governed, and can produce them on request. Some are kept once for the whole organisation and others for each system. Most are existing documents adapted for AI, and a few, such as the model card, are largely new. The table shows what each records and the existing document that it extends. The twelve templates that follow cover the ones a smaller organisation needs first.
+The actions in the earlier chapters produce a set of documents. Organisations that run AI at scale usually keep them to show how AI is governed, and can produce them on request. Some are kept once for the whole organisation and others for each system. Most are existing documents adapted for AI, and a few, such as the model card, are largely new. The table shows what each records and the existing document that it extends. The last column shows the project gate (G1 to G4, defined in *AI Project Lifecycle*) at which each document is normally checked, and Section 4.3 of that chapter sets out the evidence needed at each gate. The twelve templates that follow cover the ones a smaller organisation needs first.
 
-| Document | What it records | Extends |
-|---|---|---|
-| **AI principles** | The guiding ethical principles that the organisation adopts for AI | Corporate values and code of conduct |
-| **AI policy** | The organisation's commitments and rules for AI, owned by top management. Larger organisations may issue the staff rules as a separate acceptable-use policy | Information security, data protection and IT acceptable-use policies |
-| **AI inventory** | Every built, bought and embedded AI system, with an owner, its data and its risk tier | Asset register and record of processing |
-| **Risk appetite statement and risk register** | How much risk the organisation accepts, and the risks for each system with owners | Enterprise risk appetite and risk register |
-| **Training and competence record** | Who has been trained in what, and when | Existing training records |
-| **Exception register** | Each approved departure from a policy or control, with the reason, the compensating control, the approver and an expiry date | Existing policy exception or risk acceptance process |
-| **Traceability matrix** | Each requirement linked to the evidence that satisfies it | Requirements traceability in delivery |
-| **Risk classification** | The system's risk tier, for example under the EU AI Act, with the reasons | Existing risk rating, with EU AI Act tiers added |
-| **Data protection impact assessment (DPIA)** | The risks to people from processing personal data, and how they are reduced | Existing DPIA process |
-| **AI impact assessment** | Wider harms to people, society and the environment, including harms with no legal trigger | DPIA and equality impact assessment |
-| **Supplier assessment** | Suppliers' answers on data use, security testing, notice of model changes and exit | Third-party risk review |
-| **Data card** | The source, owner, licence or lawful basis, sensitivity, known gaps and permitted uses of each dataset used to train, ground or evaluate a system | Data catalogue entry and record of processing |
-| **Model card** | Intended use, data, performance and known limitations | Largely new; sits beside the design document |
-| **Evaluation report** | Results against the eval set and the pass marks | Test report, with AI-specific methods |
-| **Security assessment** | The threat model, security testing and red-team findings, with fixes | Security testing and threat modelling |
-| **Go/no-go report** | The evidence against the agreed criteria, the decision, and who accepted the residual risk | Release approval |
-| **Monitoring and assurance reports** | Drift, bias, accuracy, incidents and the log of human overrides | Service monitoring and audit reports |
-| **Incident log and corrective actions** | What went wrong, how serious it was, who was told and what changed, with a post-incident review for serious incidents | IT and security incident log |
-| **Closure record** | Retirement of the system, deletion of data and lessons learned | Project closure and asset retirement |
+| Document | What it records | Extends | Checked at |
+|---|---|---|---|
+| **AI principles** | The guiding ethical principles that the organisation adopts for AI | Corporate values and code of conduct | Organisation-wide, reviewed at G4 |
+| **AI policy** | The organisation's commitments and rules for AI, owned by top management. Larger organisations may issue the staff rules as a separate acceptable-use policy | Information security, data protection and IT acceptable-use policies | Organisation-wide, reviewed at G4 |
+| **AI inventory** | Every built, bought and embedded AI system, with an owner, its data and its risk tier | Asset register and record of processing | G1 adds the system; G3 updates it |
+| **Risk appetite statement and risk register** | How much risk the organisation accepts, and the risks for each system with owners | Enterprise risk appetite and risk register | G1 sets the tier; G4 reviews |
+| **Training and competence record** | Who has been trained in what, and when | Existing training records | G3 (readiness) |
+| **Exception register** | Each approved departure from a policy or control, with the reason, the compensating control, the approver and an expiry date | Existing policy exception or risk acceptance process | Any gate; checked at G2, G3 and G4 |
+| **Traceability matrix** | Each requirement linked to the evidence that satisfies it | Requirements traceability in delivery | G2 |
+| **Risk classification** | The system's risk tier, for example under the EU AI Act, with the reasons | Existing risk rating, with EU AI Act tiers added | G1 |
+| **Data protection impact assessment (DPIA)** | The risks to people from processing personal data, and how they are reduced | Existing DPIA process | G1, updated at G3 |
+| **AI impact assessment** | Wider harms to people, society and the environment, including harms with no legal trigger | DPIA and equality impact assessment | G1, updated at G2 and G3 |
+| **Supplier assessment** | Suppliers' answers on data use, security testing, notice of model changes and exit | Third-party risk review | G1 for bought AI, and when terms change |
+| **Data card** | The source, owner, licence or lawful basis, sensitivity, known gaps and permitted uses of each dataset used to train, ground or evaluate a system | Data catalogue entry and record of processing | G1 started, G2 complete |
+| **Model card** | Intended use, data, performance and known limitations | Largely new; sits beside the design document | G2 |
+| **Evaluation report** | Results against the eval set and the pass marks | Test report, with AI-specific methods | G2, repeated at G3 and on change |
+| **Security assessment** | The threat model, security testing and red-team findings, with fixes | Security testing and threat modelling | G2, updated at G3 |
+| **Go/no-go report** | The evidence against the agreed criteria, the decision, and who accepted the residual risk | Release approval | G3 |
+| **Monitoring and assurance reports** | Drift, bias, accuracy, incidents and the log of human overrides | Service monitoring and audit reports | G4 |
+| **Incident log and corrective actions** | What went wrong, how serious it was, who was told and what changed, with a post-incident review for serious incidents | IT and security incident log | G4, and as incidents occur |
+| **Closure record** | Retirement of the system, deletion of data and lessons learned | Project closure and asset retirement | Decommissioning |
 
 ---
 
